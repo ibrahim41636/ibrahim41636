@@ -74,6 +74,8 @@ faqs:
 
 **ما يجب أن تفعله:** اعرف مداخنك ومصادرك الثابتة، وحدد ما يحتاج منها رصدًا مستمرًا وما تكفيه الاختبارات الدورية، وتأكد أن الجهة التي تنفذ الرصد مرخصة. وللمواقع التي تحتاج بيانات غبار وضوضاء مستمرة، تؤجّر سيلورين [محطة رصد الغبار والضوضاء والطقس](/ar/equipment/dust-monitoring-station/) مع التركيب والتقارير الأسبوعية والشهرية، وتورد [أنظمة الرصد المستمر للانبعاثات](/ar/equipment/continuous-emissions-monitoring/) و[محطات رصد جودة الهواء المحيط](/ar/equipment/air-quality-monitoring-station/).
 
+ولشرح مفصل لما تطلبه هذه اللائحة من المداخن والمصادر الثابتة، اقرأ [دليل اللائحة التنفيذية لجودة الهواء](/ar/insights/air-quality-regulation-stationary-sources-saudi-arabia/).
+
 ### الضوضاء
 
 تحدد [اللائحة التنفيذية للضوضاء](https://www.uqn.gov.sa/details?p=17835) مقاييس الضوضاء، وتسمح بتجاوزها في مواقع أعمال الإنشاء من السابعة صباحًا حتى السادسة مساءً ([النص الإنجليزي للائحة](https://www.mewa.gov.sa/en/Ministry/AboutMinistry/RulesAndConditions/RulesLibrary/Docs/Executive%20Regulation%20for%20Noise.pdf)). أي أن الأعمال الصاخبة خارج هذه الساعات تحتاج تخطيطًا وقياسًا.

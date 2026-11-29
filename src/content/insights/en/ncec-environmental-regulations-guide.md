@@ -74,6 +74,8 @@ The [Executive Regulation for Air Quality](https://www.uqn.gov.sa/details?p=1781
 
 **What to do:** list your stacks and stationary sources, confirm which need continuous monitoring and which need periodic testing, and check that whoever runs your monitoring is licensed. For sites that need continuous dust and noise data, Selorin rents a [dust, noise and weather monitoring station](/equipment/dust-monitoring-station/) with installation and weekly and monthly reports, and supplies [continuous emissions monitoring systems](/equipment/continuous-emissions-monitoring/) and [ambient air quality monitoring stations](/equipment/air-quality-monitoring-station/).
 
+For a detailed look at what this regulation asks of stacks and stationary sources, read our [guide to the Saudi air quality regulation](/insights/air-quality-regulation-stationary-sources-saudi-arabia/).
+
 ### Noise
 
 The [Executive Regulation for Noise](https://www.uqn.gov.sa/details?p=17835) sets noise standards and permits exceedances at construction work sites from 7:00 am to 6:00 pm ([English text](https://www.mewa.gov.sa/en/Ministry/AboutMinistry/RulesAndConditions/RulesLibrary/Docs/Executive%20Regulation%20for%20Noise.pdf)). Noisy work outside these hours therefore needs planning and measurement.

@@ -37,7 +37,7 @@ Self-monitoring means the facility itself, or a qualified provider it appoints, 
 
 Depending on the activity, monitoring usually covers one or more of:
 
-- **Stationary source emissions:** stacks, furnaces and generators.
+- **Stationary source emissions:** stacks, furnaces and generators. What the regulation asks of them is explained in our [guide to the Saudi air quality regulation](/insights/air-quality-regulation-stationary-sources-saudi-arabia/).
 - **Ambient air quality:** around the facility or at the site boundary, covered by [air quality monitoring](/services/air-quality-monitoring/).
 - **Water:** industrial and treated wastewater, and sometimes groundwater, covered by [water quality monitoring](/services/water-quality-monitoring/).
 - **Noise:** at the site boundary or near sensitive receptors.

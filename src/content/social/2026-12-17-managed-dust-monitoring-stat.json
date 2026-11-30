@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-17",
+  "slot": 0,
+  "pillar": "الرصد كخدمة",
+  "stage": "conversion",
+  "sources": [
+    "https://saudigazette.com.sa/article/662845/saudi-arabia/riyadh-construction-projects-fined-over-sr16-million-for-dust-control-violations",
+    "https://arynews.tv/saudi-arabia-riyadh-tightens-grip-on-construction-dust",
+    "https://selorin.co/ar/services/monitoring-as-a-service/"
+  ],
+  "ar": {
+    "title": "557 مخالفة غبار في الرياض: الرصد لا يكتمل بشراء جهاز",
+    "text": "في يوليو 2026 أصدر المركز الوطني للرقابة على الالتزام البيئي غرامات تتجاوز 16 مليون ريال على 557 مخالفة لضوابط التحكم في الغبار في مشاريع البناء بالرياض، بحسب سعودي غازيت. وذكرت تقارير لاحقة أن التفتيش والمراقبة على مدار الساعة زادا.\n\nشراء محطة قياس ليس إلا بداية. فالمحطة تحتاج معايرة وصيانة دورية وتحققًا من البيانات وتقارير تقبلها الجهات.\n\nالرصد كخدمة يجمع ذلك في عقد واحد:\n• توريد المحطات وتركيبها في المواقع المتفق عليها.\n• معايرة وصيانة دورية.\n• لوحة بيانات مباشرة وتنبيهات.\n• تقارير شهرية للالتزام.\n\nتوفر سيلورين محطات الغبار والضوضاء والهواء والطقس والمياه كخدمة شهرية، بلا شراء معدات. التفاصيل في الرابط.\n\n#الرصد_البيئي #الغبار #الالتزام_البيئي #الرياض",
+    "x": "557 مخالفة لضوابط الغبار في مشاريع الرياض وغرامات فوق 16 مليون ريال (يوليو 2026). الرصد كخدمة: محطات ومعايرة وصيانة ولوحة مباشرة وتقارير شهرية بعقد واحد. #الرصد_البيئي",
+    "link": "/ar/services/monitoring-as-a-service/",
+    "image": {
+      "template": "stat",
+      "value": "557",
+      "label": "مخالفة لضوابط الغبار في مشاريع البناء بالرياض",
+      "context": "غرامات تتجاوز 16 مليون ريال أصدرها المركز الوطني للرقابة على الالتزام البيئي في يوليو 2026.",
+      "source": "Saudi Gazette، يوليو 2026"
+    }
+  },
+  "en": {
+    "title": "557 dust violations in Riyadh: monitoring is more than buying a device",
+    "text": "In July 2026 the National Center for Environmental Compliance issued fines of more than 16 million riyals for 557 violations of dust control rules on Riyadh construction projects, according to Saudi Gazette. Later reports said inspections and round the clock monitoring had increased.\n\nBuying a monitoring station is only the start. A station needs calibration, regular maintenance, data validation and reports the authorities accept.\n\nMonitoring as a service puts all of that in one contract:\n• Stations supplied and installed at the agreed locations.\n• Scheduled calibration and maintenance.\n• A live data dashboard and alerts.\n• Monthly compliance reports.\n\nSelorin provides dust, noise, air, weather and water monitoring as a monthly service, with no equipment to buy. Details at the link.\n\n#EnvironmentalMonitoring #Dust #Compliance #Riyadh",
+    "x": "557 dust control violations on Riyadh projects and more than 16 million riyals in fines (July 2026). Monitoring as a service: stations, calibration, maintenance, live dashboard and monthly reports in one contract. #EnvironmentalMonitoring",
+    "link": "/services/monitoring-as-a-service/",
+    "image": {
+      "template": "stat",
+      "value": "557",
+      "label": "dust control violations on Riyadh construction projects",
+      "context": "Fines above 16 million riyals issued by the National Center for Environmental Compliance in July 2026.",
+      "source": "Saudi Gazette, July 2026"
+    }
+  }
+}

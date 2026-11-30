@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-10",
+  "slot": 0,
+  "pillar": "مخاطر المناخ",
+  "stage": "consideration",
+  "sources": [
+    "https://saudigazette.com.sa/article/666279/saudi-arabia/ncm-issues-red-alert-for-heavy-rainfall-in-makkah-as-thunderstorms-threaten-other-saudi-regions",
+    "https://gulfnews.com/world/gulf/saudi/saudi-arabia-braces-for-above-average-rainfall-warmer-weather-through-january-2027-1.500733512",
+    "https://www.ifrs.org/content/ifrs/home/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures.html",
+    "https://selorin.co/ar/services/climate-risk/"
+  ],
+  "ar": {
+    "title": "موسم أمطار فوق المعتاد: ماذا يعني لأصولك؟",
+    "text": "أصدر المركز الوطني للأرصاد في منتصف نوفمبر إنذارًا أحمر للأمطار الغزيرة في منطقة مكة المكرمة، مع تحذيرات من سيول وبرد ورياح مثيرة للغبار. وتشير توقعاته الموسمية إلى هطول أعلى من المعتاد حتى يناير 2027، مع حرارة أعلى من المعدل.\n\nهذه ليست أخبار طقس فقط، فهي مخاطر مادية على المواقع والمخزون وطرق الوصول. ومعيار IFRS S2 يطلب من الشركات وصف مخاطر المناخ التي تواجهها، والسيناريوهات التي نظرت فيها، وكيف تُدار.\n\nما يغطيه تقييم المخاطر المادية:\n• تعرّض الموقع للسيول وتصريف مياه الأمطار.\n• أيام الحرارة الشديدة وأثرها على التبريد والتشغيل.\n• الغبار والرياح وانقطاع الوصول والإمداد.\n• كلفة التوقف وخطة تكيف مرتبة حسب الأولوية.\n\nتقيّم سيلورين مخاطر المناخ على مستوى الأصل والمحفظة والشركة، وتدعم الإفصاح وفق IFRS S2. التفاصيل في الرابط.\n\n#مخاطر_المناخ #التكيف #IFRS_S2 #السعودية",
+    "x": "إنذار أحمر للأمطار الغزيرة في مكة المكرمة، وتوقعات موسمية بهطول فوق المعتاد حتى يناير 2027. هل قيّمت مخاطر السيول والحرارة والغبار على أصولك؟ #مخاطر_المناخ",
+    "link": "/ar/services/climate-risk/",
+    "image": {
+      "template": "checklist",
+      "title": "ما يغطيه تقييم المخاطر المادية للأصول",
+      "kicker": "مخاطر المناخ",
+      "items": [
+        "تعرّض الموقع للسيول وتصريف مياه الأمطار",
+        "أيام الحرارة الشديدة وأثرها على التبريد",
+        "الغبار والرياح وانقطاع الوصول والإمداد",
+        "كلفة التوقف وخطة تكيف حسب الأولوية"
+      ]
+    }
+  },
+  "en": {
+    "title": "An above average rain season: what it means for your assets",
+    "text": "In mid November the National Center for Meteorology issued a red alert for heavy rainfall in the Makkah region, with warnings of flash floods, hail and dust raising winds. Its seasonal outlook points to above average rainfall through January 2027, alongside higher than normal temperatures.\n\nThis is more than weather news. These are physical risks to sites, stock and access routes. IFRS S2 asks companies to describe the climate risks they face, the scenarios they considered and how the risks are managed.\n\nWhat a physical risk assessment covers:\n• How exposed the site is to flash floods and how rain water drains.\n• Extreme heat days and their effect on cooling and operations.\n• Dust, wind and the loss of access or supply.\n• The cost of downtime and an adaptation plan ranked by priority.\n\nSelorin assesses climate risk at asset, portfolio and company level and supports IFRS S2 disclosure. Details at the link.\n\n#ClimateRisk #Adaptation #IFRSS2 #SaudiArabia",
+    "x": "A red alert for heavy rain in Makkah, and a seasonal outlook of above average rainfall through January 2027. Have you assessed flood, heat and dust risk for your assets? #ClimateRisk",
+    "link": "/services/climate-risk/",
+    "image": {
+      "template": "checklist",
+      "title": "What a physical risk assessment covers",
+      "kicker": "Climate risk",
+      "items": [
+        "Flash flood exposure and rain water drainage",
+        "Extreme heat days and the effect on cooling",
+        "Dust, wind and loss of access or supply",
+        "Cost of downtime and a prioritised adaptation plan"
+      ]
+    }
+  }
+}

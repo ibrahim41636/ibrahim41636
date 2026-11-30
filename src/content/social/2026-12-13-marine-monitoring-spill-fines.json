@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-13",
+  "slot": 0,
+  "pillar": "الرصد البحري",
+  "stage": "consideration",
+  "sources": [
+    "https://gulfnews.com/world/gulf/saudi/saudi-arabia-sets-fines-of-up-to-sr5-million-for-marine-pollution-violations-1.500650681",
+    "https://okaz.com.sa/local/na/2262350",
+    "https://selorin.co/ar/services/marine-monitoring/"
+  ],
+  "ar": {
+    "title": "تسرب بحري غير محتوى قد يصل إلى 5 ملايين ريال",
+    "text": "بحسب لوائح محدّثة نقلتها غلف نيوز وعكاظ، تصل غرامة عدم اتخاذ التدابير اللازمة لاحتواء التسربات في المناطق البحرية والساحلية إلى 5 ملايين ريال، وتُحدَّد حسب حجم الضرر والمنطقة المتأثرة.\n\nوتزداد أهمية ذلك مع كل مشروع تكريك أو ردم أو ميناء أو مصب بحري. فالرصد المنتظم قبل الأعمال وأثناءها يثبت حالة البحر ويكشف أي تغير مبكرًا.\n\nما يشمله برنامج الرصد البحري:\n• جودة مياه البحر والرواسب قبل الأعمال وأثناءها وبعدها.\n• مسوحات المرجان والأعشاب البحرية والمانجروف.\n• مراقبة العكارة أثناء التكريك والردم، مع حدود إنذار واضحة.\n\nتنفذ سيلورين المسوحات الأساسية وبرامج الرصد البحري على سواحل البحر الأحمر والخليج العربي. التفاصيل في الرابط.\n\n#الرصد_البحري #البيئة_البحرية #البحر_الأحمر #الخليج_العربي",
+    "x": "غرامة تصل إلى 5 ملايين ريال لعدم احتواء التسربات في المناطق البحرية والساحلية بحسب لوائح محدّثة. الرصد قبل الأعمال وأثناءها يثبت حالة البحر. #الرصد_البحري",
+    "link": "/ar/services/marine-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "ماذا يغطي الرصد البحري لمشاريع الساحل؟",
+      "a": "جودة مياه البحر والرواسب، ومسوحات المرجان والأعشاب البحرية والمانجروف، ومراقبة العكارة أثناء التكريك والردم. قبل الأعمال وأثناءها وبعدها، لتثبت حالة البحر وتكشف التغير مبكرًا."
+    }
+  },
+  "en": {
+    "title": "An uncontained marine leak can cost up to 5 million riyals",
+    "text": "Under updated regulations reported by Gulf News and Okaz, failing to take the necessary measures to contain leaks in marine and coastal areas can bring a fine of up to 5 million riyals, set according to the extent of the damage and the area affected.\n\nThat matters more with every dredging, reclamation, port or marine outfall project. Regular monitoring before and during the works documents the condition of the sea and shows any change early.\n\nWhat a marine monitoring programme includes:\n• Seawater and sediment quality before, during and after the works.\n• Coral, seagrass and mangrove surveys.\n• Turbidity monitoring during dredging and reclamation, with clear alert limits.\n\nSelorin runs baseline surveys and monitoring programmes on the Red Sea and Arabian Gulf coasts. Details at the link.\n\n#MarineMonitoring #MarineEnvironment #RedSea #ArabianGulf",
+    "x": "Fines of up to 5 million riyals for failing to contain leaks in marine and coastal areas, under updated regulations. Monitoring before and during works documents the condition of the sea. #MarineMonitoring",
+    "link": "/services/marine-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "What does marine monitoring cover for coastal projects?",
+      "a": "Seawater and sediment quality, coral, seagrass and mangrove surveys, and turbidity monitoring during dredging and reclamation. Before, during and after the works, to document the sea and show change early."
+    }
+  }
+}

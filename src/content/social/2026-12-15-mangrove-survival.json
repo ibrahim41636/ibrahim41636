@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-15",
+  "slot": 0,
+  "pillar": "ترميم الموائل الساحلية",
+  "stage": "awareness",
+  "sources": [
+    "https://english.aawsat.com/varieties/4446476-saudi-arabias-mangrove-planting-initiative-aims-100-million-trees",
+    "https://selorin.co/ar/services/coastal-habitat-restoration/"
+  ],
+  "ar": {
+    "title": "نجاح المانجروف يقاس بما يعيش لا بما يُزرع",
+    "text": "تذكر تقارير صحفية هدفًا يبلغ 100 مليون شجرة مانجروف على سواحل المملكة بحلول 2030. والرقم الذي يهم الموقع هو عدد الأشجار التي تعيش.\n\nالمانجروف لا ينمو إلا ضمن نطاق ضيق من المنسوب وغمر المد والملوحة، والأعشاب البحرية تحتاج مياهًا صافية ورواسب مستقرة. وقد تفشل الزراعة في موقع أو موسم غير مناسب مهما كان عدد الشتلات كبيرًا.\n\nبرنامج الترميم الجيد يشمل:\n• دراسة ملاءمة الموقع: المنسوب والمد والملوحة.\n• خطة مشتل وزراعة وموسم مناسب.\n• رصد البقاء والنمو بعد الزراعة.\n• تقدير الكربون الأزرق لما يتحقق فعلًا.\n\nتخطط سيلورين لبرامج ترميم المانجروف والأعشاب البحرية وترصدها. التفاصيل في الرابط.\n\n#المانجروف #الكربون_الأزرق #الأعشاب_البحرية #السعودية",
+    "x": "الهدف المذكور في تقارير صحفية: 100 مليون شجرة مانجروف بحلول 2030. لكن ما يهم الموقع هو كم منها يعيش. الملاءمة ثم الرصد بعد الزراعة. #المانجروف",
+    "link": "/ar/services/coastal-habitat-restoration/",
+    "image": {
+      "template": "tip",
+      "title": "نجاح المانجروف يقاس بالبقاء لا بعدد الشتلات",
+      "text": "قبل الزراعة افحص المنسوب وغمر المد والملوحة. وبعدها تابع البقاء والنمو، فالزراعة في موقع أو موسم غير مناسب قد تفشل مهما كان عدد الشتلات كبيرًا."
+    }
+  },
+  "en": {
+    "title": "Mangrove success is measured in what survives, not what is planted",
+    "text": "Press reports cite a target of 100 million mangrove trees along the Kingdom's coasts by 2030. For a site, the number that matters is how many of them live.\n\nMangroves grow only within a narrow range of elevation, tidal flooding and salinity, and seagrass needs clear water and stable sediment. Planting in the wrong place or season can fail however many seedlings go in.\n\nA sound restoration programme includes:\n• A site suitability study covering elevation, tides and salinity.\n• A nursery and planting plan, with a suitable season.\n• Survival and growth monitoring after planting.\n• A blue carbon estimate based on what is actually achieved.\n\nSelorin plans and monitors mangrove and seagrass restoration programmes. Details at the link.\n\n#Mangroves #BlueCarbon #Seagrass #SaudiArabia",
+    "x": "Press reports cite a target of 100 million mangrove trees by 2030. On site, the number that matters is how many survive: suitability first, then monitoring after planting. #Mangroves",
+    "link": "/services/coastal-habitat-restoration/",
+    "image": {
+      "template": "tip",
+      "title": "Mangrove success is survival, not seedlings planted",
+      "text": "Before planting, check elevation, tidal flooding and salinity. After planting, track survival and growth. The wrong site or season can fail however many seedlings go in."
+    }
+  }
+}

@@ -7,7 +7,7 @@ import {
   projectStage, slaHours, staffNote, contractIssuedEmail, stageDoneEmail, projectDoneEmail, validImage, workGates, type ContractInput,
 } from "../src/lib/portal";
 import { STAGES, stageOf } from "../src/lib/tracking";
-import { multipartBody, safeName, archive, resetDriveToken } from "../functions/api/drive";
+import { multipartBody, safeName, archive, resetDriveToken, handleDriveCallback } from "../functions/api/drive";
 import { handlePortal, openTasks, runSlaCron } from "../functions/api/portal";
 import { handleAdmin } from "../functions/api/admin";
 import { handleTrack } from "../functions/api/track";
@@ -241,6 +241,115 @@ describe("Google Drive archive", () => {
   it("never fails the request when Drive is down", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response("nope", { status: 500 })));
     expect(await archive(env(), { lead_id: "SEL-2026-000123" }, [{ name: "a.pdf", type: "application/pdf", bytes: PDF }])).toBeNull();
+  });
+
+  it("uses the connection made from the staff settings before the secret", async () => {
+    db.prepare(`INSERT INTO settings (key, value, updated_at) VALUES ('drive_refresh_token', 'from_settings', datetime('now'))`).run();
+    const onlyClient = { DB: d1(db), DRIVE_CLIENT_ID: "cid", DRIVE_CLIENT_SECRET: "secret" };
+    expect(await archive(onlyClient, { lead_id: "SEL-2026-000123" }, [{ name: "a.pdf", type: "application/pdf", bytes: PDF }])).toBe("f2");
+    expect(String(calls[0].init.body)).toContain("refresh_token=from_settings");
+    // A new connection gets a new access token at once.
+    db.prepare(`UPDATE settings SET value = 'second' WHERE key = 'drive_refresh_token'`).run();
+    calls = [];
+    await archive(env(), { lead_id: "SEL-2026-000123", drive_folder_id: "f2" }, [{ name: "b.pdf", type: "application/pdf", bytes: PDF }]);
+    expect(String(calls[0].init.body)).toContain("refresh_token=second");
+  });
+});
+
+// ---------------------------------------------------------------- connecting Drive from the staff settings
+
+describe("connecting Google Drive", () => {
+  let db: DatabaseSync;
+  let env: Parameters<typeof handleAdmin>[1];
+  let token: { status: number; body: Record<string, unknown> };
+  let calls: { url: string; body: string }[];
+  const idToken = (email: string) => `x.${Buffer.from(JSON.stringify({ email })).toString("base64url")}.y`;
+  const admin = (path: string, method = "GET") =>
+    handleAdmin(new Request(`https://selorin.co${path}`, { method, headers: { authorization: "Bearer admintoken" } }), env, path.split("?")[0]);
+  const callback = (q: string) => handleDriveCallback(new Request(`https://selorin.co/api/drive/callback?${q}`), env);
+  const setting = (key: string) => (db.prepare("SELECT value FROM settings WHERE key = ?").get(key) as { value: string } | undefined)?.value;
+  async function start() {
+    const r = (await (await admin("/api/admin/drive/connect", "POST")).json()) as any;
+    return new URL(r.url);
+  }
+
+  beforeEach(() => {
+    db = freshDb();
+    env = { DB: d1(db), ADMIN_TOKEN: "admintoken", SITE_URL: "https://selorin.co", DRIVE_CLIENT_ID: "cid", DRIVE_CLIENT_SECRET: "secret" };
+    token = { status: 200, body: { refresh_token: "rt_1", id_token: idToken("office@selorin.co"), scope: "openid https://www.googleapis.com/auth/drive.file email" } };
+    calls = [];
+    resetDriveToken();
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    vi.stubGlobal("fetch", vi.fn(async (url: string, init: RequestInit = {}) => {
+      calls.push({ url, body: String(init.body ?? "") });
+      return Response.json(token.body, { status: token.status });
+    }));
+  });
+  afterEach(() => { vi.unstubAllGlobals(); vi.restoreAllMocks(); });
+
+  it("connects in one click and shows the account in the settings", async () => {
+    expect(((await (await admin("/api/admin/settings")).json()) as any).drive).toMatchObject({ client: true, configured: false, redirect: "https://selorin.co/api/drive/callback" });
+    const url = await start();
+    expect(url.origin + url.pathname).toBe("https://accounts.google.com/o/oauth2/v2/auth");
+    expect(url.searchParams.get("redirect_uri")).toBe("https://selorin.co/api/drive/callback");
+    expect(url.searchParams.get("scope")).toContain("https://www.googleapis.com/auth/drive.file");
+    expect(url.searchParams.get("access_type")).toBe("offline");
+
+    const res = await callback(`code=abc&state=${url.searchParams.get("state")}`);
+    expect(res.status).toBe(303);
+    expect(res.headers.get("location")).toBe("https://selorin.co/ar/admin/quotes/?tab=settings&drive=connected");
+    expect(calls[0].url).toBe("https://oauth2.googleapis.com/token");
+    expect(calls[0].body).toContain("grant_type=authorization_code");
+    expect(calls[0].body).toContain("redirect_uri=https%3A%2F%2Fselorin.co%2Fapi%2Fdrive%2Fcallback");
+    expect(setting("drive_refresh_token")).toBe("rt_1");
+    expect(((await (await admin("/api/admin/settings")).json()) as any).drive).toMatchObject({ configured: true, via: "connect", account: "office@selorin.co" });
+
+    // The state is single use.
+    expect((await callback(`code=abc&state=${url.searchParams.get("state")}`)).headers.get("location")).toContain("drive=expired");
+  });
+
+  it("refuses a callback that did not start from the settings", async () => {
+    await start();
+    expect((await callback("code=abc&state=forged")).headers.get("location")).toContain("drive=expired");
+    expect(calls).toEqual([]);
+    expect(setting("drive_refresh_token")).toBeUndefined();
+  });
+
+  it("reports a refusal, a missing Drive permission and a failed exchange", async () => {
+    let url = await start();
+    expect((await callback(`error=access_denied&state=${url.searchParams.get("state")}`)).headers.get("location")).toContain("drive=denied");
+    url = await start();
+    token.body = { refresh_token: "rt", scope: "openid email" };
+    expect((await callback(`code=c&state=${url.searchParams.get("state")}`)).headers.get("location")).toContain("drive=scope");
+    url = await start();
+    token = { status: 400, body: { error: "invalid_grant" } };
+    expect((await callback(`code=c&state=${url.searchParams.get("state")}`)).headers.get("location")).toContain("drive=token");
+    expect(setting("drive_refresh_token")).toBeUndefined();
+  });
+
+  it("starts a new root folder for another Google account, and disconnects", async () => {
+    let url = await start();
+    await callback(`code=a&state=${url.searchParams.get("state")}`);
+    db.prepare(`INSERT INTO settings (key, value, updated_at) VALUES ('drive_root_id', 'root_1', datetime('now'))`).run();
+    url = await start();
+    await callback(`code=b&state=${url.searchParams.get("state")}`); // same account keeps the root
+    expect(setting("drive_root_id")).toBe("root_1");
+    token.body = { ...token.body, refresh_token: "rt_2", id_token: idToken("other@gmail.com") };
+    url = await start();
+    await callback(`code=c&state=${url.searchParams.get("state")}`);
+    expect(setting("drive_root_id")).toBeUndefined();
+    expect(setting("drive_account")).toBe("other@gmail.com");
+
+    calls = [];
+    expect((await admin("/api/admin/drive/disconnect", "POST")).status).toBe(200);
+    expect(setting("drive_refresh_token")).toBeUndefined();
+    expect(calls[0].url).toBe("https://oauth2.googleapis.com/revoke");
+  });
+
+  it("needs the OAuth client in Cloudflare first", async () => {
+    env = { ...env, DRIVE_CLIENT_ID: undefined };
+    expect((await admin("/api/admin/drive/connect", "POST")).status).toBe(409);
+    expect((await callback("code=a&state=b")).headers.get("location")).toContain("drive=not_configured");
   });
 });
 
@@ -495,6 +604,16 @@ describe("the request portal", () => {
     expect((await portal(`/api/portal/contract?t=${T}`)).status).toBe(404); // nothing approved
   });
 
+  it("shows the request beside the proposal form", async () => {
+    const r = (await (await admin(`/api/admin/request?id=${LEAD.toLowerCase()}`)).json()) as any;
+    expect(r.request).toMatchObject({
+      leadId: LEAD, service: "التصاريح البيئية", company: "Acme", contactName: "سارة", email: "sara@acme.sa", message: "تشغيل مصنع جديد",
+      details: [{ label: "الموقع", value: "الجبيل" }], attachments: ["site.pdf"], drive: null,
+    });
+    expect((await admin("/api/admin/request?id=SEL-2026-999999")).status).toBe(404);
+    expect((await admin("/api/admin/request?id=nope")).status).toBe(404);
+  });
+
   it("validates the signature and stamp files", async () => {
     const f = new FormData();
     f.append("signature", new File([PDF], "sig.pdf", { type: "application/pdf" }));
@@ -537,6 +656,11 @@ describe("submitting a request", () => {
     expect(lead.portal_token).toMatch(/^[A-Za-z0-9_-]{24,64}$/);
     expect(fromDb(lead.quote_due_at).getTime() - Date.now()).toBeGreaterThan(2.9 * 3600_000);
     expect(mails.find((m) => m.startsWith("[dry-run email] to=sara@acme.sa "))).toContain(`https://selorin.co/ar/portal/?t=${lead.portal_token}`);
+    // The sales e-mail opens the proposal form for this request.
+    const sales = mails.find((m) => m.startsWith("[dry-run email] to=sales@selorin.co "))!;
+    expect(sales).toContain(`Upload the proposal: https://selorin.co/ar/admin/quotes/?lead=${res.requestId}&tab=new`);
+    expect(sales).toContain(`Open the project: https://selorin.co/ar/admin/quotes/?lead=${res.requestId}\n`);
+    expect(sales).toMatch(/Proposal due by: \d{1,2} \w{3}, \d{2}:\d{2} \(Riyadh\)/);
   });
 
   it("still records the request on a database without the portal migration", async () => {

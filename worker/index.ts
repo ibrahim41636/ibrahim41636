@@ -8,6 +8,7 @@ import { handleAdmin } from "../functions/api/admin";
 import { runSocialCron, type SocialEnv } from "../functions/api/social";
 import { handlePayCallbacks, runPaymentCron } from "../functions/api/payments";
 import { handlePortal, runSlaCron } from "../functions/api/portal";
+import { handleDriveCallback } from "../functions/api/drive";
 import type { ProjectEnv } from "../functions/api/projects";
 
 interface WorkerEnv extends Env, SocialEnv, ProjectEnv {
@@ -34,6 +35,11 @@ export default {
     // The client's request portal (functions/api/portal.ts) and Moyasar callbacks (functions/api/payments.ts).
     if (pathname === "/api/portal" || pathname.startsWith("/api/portal/")) return handlePortal(request, env, pathname.replace(/\/$/, ""));
     if (pathname.startsWith("/api/pay/")) return handlePayCallbacks(request, env, pathname.replace(/\/$/, ""));
+    // Google sends staff back here after connecting Drive from the settings tab (functions/api/drive.ts).
+    if (pathname === "/api/drive/callback" || pathname === "/api/drive/callback/") {
+      if (request.method !== "GET") return methodNotAllowed();
+      return handleDriveCallback(request, env);
+    }
     // IndexNow ownership file (only when the INDEXNOW_KEY secret is set).
     if (env.INDEXNOW_KEY && pathname === `/${env.INDEXNOW_KEY}.txt`) return new Response(env.INDEXNOW_KEY, { headers: { "content-type": "text/plain" } });
     return env.ASSETS.fetch(request);

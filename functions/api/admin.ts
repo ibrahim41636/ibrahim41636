@@ -19,7 +19,7 @@ function authorized(request: Request, env: Env) {
   return !!env.ADMIN_TOKEN && safeEqual(token, env.ADMIN_TOKEN);
 }
 
-const PORTAL_ADMIN = ["/api/admin/tasks", "/api/admin/meeting", "/api/admin/stage", "/api/admin/contract", "/api/admin/contract-doc", "/api/admin/settings"];
+const PORTAL_ADMIN = ["/api/admin/tasks", "/api/admin/meeting", "/api/admin/stage", "/api/admin/contract", "/api/admin/contract-doc", "/api/admin/settings", "/api/admin/request", "/api/admin/drive/connect", "/api/admin/drive/disconnect"];
 
 export async function handleAdmin(request: Request, env: SocialEnv & ProjectEnv, path: string): Promise<Response> {
   if (!env.ADMIN_TOKEN) return json(503, { ok: false, error: "admin_not_configured" });

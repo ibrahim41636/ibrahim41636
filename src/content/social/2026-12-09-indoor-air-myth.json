@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "slot": 0,
+  "pillar": "جودة الهواء الداخلي",
+  "stage": "awareness",
+  "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK574591/",
+    "https://saudigazette.com.sa/article/666382/saudi-arabia/civil-defense-urges-caution-as-thunderstorms-set-to-persist-through-tuesday",
+    "https://selorin.co/ar/services/indoor-air-quality/"
+  ],
+  "ar": {
+    "title": "الهواء النظيف شكلًا ليس بالضرورة نظيفًا",
+    "text": "منذ منتصف نوفمبر تتوالى تنبيهات المركز الوطني للأرصاد لأمطار غزيرة ورياح مثيرة للغبار في عدة مناطق. وفي هذه الأيام تُغلق النوافذ ويُعاد تدوير هواء التكييف أكثر.\n\nالغبار الدقيق PM2.5 لا يُرى بالعين. وقيم منظمة الصحة العالمية لعام 2021 هي 5 ميكروغرام/م³ كمتوسط سنوي و15 ميكروغرام/م³ خلال 24 ساعة. وهي قيم مرجعية للهواء المحيط، تُستخدم معيارًا للمقارنة عند قراءة قياسات المباني.\n\nما الذي يغيّر القراءة داخل المبنى:\n• عدد الشاغلين ووقت اليوم.\n• أحداث الغبار في الخارج وحالة المرشحات.\n• تشغيل وحدات مناولة الهواء ومعدل التهوية.\n\nتقيس سيلورين ثاني أكسيد الكربون والجسيمات الدقيقة والمركبات العضوية المتطايرة والرطوبة في المكاتب والمدارس والمستشفيات، وتقدّم خطة تحسين عملية. التفاصيل في الرابط.\n\n#جودة_الهواء_الداخلي #التهوية #الغبار #السعودية",
+    "x": "قيمة منظمة الصحة العالمية لـ PM2.5 هي 5 ميكروغرام/م³ سنويًا و15 خلال 24 ساعة. الغبار الدقيق لا يُرى، والقياس وحده يبيّن أين مبناك منها. #جودة_الهواء_الداخلي",
+    "link": "/ar/services/indoor-air-quality/",
+    "image": {
+      "template": "myth",
+      "myth": "إذا بدا الهواء داخل المبنى نظيفًا فهو آمن.",
+      "fact": "جسيمات PM2.5 لا تُرى. قيم منظمة الصحة العالمية لعام 2021 هي 5 ميكروغرام/م³ سنويًا و15 خلال 24 ساعة، ولا تعرف أين مبناك منها إلا بالقياس."
+    }
+  },
+  "en": {
+    "title": "Air that looks clean is not necessarily clean",
+    "text": "Since mid November the National Center for Meteorology has been issuing alerts for heavy rain and dust raising winds across several regions. On days like these windows stay shut and air conditioning recirculates more of the indoor air.\n\nFine dust, PM2.5, cannot be seen. The 2021 World Health Organization guideline values are 5 micrograms per cubic metre as an annual mean and 15 micrograms per cubic metre over 24 hours. They are reference values for outdoor air, used as a benchmark when reading building measurements.\n\nWhat changes the reading inside a building:\n• How many people are present and the time of day.\n• Outdoor dust events and the condition of filters.\n• How air handling units run and the ventilation rate.\n\nSelorin measures carbon dioxide, fine particles, volatile organic compounds and humidity in offices, schools and hospitals, and provides a practical improvement plan. Details at the link.\n\n#IndoorAirQuality #Ventilation #Dust #SaudiArabia",
+    "x": "The WHO 2021 guideline for PM2.5 is 5 µg/m³ a year and 15 µg/m³ over 24 hours. Fine dust cannot be seen, so only measurement shows where your building stands. #IndoorAirQuality",
+    "link": "/services/indoor-air-quality/",
+    "image": {
+      "template": "myth",
+      "myth": "If the air inside looks clean, it is safe.",
+      "fact": "PM2.5 cannot be seen. WHO 2021 guideline values are 5 µg/m³ a year and 15 µg/m³ over 24 hours, and only a measurement shows where your building stands."
+    }
+  }
+}

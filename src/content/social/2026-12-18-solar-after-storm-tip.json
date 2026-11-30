@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-18",
+  "slot": 0,
+  "pillar": "تشغيل وصيانة الطاقة المتجددة",
+  "stage": "awareness",
+  "sources": [
+    "https://gulfnews.com/world/gulf/saudi/saudi-arabia-braces-for-above-average-rainfall-warmer-weather-through-january-2027-1.500733512",
+    "https://selorin.co/ar/services/renewable-operations-maintenance/"
+  ],
+  "ar": {
+    "title": "منظومتك الشمسية بعد العاصفة: ثلاث مراجعات سريعة",
+    "text": "مع توقعات موسمية بهطول أعلى من المعتاد حتى يناير 2027، راجع منظومة الألواح الشمسية بعد كل عاصفة أو برد:\n\n• من الأرض: هل الألواح وقواعد التثبيت في مكانها؟ هل ترى كسرًا أو أغصانًا أو أتربة متراكمة؟\n• في التطبيق: هل ظهرت رسالة خطأ على العاكس؟ وهل انخفض إنتاج الأيام الأخيرة؟\n• الكابلات والعلب: هل هناك رطوبة أو تلف ظاهر؟\n\nلا تصعد إلى سطح مبلل. وإذا ظهر أي خلل فاطلب فنيًا مؤهلًا بدل الاجتهاد.\n\nتقدم سيلورين تشغيل وصيانة وفحصًا دوريًا لمنظومات الطاقة المتجددة. التفاصيل في الرابط.\n\n#الطاقة_الشمسية #الصيانة #الألواح_الشمسية #السعودية",
+    "x": "بعد كل عاصفة: راجع ثبات الألواح من الأرض، ورسائل الخطأ على العاكس، وإنتاج الأيام الأخيرة. لا تصعد إلى سطح مبلل. #الطاقة_الشمسية",
+    "link": "/ar/services/renewable-operations-maintenance/",
+    "image": {
+      "template": "tip",
+      "title": "منظومتك الشمسية بعد العاصفة",
+      "text": "افحص من الأرض ثبات الألواح وآثار البرد، وراجع رسائل الخطأ على العاكس وإنتاج الأيام الأخيرة. لا تصعد إلى سطح مبلل، واطلب فنيًا مؤهلًا عند أي شك."
+    }
+  },
+  "en": {
+    "title": "Your solar system after a storm: three quick checks",
+    "text": "With a seasonal outlook of above average rainfall through January 2027, check your solar system after every storm or hail:\n\n• From the ground: are the panels and mounting frames in place? Any breakage, branches or built up dirt?\n• In the app: is there an error message on the inverter? Has output dropped over the last few days?\n• Cables and enclosures: any moisture or visible damage?\n\nDo not climb onto a wet roof. If anything looks wrong, call a qualified technician rather than improvising.\n\nSelorin provides operation, maintenance and periodic inspection for renewable energy systems. Details at the link.\n\n#SolarEnergy #Maintenance #SolarPanels #SaudiArabia",
+    "x": "After every storm: check panel and frame stability from the ground, inverter error messages and the last few days of output. Do not climb onto a wet roof. #SolarEnergy",
+    "link": "/services/renewable-operations-maintenance/",
+    "image": {
+      "template": "tip",
+      "title": "Your solar system after a storm",
+      "text": "Check panel and frame stability from the ground, hail marks, inverter error messages and recent output. Do not climb onto a wet roof, and call a qualified technician if in doubt."
+    }
+  }
+}

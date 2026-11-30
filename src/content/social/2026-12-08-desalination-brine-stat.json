@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "slot": 0,
+  "pillar": "المحلول الملحي والمصبات",
+  "stage": "awareness",
+  "sources": [
+    "https://collections.unu.edu/view/UNU:6695",
+    "https://selorin.co/ar/services/desalination-brine-discharge/"
+  ],
+  "ar": {
+    "title": "142 مليون م³ من المحلول الملحي يوميًا: أين تصرّفه؟",
+    "text": "بحسب دراسة نُشرت عام 2019 في مجلة Science of the Total Environment، ينتج العالم نحو 142 مليون م³ يوميًا من المحلول الملحي الناتج عن التحلية، أي أعلى بنحو 50% من التقديرات السابقة. وتأتي 55% منه من السعودية والإمارات والكويت وقطر.\n\nوتقدّر الدراسة نفسها المياه المحلاة بنحو 95 مليون م³ يوميًا، أي نحو 1.5 لتر من المحلول الملحي لكل لتر ماء عذب.\n\nهذا المحلول أكثر كثافة من مياه البحر ويميل إلى الاستقرار قرب القاع، لذلك يقرر موقع المصب وتصميمه ما إذا بقيت الأعمدة الملحية والحرارية ضمن الحدود.\n\nما تقيّمه دراسة المصب:\n• التيارات والمد والعمق في موقع التصريف.\n• هل يلزم موزّع متعدد الفتحات، وإلى أي مدى يمتد النطاق المختلط.\n• برنامج رصد حول المآخذ والمصبات.\n\nتجري سيلورين دراسات النمذجة والمصبات لمحطات التحلية والطاقة والصناعة. التفاصيل في الرابط.\n\n#التحلية #المحلول_الملحي #البيئة_البحرية #السعودية",
+    "x": "142 مليون م³ يوميًا من المحلول الملحي تنتجها التحلية في العالم، و55% منها من السعودية والإمارات والكويت وقطر، بحسب دراسة 2019. موقع المصب وتصميمه يحدّدان الأثر. #التحلية",
+    "link": "/ar/services/desalination-brine-discharge/",
+    "image": {
+      "template": "stat",
+      "value": "142",
+      "label": "مليون م³ من المحلول الملحي يوميًا في العالم",
+      "context": "أعلى بنحو 50% من التقديرات السابقة. و55% منها من السعودية والإمارات والكويت وقطر.",
+      "source": "Jones وآخرون، 2019"
+    }
+  },
+  "en": {
+    "title": "142 million cubic metres of brine a day: where does it go?",
+    "text": "A 2019 study in Science of the Total Environment puts global brine output from desalination at about 142 million cubic metres a day, roughly 50% above earlier estimates. Saudi Arabia, the UAE, Kuwait and Qatar together account for 55% of it.\n\nThe same study counts about 95 million cubic metres a day of desalinated water, which works out to about 1.5 litres of brine for every litre of fresh water.\n\nBrine is denser than seawater and tends to settle near the seabed, so the location and design of the outfall decide whether salinity and heat plumes stay within limits.\n\nWhat an outfall study assesses:\n• Currents, tides and depth at the discharge point.\n• Whether a multi port diffuser is needed, and how far the mixing zone extends.\n• A monitoring programme around intakes and outfalls.\n\nSelorin runs dispersion modelling and outfall studies for desalination, power and industrial plants. Details at the link.\n\n#Desalination #Brine #MarineEnvironment #SaudiArabia",
+    "x": "Desalination produces about 142 million m³ of brine a day worldwide, and 55% comes from Saudi Arabia, the UAE, Kuwait and Qatar (2019 study). Outfall siting and design decide the impact. #Desalination",
+    "link": "/services/desalination-brine-discharge/",
+    "image": {
+      "template": "stat",
+      "value": "142",
+      "label": "million m³ of brine produced every day worldwide",
+      "context": "About 50% above earlier estimates. Saudi Arabia, the UAE, Kuwait and Qatar account for 55%.",
+      "source": "Jones et al., 2019"
+    }
+  }
+}

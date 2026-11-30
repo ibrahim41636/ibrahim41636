@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14",
+  "slot": 0,
+  "pillar": "تقييم المواقع الملوثة",
+  "stage": "consideration",
+  "sources": [
+    "https://store.astm.org/e1527-21.html",
+    "https://selorin.co/ar/services/contaminated-site-assessment/"
+  ],
+  "ar": {
+    "title": "المرحلة الأولى والثانية: ماذا يشمل كل تقييم للموقع؟",
+    "text": "قبل شراء أرض صناعية أو إعادة تطويرها، يطلب المشترون والممولون غالبًا تقييمًا للموقع على مرحلتين. والمرجع المعتمد على نطاق واسع للمرحلة الأولى هو المعيار ASTM E1527-21، وينفذه متخصص بيئي مؤهل.\n\nالمرحلة الأولى: مراجعة سجلات الموقع وتاريخه، ومقابلات، وصور جوية، وجولة ميدانية، لتحديد إن كان التلوث محتملًا وأين.\n\nالمرحلة الثانية: عينات من التربة والمياه الجوفية وأبخرة التربة، وتحاليل مخبرية، وتقييم للمخاطر. وتُجرى فقط إذا استدعت نتائج المرحلة الأولى ذلك.\n\nهذا التدرج يبقي العمل متناسبًا مع الخطر ويمنع تكاليف لا حاجة لها. وتظهر الحاجة عادة عند إعادة تطوير أرض كانت محطة وقود أو ورشة أو موقع تخزين كيميائي.\n\nتنفذ سيلورين المرحلتين لمالكي الأراضي والمطورين والمنشآت. التفاصيل في الرابط.\n\n#تقييم_التربة #التلوث #العناية_الواجبة #السعودية",
+    "x": "المرحلة الأولى من تقييم الموقع: سجلات ومقابلات وجولة ميدانية. المرحلة الثانية: عينات تربة ومياه جوفية، وتُجرى فقط إذا استدعت الأولى ذلك. مرجعها ASTM E1527-21. #تقييم_التربة",
+    "link": "/ar/services/contaminated-site-assessment/",
+    "image": {
+      "template": "myth",
+      "myth": "تقييم المرحلة الأولى يتضمن فحص التربة والمياه الجوفية.",
+      "fact": "المرحلة الأولى مراجعة سجلات ومقابلات وجولة ميدانية لتحديد احتمال التلوث. أخذ عينات التربة والمياه الجوفية يأتي في المرحلة الثانية، وفقط إذا وُجد سبب لذلك."
+    }
+  },
+  "en": {
+    "title": "Phase I and Phase II: what each site assessment covers",
+    "text": "Before buying or redeveloping industrial land, buyers and lenders often ask for a site assessment in two phases. The widely relied upon reference for Phase I is the ASTM E1527-21 standard, carried out by a qualified environmental professional.\n\nPhase I: a review of site records and history, interviews, aerial imagery and a site walkover, to decide whether contamination is likely and where.\n\nPhase II: soil, groundwater and soil vapour samples, laboratory analysis and a risk evaluation. It follows only if the Phase I findings call for it.\n\nThis staging keeps the work proportionate to the risk and avoids cost that is not needed. The need usually arises when land that was a fuel station, a workshop or a chemical store is redeveloped.\n\nSelorin carries out both phases for landowners, developers and facilities. Details at the link.\n\n#SiteAssessment #Contamination #DueDiligence #SaudiArabia",
+    "x": "Phase I site assessment: records, interviews and a site walkover. Phase II: soil and groundwater samples, only if Phase I calls for it. The Phase I reference is ASTM E1527-21. #SiteAssessment",
+    "link": "/services/contaminated-site-assessment/",
+    "image": {
+      "template": "myth",
+      "myth": "A Phase I assessment includes testing the soil and groundwater.",
+      "fact": "Phase I is a records review, interviews and a site walkover to judge whether contamination is likely. Soil and groundwater sampling belongs to Phase II, and only if there is a reason for it."
+    }
+  }
+}

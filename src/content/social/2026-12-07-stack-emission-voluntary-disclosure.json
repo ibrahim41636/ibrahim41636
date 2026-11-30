@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "slot": 0,
+  "pillar": "قياس الانبعاثات من المداخن",
+  "stage": "consideration",
+  "sources": [
+    "https://www.arabnews.pk/node/2639005",
+    "https://selorin.co/ar/services/stack-emission-monitoring/"
+  ],
+  "ar": {
+    "title": "الإفصاح الطوعي يبدأ من أرقام مداخنك",
+    "text": "أعلن المركز الوطني للرقابة على الالتزام البيئي مشروعًا للإفصاح الطوعي، يتيح للمنشأة أن تبلّغ بنفسها عن مخالفة بيئية وتصحيحها خلال مهلة تصل إلى 20 يومًا. وقد طُرح للاستشارة العامة قبل التطبيق.\n\nالفكرة تنجح فقط إذا عرفت المنشأة أرقامها قبل أي جهة أخرى. وفي المداخن لا يمكن تقدير ما يخرج من المرجل أو الفرن أو المولد بالعين.\n\nما الذي يجب أن يكون جاهزًا:\n• قائمة بمصادر الانبعاث والوقود المستخدم في كل مصدر.\n• نتائج قياس حديثة مقارنة بحدود التصريح.\n• نقاط أخذ العينات ومنصة وصول آمنة.\n• سجل معايرة الأجهزة وحمل التشغيل أثناء القياس.\n• خطة تصحيح جاهزة إذا ظهرت نتيجة فوق الحد.\n\nتقيس سيلورين انبعاثات المراجل والأفران والمولدات والمحارق، من الغبار والغازات، وتصدر تقرير الالتزام بالصيغة التي تطلبها الجهات. التفاصيل في الرابط.\n\n#قياس_الانبعاثات #الالتزام_البيئي #المداخن #السعودية",
+    "x": "مشروع الإفصاح الطوعي لدى المركز الوطني للرقابة على الالتزام البيئي يمنح المنشأة مهلة تصل إلى 20 يومًا لتصحيح مخالفة تبلّغ عنها بنفسها. وهذا يتطلب أن تعرف أرقام مداخنها أولًا. #قياس_الانبعاثات",
+    "link": "/ar/services/stack-emission-monitoring/",
+    "image": {
+      "template": "checklist",
+      "title": "قياس المداخن: ما الذي يجب أن يكون جاهزًا",
+      "kicker": "المداخن",
+      "items": [
+        "قائمة مصادر الانبعاث والوقود لكل مصدر",
+        "نتائج قياس حديثة مقارنة بحدود التصريح",
+        "نقاط أخذ العينات ومنصة وصول آمنة",
+        "سجل معايرة الأجهزة وحمل التشغيل وقت القياس",
+        "خطة تصحيح جاهزة إذا تجاوزت نتيجة الحد"
+      ]
+    }
+  },
+  "en": {
+    "title": "Voluntary disclosure starts with knowing your stack numbers",
+    "text": "The National Center for Environmental Compliance has proposed a voluntary disclosure scheme. A facility that reports its own violation would get up to 20 days to correct it. The scheme was put to public consultation before implementation.\n\nIt only works if a facility knows its numbers before anyone else does. For stacks, nobody can judge by eye what leaves a boiler, furnace or generator.\n\nWhat should be ready:\n• A list of emission sources and the fuel each one burns.\n• Recent test results compared with permit limits.\n• Sampling points and safe access to them.\n• Instrument calibration records and the operating load during testing.\n• A correction plan, in case a result comes back above a limit.\n\nSelorin tests emissions from boilers, furnaces, generators and incinerators, covering particulates and combustion gases, and issues the compliance report in the form the authorities expect. Details at the link.\n\n#EmissionTesting #Compliance #StackEmissions #SaudiArabia",
+    "x": "A proposed scheme from the National Center for Environmental Compliance would give facilities up to 20 days to fix a violation they report themselves. It only works if you know your stack numbers first. #EmissionTesting",
+    "link": "/services/stack-emission-monitoring/",
+    "image": {
+      "template": "checklist",
+      "title": "Stack testing: what to have ready",
+      "kicker": "Stack emissions",
+      "items": [
+        "List of emission sources and the fuel each burns",
+        "Recent test results against permit limits",
+        "Sampling points and safe access to them",
+        "Calibration records and load during testing",
+        "A correction plan if a result exceeds a limit"
+      ]
+    }
+  }
+}

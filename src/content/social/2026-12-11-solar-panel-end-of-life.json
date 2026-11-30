@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "slot": 0,
+  "pillar": "نهاية عمر الألواح الشمسية",
+  "stage": "awareness",
+  "sources": [
+    "https://www.irena.org/publications/2016/Jun/End-of-life-management-Solar-Photovoltaic-Panels",
+    "https://selorin.co/ar/services/solar-pv-recycling/"
+  ],
+  "ar": {
+    "title": "اسأل قبل أن تشتري: أين تذهب الألواح عند انتهاء عمرها؟",
+    "text": "قدّرت IRENA وبرنامج IEA PVPS في تقرير نُشر عام 2016 أن نفايات الألواح الشمسية قد تبلغ نحو 78 مليون طن عالميًا بحلول 2050، معظمها زجاج، وأن قيمة المواد القابلة للاسترداد قد تتجاوز 15 مليار دولار.\n\nهذا توقع قديم يقوم على افتراض نمو القدرة الشمسية المركبة، لكن الفكرة ثابتة: الألواح التي تُركَّب اليوم تحتاج غدًا إلى مسار لإعادة الاستخدام أو التدوير.\n\nقبل شراء منظومة لمنزلك أو مصنعك، اسأل:\n• من يفكّ الألواح التالفة أو المستبدلة ويستلمها؟\n• هل هناك مسار مرخّص لإعادة الاستخدام أو التدوير؟\n• هل سأحصل على سجل بما أُزيل وأين ذهب؟\n\nتضع سيلورين خطط التفكيك وإعادة الاستخدام والتدوير للألواح والعواكس والبطاريات. التفاصيل في الرابط.\n\n#الطاقة_الشمسية #إعادة_التدوير #الاقتصاد_الدائري #السعودية",
+    "x": "تقدّر IRENA أن نفايات الألواح الشمسية قد تبلغ 78 مليون طن عالميًا بحلول 2050 (تقدير 2016). اسأل قبل الشراء: من يستلم الألواح عند انتهاء عمرها؟ #الطاقة_الشمسية",
+    "link": "/ar/services/solar-pv-recycling/",
+    "image": {
+      "template": "stat",
+      "value": "78",
+      "label": "مليون طن من نفايات الألواح الشمسية بحلول 2050",
+      "context": "توقع عالمي نشرته IRENA وبرنامج IEA PVPS عام 2016. معظمها زجاج، وقيمة المواد القابلة للاسترداد قد تتجاوز 15 مليار دولار.",
+      "source": "IRENA وIEA PVPS، 2016"
+    }
+  },
+  "en": {
+    "title": "Ask before you buy: where do the panels go at end of life?",
+    "text": "A 2016 report by IRENA and the IEA PVPS programme estimated that solar panel waste could reach about 78 million tonnes worldwide by 2050, mostly glass, and that the value of recoverable materials could exceed 15 billion US dollars.\n\nIt is an older projection that rests on assumptions about installed solar capacity, but the point stands: panels installed today will need a reuse or recycling route tomorrow.\n\nBefore you buy a system for your home or factory, ask:\n• Who removes and takes back damaged or replaced panels?\n• Is there a licensed reuse or recycling route?\n• Will I receive a record of what was removed and where it went?\n\nSelorin prepares decommissioning, reuse and recycling plans for panels, inverters and batteries. Details at the link.\n\n#SolarEnergy #Recycling #CircularEconomy #SaudiArabia",
+    "x": "IRENA estimated in 2016 that solar panel waste could reach 78 million tonnes worldwide by 2050. Before you buy, ask who takes the panels back at end of life. #SolarEnergy",
+    "link": "/services/solar-pv-recycling/",
+    "image": {
+      "template": "stat",
+      "value": "78",
+      "label": "million tonnes of solar panel waste by 2050",
+      "context": "A global projection published by IRENA and IEA PVPS in 2016. Mostly glass, and recoverable materials could be worth over 15 billion US dollars.",
+      "source": "IRENA and IEA PVPS, 2016"
+    }
+  }
+}

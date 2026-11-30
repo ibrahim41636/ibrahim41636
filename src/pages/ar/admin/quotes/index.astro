@@ -35,6 +35,7 @@ import Base from "@/layouts/Base.astro";
 
         <!-- ------------------------------------------------ new proposal -->
         <section data-pane="new" hidden>
+          <div class="card q-lead" data-req hidden></div>
           <form class="card q-form" data-create>
             <h2>عرض فني ومالي جديد</h2>
             <div class="q-grid">
@@ -71,14 +72,20 @@ import Base from "@/layouts/Base.astro";
               <p class="q-totals" data-totals></p>
             </fieldset>
 
-            <label>ملفات العرض الفني والمالي (PDF أو Word أو Excel، حتى 5 ملفات و10 ميجابايت)
-              <input name="files" type="file" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.zip" />
-            </label>
+            <fieldset class="q-plan q-files">
+              <legend>ملفات العرض</legend>
+              <div class="q-grid">
+                <label>العرض الفني (PDF أو Word)<input name="technical" type="file" accept=".pdf,.doc,.docx,.zip" /></label>
+                <label>العرض المالي (PDF أو Word أو Excel)<input name="financial" type="file" accept=".pdf,.doc,.docx,.xls,.xlsx" /></label>
+                <label>ملفات أخرى (اختياري)<input name="extra" type="file" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.zip" /></label>
+              </div>
+              <p class="muted adm-hint">حتى 5 ملفات و10 ميجابايت للمجموع. تصل العميل مرفقة ببريد العرض وتظهر في بوابته، وتُحفظ في مجلد الطلب على Google Drive.</p>
+            </fieldset>
             <label>التعديلات في هذا الإصدار (للعرض المحدّث، تظهر للعميل في البوابة)
               <textarea name="revisionNote" rows="3" maxlength="1000" placeholder="مثال: خصم 5% وتقسيم الدفعة الثانية على مرحلتين بناءً على الاجتماع"></textarea>
             </label>
             <label class="q-check"><input type="checkbox" name="final" value="1" /> عرض نهائي: يظهر للعميل خيار الموافقة والسداد فقط، بدون اجتماع أو طلب خصم</label>
-            <p class="muted adm-hint">تُرسل الملفات للعميل مرفقة بالبريد مع رابط بوابته، وتُحفظ نسخة في مجلد الطلب على Google Drive إن كان مفعلاً. يمكن للعميل طلب خصم أو تقسيم دفعات مرة واحدة فقط، وبعدها يكون أي عرض جديد للطلب نهائياً تلقائياً ويحل محل السابق.</p>
+            <p class="muted adm-hint">يصل العرض للعميل بالبريد مع رابط بوابته. يمكن للعميل طلب خصم أو تقسيم دفعات مرة واحدة فقط، وبعدها يكون أي عرض جديد للطلب نهائياً تلقائياً ويحل محل السابق.</p>
             <button class="btn" type="submit" data-send>إرسال العرض للعميل</button>
           </form>
         </section>
@@ -121,6 +128,11 @@ import Base from "@/layouts/Base.astro";
             <button class="btn" type="submit">حفظ الإعدادات</button>
           </form>
           <div class="card q-form" style="margin-top:var(--space-5)">
+            <h2>أرشيف Google Drive</h2>
+            <p class="muted adm-hint">مجلد لكل طلب فيه ملخص الطلب ومرفقاته، وملفات العروض، والعقد، ونسخة العميل الموقعة. يرى الموقع فقط الملفات التي ينشئها هو في حسابك.</p>
+            <div data-drive></div>
+          </div>
+          <div class="card q-form" style="margin-top:var(--space-5)">
             <h2>حالة الربط</h2>
             <ul class="adm-status" data-status></ul>
           </div>
@@ -130,7 +142,17 @@ import Base from "@/layouts/Base.astro";
   </section>
 
   <style is:global>
-    [data-panel][hidden], [data-pane][hidden], .adm-login[hidden], .count[hidden] { display: none; }
+    [data-panel][hidden], [data-pane][hidden], .adm-login[hidden], .count[hidden], [data-req][hidden] { display: none; }
+    .q-lead { margin-bottom: var(--space-5); }
+    .q-lead h2 { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0; font-size: var(--fs-h4); }
+    .q-lead .meta { font-size: var(--fs-14); color: var(--c-muted); margin: 6px 0 0; }
+    .q-lead-list { display: grid; grid-template-columns: minmax(110px, 190px) 1fr; gap: 6px 16px; margin: 14px 0 0; font-size: var(--fs-14); }
+    .q-lead-list dt { color: var(--c-muted); }
+    .q-lead-list dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .pill.urgent { background: #fde2e0; color: #8c1d13; }
+    [data-drive] .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    [data-drive] code { font-size: var(--fs-14); background: var(--c-paper-2); padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+    @media (max-width: 600px) { .q-lead-list { grid-template-columns: 1fr; } .q-lead-list dd { margin-bottom: 8px; } }
     .adm-login { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: var(--space-6); }
     .adm-login input, .q-form input, .q-form select, .q-form textarea, .adm-bar input, .q-card input, .q-card select, .q-card textarea { padding: 10px 12px; border: 1px solid var(--c-line); border-radius: var(--radius-sm); font: inherit; background: #fff; }
     .adm-msg { padding: 10px 14px; border-radius: var(--radius-sm); background: var(--c-mint); margin-top: var(--space-5); white-space: pre-line; }
@@ -151,12 +173,12 @@ import Base from "@/layouts/Base.astro";
     .q-form label.q-check input { width: auto; }
     .q-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-4); }
     .q-grid input, .q-form > label input, .q-form > label textarea { width: 100%; min-width: 0; box-sizing: border-box; }
-    .q-plan { border: 1px solid var(--c-line); border-radius: var(--radius-sm); padding: var(--space-4); margin: 0; min-width: 0; display: grid; gap: var(--space-3); }
+    .q-plan { border: 1px solid var(--c-line); border-radius: var(--radius-sm); padding: var(--space-4); margin: 0; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
     .q-plan legend { font-weight: 600; padding: 0 6px; }
     .q-plan p { margin: 0; }
     .q-presets { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: var(--fs-14); }
     .q-presets .btn, .q-plan .btn, .q-card .btn { min-height: 36px; padding: 0 12px; font-size: var(--fs-14); }
-    .q-stages { margin: 0; padding-inline-start: 24px; display: grid; gap: 8px; }
+    .q-stages { margin: 0; padding-inline-start: 24px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
     .q-stages li { display: flex; gap: 8px; align-items: center; }
     .q-stages input { flex: 1; min-width: 0; }
     .wrap { overflow-x: auto; }
@@ -184,7 +206,7 @@ import Base from "@/layouts/Base.astro";
     .task .row { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .task .row .btn { min-height: 36px; padding: 0 12px; font-size: var(--fs-14); }
     .task .row input { padding: 7px 10px; border: 1px solid var(--c-line); border-radius: var(--radius-sm); font: inherit; }
-    .q-card { border: 1px solid var(--c-line); border-radius: var(--radius); background: #fff; padding: var(--space-4); margin-bottom: var(--space-4); display: grid; gap: var(--space-3); }
+    .q-card { border: 1px solid var(--c-line); border-radius: var(--radius); background: #fff; padding: var(--space-4); margin-bottom: var(--space-4); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
     .q-old { background: var(--c-paper-2); }
     .q-old summary { cursor: pointer; list-style: none; }
     .q-old summary::-webkit-details-marker { display: none; }
@@ -279,8 +301,37 @@ import Base from "@/layouts/Base.astro";
       if (name === "projects") loadProjects();
       if (name === "tasks") loadTasks();
       if (name === "settings") loadSettings();
+      if (name === "new") loadRequest($("[name=leadId]").value);
     }
     document.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => tab(b.dataset.tab)));
+
+    // ------------------------------------------------ the request beside the proposal form
+    async function loadRequest(value) {
+      const box = $("[data-req]");
+      const id = (value || "").trim().toUpperCase();
+      if (!/^SEL-\d{4}-\d{6}$/.test(id)) { box.hidden = true; box.dataset.id = ""; return; }
+      if (box.dataset.id === id) { box.hidden = false; return; }
+      try {
+        const { request: r } = await api(`/api/admin/request?id=${encodeURIComponent(id)}`);
+        if ($("[name=leadId]").value.trim().toUpperCase() !== id) return; // the field changed meanwhile
+        const rows = [
+          ["الجهة", r.company], ["مقدم الطلب", [r.contactName, r.jobTitle].filter(Boolean).join("، ")], ["البريد", r.email], ["الجوال", r.phone],
+          ["القطاع", r.industry], ["الموقع", r.location], ...r.details.map((d) => [d.label, d.value]), ["الوصف", r.message],
+          ["المرفقات", r.attachments.length ? `${r.attachments.join("، ")} (في بريد الطلب${r.drive ? " وفي مجلده على Drive" : ""})` : "لا يوجد"],
+        ].filter(([, v]) => v);
+        box.replaceChildren(...[
+          el("h2", {}, "الطلب ", el("bdi", { class: "ltr", text: r.leadId }), r.urgent ? el("span", { class: "pill urgent", text: "عاجل" }) : null),
+          el("p", { class: "meta" }, dotted([r.service, `قُدّم ${date(r.submittedAt)}`, r.quoteDueAt ? `موعد العرض ${date(r.quoteDueAt)}` : null, r.lang === "en" ? "قدّمه العميل بالإنجليزية" : null])),
+          el("dl", { class: "q-lead-list" }, rows.flatMap(([k, v]) => [el("dt", { text: k }), el("dd", {}, el("bdi", { text: v }))])),
+          r.drive ? el("p", { style: "margin-top:12px" }, el("a", { class: "btn btn--ghost", href: r.drive, target: "_blank", rel: "noopener", text: "مجلد الطلب على Drive" })) : null,
+        ].filter(Boolean));
+        box.dataset.id = id;
+        box.hidden = false;
+        const title = $("[name=title]");
+        if (!title.value) title.value = [r.service, r.company].filter(Boolean).join(" · ").slice(0, 160);
+      } catch (err) { box.hidden = true; box.dataset.id = ""; msg(err.message, true); }
+    }
+    $("[name=leadId]").addEventListener("change", (e) => loadRequest(e.target.value));
 
     // ------------------------------------------------ tasks and timers
     let tasks = [];
@@ -420,6 +471,9 @@ import Base from "@/layouts/Base.astro";
       if (stages.some((s) => !s)) return msg("اكتب اسماً لكل مرحلة أو احذفها", true);
       if (plan.some((r) => r.trigger === "milestone" && !r.stage)) return msg(ERR.plan_stage_link, true);
       const total = sub + Math.round(sub * 0.15);
+      const files = [...f.technical.files, ...f.financial.files, ...f.extra.files];
+      if (files.length > 5) return msg(ERR.files_too_many, true);
+      if (!files.length && !confirm("لم ترفق ملف العرض الفني ولا المالي. إرسال العرض بدون ملفات؟")) return;
       if (!confirm(`سيُرسل العرض إلى بريد العميل وبوابته بإجمالي ${sar(total)} شامل الضريبة، في ${stages.length} مراحل تنفيذ. متابعة؟`)) return;
       const data = new FormData();
       for (const k of ["title", "subtotal", "validDays", "revisionNote"]) data.set(k, f[k].value.trim());
@@ -427,13 +481,13 @@ import Base from "@/layouts/Base.astro";
       data.set("plan", JSON.stringify(plan));
       data.set("stages", JSON.stringify(stages));
       if (f.final.checked) data.set("final", "1");
-      for (const file of f.files.files) data.append("files", file);
+      for (const file of files) data.append("files", file);
       const send = $("[data-send]"); send.disabled = true;
       try {
         const r = await post("/api/admin/quotes", data);
         msg(`أُرسل العرض ${r.quoteId} للعميل بإجمالي ${sar(r.total)}${r.negotiable ? "، ويمكنه طلب اجتماع أو طلب خصم مرة واحدة" : "، وهو عرض نهائي"}${r.replaces ? `، وحل محل العرض ${r.replaces}` : ""}.`);
         $("[data-filter]").value = data.get("leadId");
-        f.final.checked = false; f.title.value = ""; f.subtotal.value = ""; f.files.value = ""; f.revisionNote.value = ""; totals();
+        f.final.checked = false; f.title.value = ""; f.subtotal.value = ""; f.technical.value = ""; f.financial.value = ""; f.extra.value = ""; f.revisionNote.value = ""; totals();
         loadTasks();
         tab("projects");
       } catch (err) { msg(err.message, true); } finally { send.disabled = false; }
@@ -581,15 +635,53 @@ import Base from "@/layouts/Base.astro";
         const sig = $("[data-sig]"), stamp = $("[data-stamp]");
         sig.hidden = !r.signature; if (r.signature) sig.src = r.signature;
         stamp.hidden = !r.stamp; if (r.stamp) stamp.src = r.stamp;
+        driveBox(r.drive);
         const st = $("[data-status]");
         st.replaceChildren(
-          el("li", { text: `Google Drive: ${r.drive.configured ? "مربوط" : "غير مربوط (أضف DRIVE_CLIENT_ID وDRIVE_CLIENT_SECRET وDRIVE_REFRESH_TOKEN في Cloudflare)"}` }, r.drive.root ? el("span", {}, " · ", el("a", { href: r.drive.root, target: "_blank", rel: "noopener", text: "المجلد الرئيسي" })) : null),
+          el("li", { text: `Google Drive: ${r.drive.configured ? "مربوط" : r.drive.client ? "جاهز للربط من زر «ربط Google Drive»" : "غير مربوط (أضف DRIVE_CLIENT_ID وDRIVE_CLIENT_SECRET في Cloudflare)"}` }),
           el("li", { text: `الدفع عبر ميسّر: ${r.payments === "live" ? "مفعّل (حقيقي)" : r.payments === "test" ? "وضع التجربة" : "غير مفعّل (أضف MOYASAR_SECRET_KEY)"}` }),
           el("li", { text: `مدة خطوات الفريق: ${r.slaHours} ساعات (QUOTE_SLA_HOURS)` }),
           el("li", { text: `التوقيع: ${r.signature ? "مرفوع" : "غير مرفوع"} · الختم: ${r.stamp ? "مرفوع" : "غير مرفوع"}` }),
         );
       } catch (err) { msg(err.message, true); }
     }
+    function driveBox(d) {
+      const box = $("[data-drive]");
+      const connect = (label, ghost) => btn(label, async () => {
+        try { const r = await post("/api/admin/drive/connect", {}); location.href = r.url; } catch (err) { msg(err.message, true); }
+      }, ghost);
+      if (!d.client) {
+        box.replaceChildren(
+          el("p", { text: "غير مربوط. أضف أولاً سرّين في Cloudflare: DRIVE_CLIENT_ID وDRIVE_CLIENT_SECRET (من OAuth client في Google Cloud)، ثم ارجع هنا واضغط «ربط Google Drive». الخطوات في دليل التشغيل docs/payments-ar.md." }),
+          el("p", {}, "عنوان العودة الذي يُضاف في Google (Authorized redirect URI): ", el("code", { class: "ltr", dir: "ltr", text: d.redirect })),
+        );
+        return;
+      }
+      if (!d.configured) {
+        box.replaceChildren(
+          el("p", { text: "المفاتيح موجودة. اضغط الزر، وسجّل الدخول بحساب Google الخاص بالشركة، ووافق على صلاحية الملفات." }),
+          el("p", {}, connect("ربط Google Drive", false)),
+          el("p", { class: "muted adm-hint" }, "إن ظهر خطأ redirect_uri_mismatch فأضف في Google هذا العنوان: ", el("code", { class: "ltr", dir: "ltr", text: d.redirect })),
+        );
+        return;
+      }
+      box.replaceChildren(
+        el("p", {}, "مربوط", d.account ? el("span", {}, " بحساب ", el("bdi", { class: "ltr", text: d.account })) : d.via === "secret" ? " عبر DRIVE_REFRESH_TOKEN" : "", "."),
+        el("p", { class: "row" },
+          d.root ? el("a", { class: "btn btn--ghost", href: d.root, target: "_blank", rel: "noopener", text: "فتح مجلد الطلبات" }) : el("span", { class: "muted", text: "يُنشأ مجلد الطلبات مع أول ملف يُحفظ." }),
+          " ", connect(d.via === "connect" ? "إعادة الربط" : "ربط بحساب آخر", true),
+          d.via === "connect" ? btn("فصل الربط", () => act("/api/admin/drive/disconnect", {}, "فصل Google Drive؟ تبقى الملفات المحفوظة في Drive كما هي، ويتوقف حفظ الملفات الجديدة.", "فُصل الربط.").then(loadSettings)) : null),
+      );
+    }
+    const DRIVE_RESULT = {
+      connected: ["تم ربط Google Drive. ستُحفظ ملفات كل طلب في مجلده تلقائياً.", false],
+      denied: ["أُلغي الربط من صفحة Google. اضغط «ربط Google Drive» للمحاولة مرة أخرى.", true],
+      expired: ["انتهت صلاحية محاولة الربط. اضغط «ربط Google Drive» مرة أخرى.", true],
+      token: ["رفضت Google إكمال الربط. تأكد من DRIVE_CLIENT_ID وDRIVE_CLIENT_SECRET ومن عنوان العودة في Google، ثم أعد المحاولة.", true],
+      scope: ["لم تُمنح صلاحية الملفات. أعد الربط وفعّل خيار Google Drive في صفحة الموافقة.", true],
+      no_refresh: ["لم تُرجع Google رمز ربط دائماً. أزل وصول التطبيق من myaccount.google.com/permissions ثم أعد الربط.", true],
+      not_configured: ["أضف DRIVE_CLIENT_ID وDRIVE_CLIENT_SECRET في Cloudflare أولاً.", true],
+    };
     $("[data-settings]").addEventListener("submit", async (e) => {
       e.preventDefault();
       const form = e.currentTarget;
@@ -599,10 +691,19 @@ import Base from "@/layouts/Base.astro";
 
     // ------------------------------------------------ session
     function logout() { token = ""; sessionStorage.removeItem(KEY); $("[data-panel]").hidden = true; $("[data-login]").hidden = false; }
+    // Deep links: ?lead=ID opens the project, ?lead=ID&tab=new the proposal form (from the sales e-mail),
+    // ?tab=settings&drive=result comes back from Google after connecting Drive.
     function start() {
       $("[data-login]").hidden = true; $("[data-panel]").hidden = false;
-      const qp = new URLSearchParams(location.search).get("lead");
-      if (qp) { $("[name=leadId]").value = qp; $("[data-filter]").value = qp; tab("projects"); loadTasks(); } else tab("tasks");
+      const qs = new URLSearchParams(location.search);
+      const qp = (qs.get("lead") || "").toUpperCase(), want = qs.get("tab"), drive = qs.get("drive");
+      if (qp) { $("[name=leadId]").value = qp; $("[data-filter]").value = qp; }
+      if (want === "new" && qp) { tab("new"); loadTasks(); msg(`جهّز العرض للطلب ${qp}: القيمة ومراحل التنفيذ والدفعات، وارفع ملفي العرض الفني والمالي، ثم اضغط «إرسال العرض للعميل».`); }
+      else if (want === "settings") tab("settings");
+      else if (qp) { tab("projects"); loadTasks(); }
+      else tab("tasks");
+      if (drive && DRIVE_RESULT[drive]) msg(...DRIVE_RESULT[drive]);
+      if (drive) history.replaceState(null, "", location.pathname + (qp ? `?lead=${encodeURIComponent(qp)}` : ""));
     }
     $("[data-login]").addEventListener("submit", (e) => { e.preventDefault(); token = $("#adm-token").value.trim(); sessionStorage.setItem(KEY, token); start(); });
     $("[data-refresh]").onclick = loadProjects;

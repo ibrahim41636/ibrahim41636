@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildLead, emailSubject, emailHtml, emailText, formatLeadId, clean } from "../src/lib/lead";
+import { buildLead, emailSubject, emailHtml, emailText, formatLeadId, clean, staffLinks } from "../src/lib/lead";
 import { fieldsFor } from "../src/lib/forms";
 
 const values = {
@@ -29,6 +29,22 @@ describe("lead", () => {
     const html = emailHtml(lead);
     expect(html).toContain("Acme &lt;b&gt;Industries&lt;/b&gt;");
     expect(html).not.toContain("<b>Industries</b>");
+  });
+  it("links the sales e-mail to the proposal form, with the deadline in Riyadh time", () => {
+    const staff = staffLinks("https://selorin.co", lead.leadId, new Date("2026-10-05T12:30:00Z"));
+    expect(staff).toEqual({
+      proposal: "https://selorin.co/ar/admin/quotes/?lead=SEL-2026-000123&tab=new",
+      project: "https://selorin.co/ar/admin/quotes/?lead=SEL-2026-000123",
+      due: "5 Oct, 15:30",
+    });
+    const html = emailHtml(lead, staff);
+    expect(html).toContain('href="https://selorin.co/ar/admin/quotes/?lead=SEL-2026-000123&amp;tab=new"');
+    expect(html).toContain("Upload the proposal");
+    expect(html).not.toContain("Reply directly to this email");
+    expect(emailText(lead, staff).startsWith("NEXT STEP\nUpload the proposal: https://selorin.co/ar/admin/quotes/?lead=SEL-2026-000123&tab=new")).toBe(true);
+    // Without links (no database, or the Drive summary) the e-mail is as before.
+    expect(emailHtml(lead)).toContain("Reply directly to this email to respond to Sara Ali.");
+    expect(emailText(lead)).not.toContain("NEXT STEP");
   });
   it("includes every required section in the text email", () => {
     const text = emailText(lead);

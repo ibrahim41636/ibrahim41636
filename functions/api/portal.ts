@@ -20,7 +20,11 @@
 //   POST /api/admin/contract {quoteId} start the work before the signed copy arrives
 //   GET  /api/admin/contract-doc?quote=ID   the contract as the client sees it
 //   GET  /api/admin/settings, POST (multipart)  contract profile, signature and stamp images
+//   GET  /api/admin/request?id=       the request as submitted, shown beside the proposal form
+//   POST /api/admin/drive/connect     Google's consent URL for the one-click Drive connection
+//   POST /api/admin/drive/disconnect  remove that connection
 import { json } from "./request";
+import type { Lead } from "../../src/lib/lead";
 import { checkUploads, extensionOf, safeName as uploadName, type CheckedFile } from "../../src/lib/uploads";
 import { LEAD_ID, normalizeEmail } from "../../src/lib/tracking";
 import { TOKEN, parseChangeRequest, staffEmail } from "../../src/lib/payments";
@@ -28,9 +32,9 @@ import {
   MEETING_MODE_LABELS, addHours, contractNumber, dbTime, fromDb, ltr, meetingScheduledEmail, parseContractDetails, parseMeetingRequest, portalLinkEmail, slaHours, staffNote,
   validImage, type MeetingMode,
 } from "../../src/lib/portal";
-import { archive, driveConfigured, folderUrl } from "./drive";
+import { archive, callbackUrl, connectUrl, disconnect, driveClient, driveStatus, folderUrl } from "./drive";
 import {
-  ProjectError, addEvent, advanceWork, completeStage, contractOf, ensurePortalToken, getSetting, invoiceUrl, issueContract, leadByPortal, leadLang, leadOf,
+  ProjectError, addEvent, advanceWork, completeStage, contractOf, ensurePortalToken, getSetting, invoiceUrl, issueContract, leadByPortal, leadLang, leadOf, leadPayload,
   liveQuote, mail, makeDue, meetingsOf, milestonesOf, paymentMode, portalLink, projectView, quietly, quoteOf, quotesOf, renderContract, salesEmail, serviceName,
   setSetting, siteOrigin, sync, today, type ContractRow, type LeadRow, type MeetingRow, type ProjectEnv, type QuoteRow, type StageRow,
 } from "./projects";
@@ -383,8 +387,37 @@ export async function handlePortalAdmin(request: Request, env: ProjectEnv, path:
       const rootId = env.DRIVE_ROOT_FOLDER_ID || root;
       return json(200, {
         ok: true, profile: p, signature: validImage(signature) ? signature : null, stamp: validImage(stamp) ? stamp : null,
-        drive: { configured: driveConfigured(env), root: rootId ? folderUrl(rootId) : null }, payments: paymentMode(env), slaHours: slaHours(env.QUOTE_SLA_HOURS),
+        drive: { ...(await driveStatus(env)), root: rootId ? folderUrl(rootId) : null, redirect: callbackUrl(siteOrigin(request, env)) },
+        payments: paymentMode(env), slaHours: slaHours(env.QUOTE_SLA_HOURS),
       });
+    }
+
+    if (path === "/api/admin/request" && request.method === "GET") {
+      const id = (new URL(request.url).searchParams.get("id") ?? "").trim().toUpperCase();
+      const lead = LEAD_ID.test(id) ? await leadOf(env, id) : null;
+      if (!lead) return json(404, { ok: false, error: "lead_not_found" });
+      const p = leadPayload(lead) as Partial<Lead>;
+      const text = (v: unknown, max = 4000) => (typeof v === "string" ? v.slice(0, max) : "");
+      return json(200, {
+        ok: true,
+        request: {
+          leadId: lead.lead_id, service: serviceName(lead, "ar"), company: lead.company ?? "", contactName: lead.contact_name, jobTitle: text(p.jobTitle, 200),
+          email: lead.email, phone: lead.phone ?? "", location: text(p.location, 200), industry: text(p.industry, 200), urgent: !!p.urgent, lang: p.lang === "en" ? "en" : "ar",
+          message: text(p.message), submittedAt: lead.submitted_at, quoteDueAt: lead.quote_due_at, status: lead.status, drive: lead.drive_folder_url,
+          details: Array.isArray(p.details) ? p.details.slice(0, 40).map((d) => ({ label: text(d?.label, 200), value: text(d?.value, 2000) })) : [],
+          attachments: Array.isArray(p.attachments) ? p.attachments.slice(0, 10).map((a) => text(a?.name, 200)) : [],
+        },
+      });
+    }
+
+    if (path === "/api/admin/drive/connect" && request.method === "POST") {
+      if (!driveClient(env)) return json(409, { ok: false, error: "drive_client_missing" });
+      return json(200, { ok: true, url: await connectUrl(env, siteOrigin(request, env)) });
+    }
+
+    if (path === "/api/admin/drive/disconnect" && request.method === "POST") {
+      await disconnect(env);
+      return json(200, { ok: true });
     }
 
     if (path === "/api/admin/settings" && request.method === "POST") {

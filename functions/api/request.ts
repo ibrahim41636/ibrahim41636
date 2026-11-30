@@ -3,7 +3,7 @@
 // Layers: origin check (CSRF) → body size cap → honeypot + time trap → Turnstile →
 // rate limit → server-side validation → upload validation → lead ID → email + optional webhook.
 import { validate, type FormKind, type Values } from "../../src/lib/forms";
-import { buildLead, confirmationEmail, emailHtml, emailSubject, emailText, formatLeadId, type Lead } from "../../src/lib/lead";
+import { buildLead, confirmationEmail, emailHtml, emailSubject, emailText, formatLeadId, staffLinks, type Lead } from "../../src/lib/lead";
 import { checkUploads, type CheckedFile } from "../../src/lib/uploads";
 import { newToken, portalUrl } from "../../src/lib/payments";
 import { dbTime, slaHours } from "../../src/lib/portal";
@@ -181,10 +181,14 @@ export async function handleRequestPost(request: Request, env: Env, waitUntil: (
   const leadId = await nextLeadId(env, now);
   const lead = buildLead({ leadId, kind, values, fields, now, attachments: uploads.files.map(({ name, size, type }) => ({ name, size, type })) });
 
+  // Service requests: the sales e-mail opens the proposal form in the staff project centre.
+  const site = env.SITE_URL || new URL(request.url).origin;
+  const staff = kind === "request" && env.DB ? staffLinks(site, leadId, new Date(now.getTime() + slaHours(env.QUOTE_SLA_HOURS) * 3600_000)) : undefined;
+
   let delivered = false;
   let reason = "";
   try {
-    await sendEmail(env, { to: env.SALES_EMAIL ?? "sales@selorin.co", subject: emailSubject(lead), text: emailText(lead), html: emailHtml(lead), replyTo: lead.email, files: uploads.files });
+    await sendEmail(env, { to: env.SALES_EMAIL ?? "sales@selorin.co", subject: emailSubject(lead), text: emailText(lead, staff), html: emailHtml(lead, staff), replyTo: lead.email, files: uploads.files });
     delivered = true;
   } catch (err) {
     console.error("lead email failed", leadId, err);
@@ -212,7 +216,6 @@ export async function handleRequestPost(request: Request, env: Env, waitUntil: (
       }).catch((e) => console.error("lead webhook failed", e));
     }
     if (delivered && env.SEND_CONFIRMATION === "true") {
-      const site = env.SITE_URL || new URL(request.url).origin;
       const c = confirmationEmail(lead, portalToken ? portalUrl(site, lead.lang, portalToken) : undefined);
       await sendEmail(env, { to: lead.email, subject: c.subject, text: c.text, replyTo: env.SALES_EMAIL ?? "sales@selorin.co" }).catch((e) => console.error("confirmation failed", e));
     }

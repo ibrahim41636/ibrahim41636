@@ -22,7 +22,8 @@ export interface Env extends DriveEnv {
   LEAD_WEBHOOK_SECRET?: string;
   DB?: D1Database; // optional: lead log + sequential IDs + rate limiting
   EMAIL_DRY_RUN?: string; // "true" in local development: log emails instead of sending
-  ADMIN_TOKEN?: string; // secret for the staff dashboard (/ar/admin/) that updates request statuses
+  ADMIN_TOKEN?: string; // optional secret for the staff pages (/ar/admin/); staff normally sign in by e-mail link
+  STAFF_EMAILS?: string; // comma-separated addresses that may receive a staff sign-in link (default SALES_EMAIL)
 }
 
 const MAX_BODY = 12 * 1024 * 1024;

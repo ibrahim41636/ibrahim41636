@@ -1,0 +1,30 @@
+---
+// Saudi Arabia coverage map: the drawn map (public/images/ksa-map.svg, built by scripts/ksa-map.mjs from
+// Natural Earth data) with the cities we serve placed on top as real text, so labels stay readable at
+// every width and follow the page language.
+import { CITIES, WIDTH, HEIGHT, pinPosition } from "@/data/ksa-map";
+import type { Lang } from "@/i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ar = lang === "ar";
+---
+<figure class="ksa-map" style={`aspect-ratio:${WIDTH} / ${HEIGHT}`}>
+  <img src="/images/ksa-map.svg" alt="" width={WIDTH} height={HEIGHT} loading="lazy" decoding="async" />
+  <ul class="ksa-pins" aria-label={ar ? "المدن التي نخدمها على خريطة المملكة" : "Cities we serve across Saudi Arabia"}>
+    {CITIES.map((c) => {
+      const p = pinPosition(c);
+      return (
+        <li class:list={["ksa-pin", `ksa-pin--${c.side}`, { "ksa-pin--capital": c.capital }]} style={`left:${p.left}%;top:${p.top}%`}>
+          <span class="ksa-dot" aria-hidden="true"></span>
+          <span class="ksa-name">{ar ? c.ar : c.en}</span>
+        </li>
+      );
+    })}
+  </ul>
+  <figcaption class="ksa-caption">
+    <span class="ksa-title" dir="ltr">SAUDI ARABIA</span>
+    <span class="ksa-sub">{ar ? "المملكة العربية السعودية" : "Kingdom of Saudi Arabia"}</span>
+    <span class="ksa-coord" dir="ltr">23.8859° N / 45.0792° E</span>
+  </figcaption>
+  <small class="ksa-credit" dir="ltr">Map data: Natural Earth</small>
+</figure>

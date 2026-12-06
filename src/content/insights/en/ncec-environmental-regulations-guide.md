@@ -110,7 +110,7 @@ The [Executive Regulation for Environmental Service Providers](https://istitlaa.
 
 The [Executive Regulation for Ozone-Depleting Substances and Hydrofluorocarbons](https://www.uqn.gov.sa/details?p=17837) covers activities, appliances and equipment involving these substances, which NCEC regulates and monitors, including the permits and licences needed before such activities.
 
-**What to do:** inventory your refrigeration and air-conditioning equipment and its gases, and document maintenance and gas recovery. See [environmental compliance](/services/environmental-compliance/).
+**What to do:** inventory your refrigeration and air-conditioning equipment and its gases, and document maintenance and gas recovery. See [environmental compliance](/services/environmental-compliance/), and for detail our [guide to ozone-depleting substances and refrigerants](/insights/ozone-depleting-substances-refrigerants-saudi-arabia/).
 
 ## In short: a five-step compliance plan
 

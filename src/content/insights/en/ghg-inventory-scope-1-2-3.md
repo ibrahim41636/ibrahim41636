@@ -85,7 +85,7 @@ Calculate emissions by scope, source and facility. Then review: compare with any
 ## Common pitfalls
 
 - Choosing boundaries informally, then finding they cannot be applied consistently across the group
-- Missing small but material sources such as refrigerant leaks or backup generators
+- Missing small but material sources such as refrigerant leaks or backup generators. For a refrigerant register and what the Saudi regulation requires, see our [guide to ozone-depleting substances and refrigerants](/insights/ozone-depleting-substances-refrigerants-saudi-arabia/)
 - Double counting between scopes, for example on-site generation reported in both Scope 1 and Scope 2
 - Using outdated or inappropriate emission factors without recording their source
 - Relying on one person's spreadsheet with no documentation, which makes the inventory impossible to verify or repeat

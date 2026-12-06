@@ -74,6 +74,7 @@ Search volumes are Google Keyword Planner averages for Saudi Arabia (via Ryze AI
 |---|---|---|---|
 | المركز الوطني للرقابة على الالتزام البيئي (12,100/month) / لوائح المركز / اللوائح التنفيذية لنظام البيئة | NCEC regulations (30/month) | `/ar/insights/ncec-environmental-regulations-guide/` | largest query in the market; much of it is navigational or job-seeking, so the guide answers «ماذا تتطلب كل لائحة»; Ads exclude وظائف/توظيف |
 | اللائحة التنفيذية لجودة الهواء / اختبار المداخن السنوي | Saudi air quality regulation, stationary source emissions | `/ar/insights/air-quality-regulation-stationary-sources-saudi-arabia/` | first regulation deep-dive; links back to the NCEC guide and on to stack emission testing, which keeps «قياس انبعاثات المداخن» |
+| المواد المستنفدة لطبقة الأوزون / غازات التبريد / الفريون R-22 | ozone-depleting substances regulation Saudi Arabia, refrigerant rules | `/ar/insights/ozone-depleting-substances-refrigerants-saudi-arabia/` | regulation deep-dive; supports environmental compliance and audits, and ties refrigerant leaks to Scope 1 in GHG accounting |
 
 ## Waste & sustainability
 
@@ -108,7 +109,7 @@ Search volumes are Google Keyword Planner averages for Saudi Arabia (via Ryze AI
 10. ~~خطة الإدارة البيئية للإنشاء (CEMP): ماذا تتضمن ومتى تُطلب~~ ✅ 2026-11-15
 11. ~~قياس الضوضاء في مواقع الإنشاء والمنشآت: الطرق والتقارير~~ ✅ 2026-11-22
 
-12. Regulation deep-dives, one per executive regulation, each linking back to the NCEC guide (`ncec-environmental-regulations-guide`): ~~air quality (stationary sources and monitoring licences)~~ ✅ 2026-11-29, noise, aquatic media, soil, ozone-depleting substances, environmental service providers.
+12. Regulation deep-dives, one per executive regulation, each linking back to the NCEC guide (`ncec-environmental-regulations-guide`): ~~air quality (stationary sources and monitoring licences)~~ ✅ 2026-11-29, noise (waiting for a readable official text), aquatic media, soil, ~~ozone-depleting substances~~ ✅ 2026-12-06, environmental service providers.
 
 The order follows the latest monthly brief (`docs/marketing/monthly-brief.md`); when a new brief changes the
 month's focus, re-order this list to match it.
@@ -197,6 +198,19 @@ month's focus, re-order this list to match it.
   Audit: AR title 62 chars (seoTitle 44), EN title 68 (seoTitle 46); descriptions 147/163 chars with the primary keyword.
   Next: backlog item 12 continues with noise (the existing noise measurement article covers methods, so the
   deep-dive covers the regulation itself and links to it).
+- 2026-12-06 (weekly run): published the second backlog item 12 deep-dive as
+  `insights/{ar,en}/ozone-depleting-substances-refrigerants-saudi-arabia` targeting «المواد المستنفدة لطبقة الأوزون» /
+  "ozone-depleting substances regulation Saudi Arabia", with «غازات التبريد» and R-22 as secondary terms. Noise was
+  next in line but skipped for now: the official text (UQN, MEWA) cannot be fetched from the run environment, and the
+  site already cites the one noise fact we can verify, so a deep-dive would only repeat the noise measurement article.
+  The ODS article uses the regulation's Article 3 scope and Article 4 permit list, the ban on importing used controlled
+  equipment and the licence for maintenance technicians, as quoted from the MEWA English text in search results; no
+  limits, dates or phase-out figures. The refrigerant groups table (CFC, HCFC, halons, methyl bromide, HFC) is standard
+  technical classification. Links to environmental compliance, audits, records, GHG accounting, the NCEC guide, the
+  GHG inventory guide, the facility waste plan and the compliance request form. Linked from the NCEC guide's ODS
+  section and the GHG inventory guide (AR and EN).
+  Audit: AR title 69 chars (seoTitle 50), EN title 58 (seoTitle 47); descriptions 145/160 chars with the primary keyword.
+  Next: backlog item 12 continues with aquatic media, or noise once the official text can be read.
 - 2026-11-22: at the owner's request the home coverage section lists only the 12 Saudi cities again; the regional
   group (UAE, Qatar, Oman, Iraq, Cairo) and the Iraq and Egypt entries added to schema `areaServed` on 15 Nov are
   removed. `areaServed` is back to Saudi Arabia and the GCC states, as before.

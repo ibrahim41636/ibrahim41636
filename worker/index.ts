@@ -9,6 +9,7 @@ import { runSocialCron, type SocialEnv } from "../functions/api/social";
 import { handlePayCallbacks, runPaymentCron } from "../functions/api/payments";
 import { handlePortal, runSlaCron } from "../functions/api/portal";
 import { handleDriveCallback } from "../functions/api/drive";
+import { handleStaff } from "../functions/api/staff";
 import type { ProjectEnv } from "../functions/api/projects";
 
 interface WorkerEnv extends Env, SocialEnv, ProjectEnv {
@@ -32,6 +33,8 @@ export default {
       return handleTrack(request, env);
     }
     if (pathname.startsWith("/api/admin/")) return handleAdmin(request, env, pathname.replace(/\/$/, ""));
+    // Staff sign-in by e-mail link (functions/api/staff.ts).
+    if (pathname.startsWith("/api/staff/")) return handleStaff(request, env, pathname.replace(/\/$/, ""));
     // The client's request portal (functions/api/portal.ts) and Moyasar callbacks (functions/api/payments.ts).
     if (pathname === "/api/portal" || pathname.startsWith("/api/portal/")) return handlePortal(request, env, pathname.replace(/\/$/, ""));
     if (pathname.startsWith("/api/pay/")) return handlePayCallbacks(request, env, pathname.replace(/\/$/, ""));

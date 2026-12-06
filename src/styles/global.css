@@ -694,9 +694,40 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
 }
 
 /* Home: service coverage cities */
-.city-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.city-list li { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: var(--c-white); border: 1px solid var(--c-line); font-weight: 600; font-size: var(--fs-14); }
-.city-list svg { width: 16px; height: 16px; color: var(--c-forest); }
+/* Coverage map (components/KsaMap.astro): the drawn map, with the cities as real text on top. */
+.ksa-map { position: relative; margin: 0; border-radius: var(--radius-lg); overflow: hidden; background: #020f0a; box-shadow: 0 24px 60px -30px rgba(5, 42, 30, .55); isolation: isolate; }
+.ksa-map img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ksa-pins { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
+.ksa-pin { position: absolute; width: 0; height: 0; }
+.ksa-dot { position: absolute; width: 10px; height: 10px; left: -5px; top: -5px; border-radius: 50%; background: var(--c-mint); box-shadow: 0 0 0 3px rgba(166, 230, 176, .22), 0 0 14px rgba(166, 230, 176, .8); }
+.ksa-dot::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 1px solid rgba(166, 230, 176, .7); animation: ksa-pulse 2.8s ease-out infinite; }
+.ksa-pin--capital .ksa-dot { width: 14px; height: 14px; left: -7px; top: -7px; background: #e8b85c; box-shadow: 0 0 0 4px rgba(232, 184, 92, .25), 0 0 18px rgba(232, 184, 92, .85); }
+.ksa-pin--capital .ksa-dot::after { border-color: rgba(232, 184, 92, .8); }
+.ksa-name { position: absolute; top: 0; transform: translateY(-50%); white-space: nowrap; font-size: var(--fs-14); font-weight: 600; line-height: 1.2; color: #f2fff4; padding: 4px 9px; border-radius: 999px; background: rgba(2, 15, 10, .72); border: 1px solid rgba(166, 230, 176, .32); backdrop-filter: blur(2px); }
+.ksa-pin--right .ksa-name { left: 12px; }
+.ksa-pin--left .ksa-name { right: 12px; }
+.ksa-pin--capital .ksa-name { font-size: var(--fs-15); border-color: rgba(232, 184, 92, .6); }
+.ksa-caption { position: absolute; right: 4%; bottom: 6%; display: grid; justify-items: center; gap: 4px; text-align: center; color: #cdefd3; pointer-events: none; }
+.ksa-title { font-size: clamp(14px, 2.4vw, 28px); font-weight: 600; letter-spacing: .38em; margin-inline-end: -.38em; color: #f2fff4; }
+.ksa-sub { font-size: clamp(11px, 1.3vw, 15px); padding-top: 6px; border-top: 1px solid rgba(166, 230, 176, .45); }
+.ksa-coord { font-size: clamp(9px, 1vw, 12px); letter-spacing: .08em; color: #8fc5a4; }
+.ksa-credit { position: absolute; left: 12px; bottom: 8px; font-size: 10px; color: rgba(205, 239, 211, .55); }
+@keyframes ksa-pulse { from { transform: scale(.6); opacity: 1; } to { transform: scale(2.2); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ksa-dot::after { animation: none; opacity: 0; } }
+@media (max-width: 720px) {
+  .ksa-map { border-radius: var(--radius); }
+  .ksa-name { font-size: 10.5px; padding: 2px 6px; white-space: normal; width: max-content; max-width: 86px; text-align: center; line-height: 1.15; }
+  .ksa-pin--capital .ksa-name { font-size: 11.5px; }
+  .ksa-dot { width: 7px; height: 7px; left: -3.5px; top: -3.5px; }
+  .ksa-pin--capital .ksa-dot { width: 10px; height: 10px; left: -5px; top: -5px; }
+  .ksa-pin--right .ksa-name { left: 8px; }
+  .ksa-pin--left .ksa-name { right: 8px; }
+  .ksa-credit { font-size: 8px; left: 8px; bottom: 4px; }
+  .ksa-caption { right: 3%; bottom: 4%; gap: 2px; }
+  .ksa-title { font-size: 10px; letter-spacing: .3em; margin-inline-end: -.3em; }
+  .ksa-sub { font-size: 9px; padding-top: 3px; }
+  .ksa-coord { display: none; }
+}
 
 /* Small phones: keep the header to one social icon; all of them stay in the footer */
 @media (max-width: 520px) { .header-social--instagram, .header-social--tiktok, .header-social--xlogo, .header-social--youtube { display: none; } }

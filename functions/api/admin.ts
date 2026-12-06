@@ -1,6 +1,6 @@
 /// <reference types="@cloudflare/workers-types" />
-// Staff endpoints for the dashboard at /ar/admin/. Every call needs
-// "Authorization: Bearer <ADMIN_TOKEN>" (a Worker secret).
+// Staff endpoints for the dashboard at /ar/admin/. Every call needs a staff session from the e-mail
+// sign-in link (staff.ts), or "Authorization: Bearer <ADMIN_TOKEN>" (a Worker secret).
 //   GET  /api/admin/leads?status=&limit=  → recent requests
 //   POST /api/admin/status {leadId, status, note?, notify?} → update status, optionally e-mail the client
 //   /api/admin/social…, /api/admin/funnel → social publishing hub and funnel report (social.ts)
@@ -12,18 +12,15 @@ import { handleSocialAdmin, type SocialEnv } from "./social";
 import { handlePaymentsAdmin } from "./payments";
 import { handlePortalAdmin } from "./portal";
 import type { ProjectEnv } from "./projects";
-import { LEAD_ID, isStatus, safeEqual, statusEmail } from "../../src/lib/tracking";
-
-function authorized(request: Request, env: Env) {
-  const token = (request.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
-  return !!env.ADMIN_TOKEN && safeEqual(token, env.ADMIN_TOKEN);
-}
+import { LEAD_ID, isStatus, statusEmail } from "../../src/lib/tracking";
+import { staffAuth } from "./staff";
 
 const PORTAL_ADMIN = ["/api/admin/tasks", "/api/admin/meeting", "/api/admin/stage", "/api/admin/contract", "/api/admin/contract-doc", "/api/admin/settings", "/api/admin/request", "/api/admin/drive/connect", "/api/admin/drive/disconnect"];
 
 export async function handleAdmin(request: Request, env: SocialEnv & ProjectEnv, path: string): Promise<Response> {
-  if (!env.ADMIN_TOKEN) return json(503, { ok: false, error: "admin_not_configured" });
-  if (!authorized(request, env)) return json(401, { ok: false, error: "unauthorized" });
+  // Without a database there is no e-mail sign-in, so only ADMIN_TOKEN could open the dashboard.
+  if (!env.ADMIN_TOKEN && !env.DB) return json(503, { ok: false, error: "admin_not_configured" });
+  if (!(await staffAuth(request, env))) return json(401, { ok: false, error: "unauthorized" });
   if (!env.DB) return json(503, { ok: false, error: "tracking_unavailable" });
   if (path.startsWith("/api/admin/social") || path === "/api/admin/funnel") return handleSocialAdmin(request, env, path);
   if (path.startsWith("/api/admin/quotes") || path === "/api/admin/milestone") return handlePaymentsAdmin(request, env, path);

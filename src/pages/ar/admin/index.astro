@@ -1,7 +1,8 @@
 ---
 // Staff dashboard: list requests and update their status (the client sees it on /ar/track/ and can
-// be e-mailed). Protected by the ADMIN_TOKEN Worker secret; the token stays in this browser tab only.
+// be e-mailed). Staff sign in by e-mail link (components/StaffLogin.astro); ADMIN_TOKEN also works.
 import Base from "@/layouts/Base.astro";
+import StaffLogin from "@/components/StaffLogin.astro";
 import { STATUSES, STATUS_LABELS } from "@/lib/tracking";
 const labels = Object.fromEntries(STATUSES.map((s) => [s, STATUS_LABELS[s].ar]));
 ---
@@ -11,11 +12,7 @@ const labels = Object.fromEntries(STATUSES.map((s) => [s, STATUS_LABELS[s].ar]))
       <h1 style="font-size:var(--fs-h2)">لوحة الطلبات</h1>
       <p><a href="/ar/admin/quotes/">العروض والمدفوعات ←</a> · <a href="/ar/admin/social/">مركز النشر والقمع التسويقي ←</a></p>
 
-      <form class="adm-login" data-login>
-        <label for="adm-token">رمز الدخول</label>
-        <input id="adm-token" type="password" autocomplete="current-password" class="ltr" required />
-        <button class="btn" type="submit">دخول</button>
-      </form>
+      <StaffLogin />
 
       <div data-panel hidden>
         <div class="adm-bar">
@@ -58,7 +55,7 @@ const labels = Object.fromEntries(STATUSES.map((s) => [s, STATUS_LABELS[s].ar]))
     const api = async (path, init = {}) => {
       const res = await fetch(path, { ...init, headers: { ...(init.headers || {}), Authorization: `Bearer ${token}`, "Content-Type": "application/json" } });
       const body = await res.json().catch(() => ({}));
-      if (res.status === 401) { logout(); throw new Error("رمز الدخول غير صحيح"); }
+      if (res.status === 401) { logout(); throw new Error("انتهى الدخول. سجّل الدخول مرة أخرى."); }
       if (res.status === 503) throw new Error(body.error === "admin_not_configured" ? "لم يُضبط ADMIN_TOKEN في Cloudflare بعد" : "قاعدة البيانات غير مربوطة بعد");
       if (!res.ok || !body.ok) throw new Error("تعذّر تنفيذ الطلب");
       return body;
@@ -106,13 +103,13 @@ const labels = Object.fromEntries(STATUSES.map((s) => [s, STATUS_LABELS[s].ar]))
         if (!rows.length) msg("لا توجد طلبات بهذا التصنيف.");
       } catch (err) { msg(err.message, true); }
     }
-    function logout() { token = ""; sessionStorage.removeItem(KEY); $("[data-panel]").hidden = true; $("[data-login]").hidden = false; }
+    function logout() { token = ""; sessionStorage.removeItem(KEY); selorinStaff.logout(); $("[data-panel]").hidden = true; $("[data-login]").hidden = false; }
     function start() { $("[data-login]").hidden = true; $("[data-panel]").hidden = false; load(); }
 
-    $("[data-login]").addEventListener("submit", (e) => { e.preventDefault(); token = $("#adm-token").value.trim(); sessionStorage.setItem(KEY, token); start(); });
+    $("[data-login-token]").addEventListener("submit", (e) => { e.preventDefault(); token = $("#adm-token").value.trim(); sessionStorage.setItem(KEY, token); start(); });
     $("[data-refresh]").onclick = load;
     $("[data-filter]").onchange = load;
     $("[data-logout]").onclick = logout;
-    if (token) start();
+    selorinStaff.init(start, () => !!token);
   </script>
 </Base>

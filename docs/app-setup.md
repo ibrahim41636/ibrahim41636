@@ -21,10 +21,10 @@
 4. في القاعدة افتح **Console** والصق محتوى `migrations/0001_leads.sql` ثم **Execute**،
    ثم محتوى `migrations/0002_tracking.sql` ثم **Execute**.
 
-### 2. رمز دخول لوحة الفريق
-1. Workers & Pages ← **ibrahim41636** ← Settings ← Variables and Secrets ← **+ Add**.
-2. Type: **Secret** · Name: `ADMIN_TOKEN` · Value: كلمة سر طويلة (24 حرفاً أو أكثر).
-3. **Deploy**. شارك الرمز مع فريق المبيعات فقط.
+### 2. الدخول إلى صفحات الفريق
+- الطريقة المعتادة: افتح صفحة الفريق (مثل `selorin.co/ar/admin/quotes/`) واضغط **«أرسل رابط الدخول»**. يصل رابط إلى sales@selorin.co صالح لمدة 15 دقيقة ولمرة واحدة، وبعد فتحه يبقى الجهاز مسجلاً 30 يوماً. لا يحتاج ذلك أي إعداد.
+- لإضافة عناوين أخرى للفريق: متغير `STAFF_EMAILS` في `wrangler.toml` (عناوين مفصولة بفواصل). من دونه يُرسل الرابط إلى `SALES_EMAIL` فقط.
+- اختياري: سر `ADMIN_TOKEN` (Workers & Pages ← **ibrahim41636** ← Settings ← Variables and Secrets) يبقى يعمل من خانة «الدخول برمز الإدارة».
 
 ### 3. التثبيت على الجوال
 - **آيفون (Safari):** افتح selorin.co/ar ← زر المشاركة ← **إضافة إلى الشاشة الرئيسية**.

@@ -57,8 +57,8 @@ SITE_URL = "https://selorin.co"
 QUOTE_SLA_HOURS = "3"
 
 # Secrets (dashboard → Worker → Settings → Variables and Secrets, type "Secret", or
-# `npx wrangler secret put NAME`): RESEND_API_KEY, ADMIN_TOKEN (staff dashboard /ar/admin/), TURNSTILE_SECRET,
-# and optionally LEAD_WEBHOOK_URL / LEAD_WEBHOOK_SECRET.
+# `npx wrangler secret put NAME`): RESEND_API_KEY, TURNSTILE_SECRET, and optionally ADMIN_TOKEN (staff pages;
+# staff normally sign in by e-mail link to STAFF_EMAILS, default SALES_EMAIL) and LEAD_WEBHOOK_URL / LEAD_WEBHOOK_SECRET.
 # Social accounts (each channel turns on when its secrets are set — see docs/social-funnel-ar.md):
 #   LinkedIn: LINKEDIN_ACCESS_TOKEN, LINKEDIN_ORG_ID · X: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET
 #   Facebook/Instagram: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN, INSTAGRAM_USER_ID

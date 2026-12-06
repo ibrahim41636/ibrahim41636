@@ -3,6 +3,7 @@
 // queue (automatic article series + manual posts), a composer, and the funnel report that links
 // each channel to the requests it brought in. Same ADMIN_TOKEN login as /ar/admin/.
 import Base from "@/layouts/Base.astro";
+import StaffLogin from "@/components/StaffLogin.astro";
 import { SLOTS_RIYADH } from "@/lib/social";
 ---
 <Base lang="ar" path="/admin/social/" noindex focused title="مركز النشر والقمع التسويقي" description="إدارة النشر على حسابات الشركة ومتابعة القمع التسويقي.">
@@ -12,11 +13,7 @@ import { SLOTS_RIYADH } from "@/lib/social";
       <h1 style="font-size:var(--fs-h2)">مركز النشر والقمع التسويقي</h1>
       <p class="soc-lead">كل مقال جديد في مركز المعرفة يُنشر تلقائيًا على حسابات الشركة المربوطة في ثلاث مراحل: إطلاق المقال، ثم أبرز نقطة فيه بعد ٣ أيام، ثم سؤال وجواب مع دعوة لطلب استشارة بعد أسبوع، ويُعاد نشر مقال قديم كل أسبوع. أوقات النشر (بتوقيت الرياض، من الأحد إلى الخميس): <span class="ltr">{SLOTS_RIYADH.join(" · ")}</span>.</p>
 
-      <form class="adm-login" data-login>
-        <label for="adm-token">رمز الدخول</label>
-        <input id="adm-token" type="password" autocomplete="current-password" class="ltr" required />
-        <button class="btn" type="submit">دخول</button>
-      </form>
+      <StaffLogin />
 
       <div data-panel hidden>
         <p class="adm-msg" data-msg hidden></p>

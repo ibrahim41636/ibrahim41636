@@ -5,6 +5,8 @@ import { CHANNEL_INFO, VARIANT_INFO, xLength, type Channel, type Variant } from 
 const KEY = "selorin_admin_token";
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
 let token = sessionStorage.getItem(KEY) || "";
+// Sign-in helper from components/StaffLogin.astro (e-mail link session, or ADMIN_TOKEN).
+const staff = () => (window as unknown as { selorinStaff: { init(start: () => void, hasToken: () => boolean): void; logout(): void } }).selorinStaff;
 let channels: { id: Channel; name: string; configured: boolean }[] = [];
 const STATUS: Record<string, string> = { scheduled: "مجدولة", publishing: "جارٍ النشر", published: "منشورة", failed: "فشلت", cancelled: "ملغاة" };
 const ERR: Record<string, string> = {
@@ -16,7 +18,7 @@ const msg = (text: string, err = false) => { const m = $("[data-msg]"); m.textCo
 async function api(path: string, init: RequestInit = {}): Promise<any> {
   const res = await fetch(path, { ...init, headers: { ...(init.headers || {}), Authorization: `Bearer ${token}`, "Content-Type": "application/json" } });
   const body = await res.json().catch(() => ({}));
-  if (res.status === 401) { logout(); throw new Error("رمز الدخول غير صحيح"); }
+  if (res.status === 401) { logout(); throw new Error("انتهى الدخول. سجّل الدخول مرة أخرى."); }
   if (res.status === 503) throw new Error(body.error === "admin_not_configured" ? "لم يُضبط ADMIN_TOKEN في Cloudflare بعد" : "قاعدة البيانات غير مربوطة بعد");
   if (!res.ok || !body.ok) throw new Error(ERR[body.error] || body.error || "تعذّر تنفيذ الطلب");
   return body;
@@ -106,10 +108,10 @@ function count() {
 }
 
 async function load() { msg(""); try { await Promise.all([loadQueue(), loadFunnel()]); } catch (e) { msg((e as Error).message, true); } }
-function logout() { token = ""; sessionStorage.removeItem(KEY); $("[data-panel]").hidden = true; $("[data-login]").hidden = false; }
+function logout() { token = ""; sessionStorage.removeItem(KEY); staff().logout(); $("[data-panel]").hidden = true; $("[data-login]").hidden = false; }
 function start() { $("[data-login]").hidden = true; $("[data-panel]").hidden = false; load(); }
 
-$("[data-login]").addEventListener("submit", (e) => { e.preventDefault(); token = $<HTMLInputElement>("#adm-token").value.trim(); sessionStorage.setItem(KEY, token); start(); });
+$("[data-login-token]").addEventListener("submit", (e) => { e.preventDefault(); token = $<HTMLInputElement>("#adm-token").value.trim(); sessionStorage.setItem(KEY, token); start(); });
 $("[data-compose]").addEventListener("submit", async (e) => {
   e.preventDefault();
   const picked = [...document.querySelectorAll<HTMLInputElement>("[data-pick] input:checked")].map((i) => i.value);
@@ -132,4 +134,4 @@ $("[data-run]").onclick = async () => {
   catch (e) { msg((e as Error).message, true); }
 };
 $("[data-logout]").onclick = logout;
-if (token) start();
+staff().init(start, () => !!token);

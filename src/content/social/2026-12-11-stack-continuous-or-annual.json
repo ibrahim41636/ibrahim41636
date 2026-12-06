@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "slot": 0,
+  "pillar": "قياس الانبعاثات من المداخن",
+  "stage": "consideration",
+  "sources": [
+    "https://www.uqn.gov.sa/details?p=17812",
+    "https://selorin.co/ar/insights/air-quality-regulation-stationary-sources-saudi-arabia/",
+    "https://selorin.co/ar/services/stack-emission-monitoring/"
+  ],
+  "ar": {
+    "title": "رصد مستمر أم اختبار سنوي: من يقرر لكل مصدر في مصنعك؟",
+    "text": "هل تختار المنشأة بين الرصد المستمر والاختبار السنوي لكل مصدر انبعاث بحسب رغبتها؟ ليس تمامًا.\n\nتنص اللائحة التنفيذية لجودة الهواء على أن كل مصدر ثابت إما أن يخضع للرصد المستمر، أو تُجرى له اختبارات وتحاليل سنوية. وتعد اللائحة عدم إجراء الاختبارات السنوية للمصدر غير الخاضع للرصد المستمر مخالفة.\n\nأي المصادر يحتاج رصدًا مستمرًا؟ يحدد ذلك نص اللائحة وشروط التصريح البيئي، بحسب نوع المصدر وحجمه والملوثات المنبعثة منه. وقد يطلب التصريح تكرارًا أعلى أو ملوثات إضافية.\n\nخطوة عملية:\n• اجمع قائمة بكل المداخن والمصادر الثابتة في مصنعك.\n• طابق كل مصدر مع شروط تصريحك لتعرف ما يحتاج رصدًا مستمرًا وما يكفيه اختبار دوري.\n• تأكد أن من ينفذ القياس مرخص لهذا النشاط، فالاستعانة بمقدم خدمات غير مرخص مخالفة أيضًا.\n\nالتفاصيل في الرابط.\n\n#الانبعاثات_الصناعية #الامتثال_البيئي #رصد_المداخن #سيلورين",
+    "x": "لكل مصدر ثابت في المصنع مسار واحد: رصد مستمر أو اختبار سنوي، وتحدده اللائحة وشروط التصريح لا الرغبة. تخطي الاختبار السنوي للمصدر غير الخاضع للرصد المستمر مخالفة. #الانبعاثات_الصناعية",
+    "link": "/ar/services/stack-emission-monitoring/",
+    "image": {
+      "template": "myth",
+      "myth": "تختار المنشأة بين الرصد المستمر والاختبار السنوي لكل مصدر كما تشاء",
+      "fact": "اللائحة وشروط التصريح البيئي تحددان: كل مصدر ثابت إما يُرصد رصدًا مستمرًا أو يُختبر سنويًا. وعدم إجراء الاختبار السنوي للمصدر غير الخاضع للرصد المستمر مخالفة."
+    }
+  },
+  "en": {
+    "title": "Continuous monitoring or annual testing: who decides for each source in your plant?",
+    "text": "Can a facility choose between continuous monitoring and annual testing for each emission source? Not freely.\n\nThe Executive Regulation on Air Quality provides that every stationary source is either subject to continuous monitoring or tested and analysed annually. Failing to carry out the annual tests for a source that is not under continuous monitoring is a violation.\n\nWhich sources need continuous monitoring? That is set by the text of the regulation and the conditions of the facility's environmental permit, according to the source type, size and the pollutants it emits. The permit may also require a higher frequency or additional pollutants.\n\nA practical step:\n• List every stack and stationary source at your plant.\n• Match each source to your permit conditions to see which needs continuous monitoring and which is covered by periodic testing.\n• Confirm that whoever carries out the measurement is licensed for the activity, because using an unlicensed service provider is also a violation.\n\nDetails at the link.\n\n#IndustrialEmissions #EnvironmentalCompliance #StackMonitoring #Selorin",
+    "x": "Each stationary source at a plant follows one route: continuous monitoring or annual testing, set by the regulation and permit conditions. Skipping the annual test where continuous monitoring does not apply is a violation. #IndustrialEmissions",
+    "link": "/services/stack-emission-monitoring/",
+    "image": {
+      "template": "myth",
+      "myth": "A facility chooses between continuous monitoring and annual testing for each source",
+      "fact": "The regulation and the environmental permit decide: each stationary source is either continuously monitored or tested annually. Skipping the annual test for a source not under continuous monitoring is a violation."
+    }
+  }
+}

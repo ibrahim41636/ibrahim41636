@@ -12,6 +12,7 @@ Changing the plan. When you recommend a change to the monthly brief, the strateg
 Accounts. Only Selorin's own accounts: LinkedIn page linkedin.com/company/selorinco, Instagram @selorinco, TikTok @selorinco, X @selorinco, YouTube @selorinco (since 22 Nov 2026 every account uses the handle selorinco). Never other pages the same login manages.
 
 Rules for every piece of content:
+- Content scope (owner's direction, 6 Dec 2026): scientific, commercial content only about environmental consultancy, marine surveys and monitoring, environmental solutions, oils, fuel station vapour recovery and VOC monitoring, dust monitoring for construction sites, and gas and emissions monitoring for large factories. Never electricity saving, air conditioning tips, energy efficiency, solar, batteries, EV charging or green buildings in posts. Plain text only, no markdown asterisks or # headings (LinkedIn shows them literally).
 - No statistic, date, regulation, authority name or deadline unless an official or reputable source states it; cite the link.
 - No claims of accreditation, licences, clients, projects, years of experience, team size, prices or guaranteed timelines.
 - No hype words (leading, best, number one, world-class / الرائدة، الأفضل) and no exclamation marks or emojis in official copy.

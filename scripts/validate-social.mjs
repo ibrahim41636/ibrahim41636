@@ -2,7 +2,8 @@
 //   node scripts/validate-social.mjs            → checks every post
 //   node scripts/validate-social.mjs <file>…    → checks the given files
 // Checks: required fields, date/slot format, links to existing pages, sources for every post,
-// X length, image fields per template (lengths that fit the design), banned hype wording.
+// X length, image fields per template (lengths that fit the design), banned hype wording, and
+// (from SCOPE_FROM) the owner's content scope and plain-text formatting.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -12,6 +13,15 @@ const services = new Set(readdirSync("src/content/services").map((f) => f.replac
 // Equipment brands of the agencies and the acronym of the exclusive agent in KSA: never in Selorin content.
 const AGENT_BRANDS = /\bCEMS\b|cemsplus|\b(DXG|Sabio|Nutech|CADABCO|ZWIN|Microvac)\b/i;
 const BANNED = /\b(leading|world-class|best-in-class|number one|unmatched|cutting-edge|one-stop|passionate)\b|الأفضل|الرائدة|الرائد|الأول من نوعه|لا مثيل|!/i;
+
+// Owner's direction, 6 Dec 2026: social content is scientific and commercial, and only about environmental
+// consultancy, marine surveys, environmental solutions, oils, fuel station vapour recovery and VOC monitoring,
+// dust monitoring for construction sites and gas monitoring for large factories. Nothing on electricity saving,
+// air conditioning, solar, batteries, EV charging or green buildings. Applies to posts dated from SCOPE_FROM;
+// earlier (already published) posts are left as they are.
+const SCOPE_FROM = "2026-12-06";
+const OFF_SCOPE_SERVICES = new Set(["solar-energy-systems", "battery-energy-storage", "ev-charging-stations", "renewable-energy-feasibility", "renewable-operations-maintenance", "solar-pv-recycling", "green-building-advisory", "sustainable-buildings"]);
+const OFF_SCOPE_TOPICS = /تكييف|مكيف|ترشيد|توفير\s+(?:في\s+)?(?:الكهرباء|الطاقة|فاتورة)|فاتورة\s+(?:الكهرباء|التكييف)|كفاءة\s+الطاقة|الطاقة\s+(?:الشمسية|المتجددة)|ألواح\s+شمسية|الألواح\s+الشمسية|شواحن|شحن\s+السيارات|السيارات\s+الكهربائية|تخزين\s+الطاقة|المباني\s+(?:الخضراء|المستدامة)|\bLEED\b|مستدام\b|\b(?:solar|photovoltaic|air[- ]?condition\w*|HVAC|energy[- ]sav\w*|energy efficiency|electricity bill|EV charg\w*|electric vehicles?|battery storage|green buildings?|Mostadam)\b/i;
 
 // [field, max length] per image template; arrays are checked item by item.
 const IMAGE = {
@@ -47,9 +57,17 @@ for (const f of files) {
     if (!["awareness", "consideration", "conversion"].includes(p.stage)) errs.push("stage must be awareness | consideration | conversion");
     if (!Array.isArray(p.sources) || !p.sources.length) errs.push("sources: list where each fact comes from (at least the service page)");
     if (!p.ar) errs.push("ar version missing");
+    const scoped = (p.date ?? "") >= SCOPE_FROM;
     for (const lang of ["ar", "en"]) {
       const v = p[lang];
       if (!v) continue;
+      if (scoped) {
+        const copy = JSON.stringify({ title: v.title, text: v.text, x: v.x, image: v.image });
+        if (OFF_SCOPE_TOPICS.test(copy)) errs.push(`${lang}: off-scope topic (electricity saving, air conditioning, solar, batteries, EV charging or green buildings); keep to the owner's scope, see docs/marketing/operating-system-ar.md §6 rule 8`);
+        const slug = (v.link ?? "").split(/[?#]/)[0].match(/\/services\/([^/]+)/)?.[1];
+        if (slug && OFF_SCOPE_SERVICES.has(slug)) errs.push(`${lang}.link points to an out-of-scope service page (${slug})`);
+        if (/\*\*|^#{1,6}\s/m.test(`${v.title}\n${v.text}`)) errs.push(`${lang}: markdown (**bold** or # headings) shows literally on LinkedIn; write plain text`);
+      }
       if (!v.text || v.text.length < 20) errs.push(`${lang}.text too short`);
       if ((v.text ?? "").length > 2900) errs.push(`${lang}.text over 2900 characters`);
       if (BANNED.test(v.text ?? "") || BANNED.test(v.x ?? "") || BANNED.test(JSON.stringify(v.image ?? {}))) errs.push(`${lang}: banned hype wording or exclamation mark`);

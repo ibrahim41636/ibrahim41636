@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-18",
+  "slot": 0,
+  "pillar": "رصد الغبار",
+  "stage": "consideration",
+  "sources": [
+    "https://selorin.co/ar/insights/dust-monitoring-pm10-pm25-construction/",
+    "https://selorin.co/ar/services/dust-monitoring/"
+  ],
+  "ar": {
+    "title": "رصد الغبار في موقع الإنشاء: 5 أسئلة قبل التشغيل",
+    "text": "الجهاز وحده لا يصنع برنامج رصد يمكن الدفاع عنه. هذه خمسة أسئلة تحدد جودة بيانات الغبار في موقعك:\n\n• PM10 أم PM2.5؟ في الغالب كلاهما. الحفر وحركة المركبات يولّدان جسيمات خشنة يستجيب لها PM10 وTSP بوضوح أكبر، بينما PM2.5 أوثق صلة بالآثار الصحية ومصادر الاحتراق كمحركات الديزل.\n• موضع الأجهزة: جهاز في اتجاه الرياح وآخر عكسه، مع بيانات الرياح، ليُفصل إسهام الموقع عن غبار الخلفية الصحراوية.\n• نوع القياس: الأجهزة البصرية مناسبة للضبط الفوري والإنذارات، لكن قراءاتها تتأثر بخصائص الجسيمات والرطوبة. وحيث تلزم مقارنة رسمية، يُركَّب جهاز بصري بجوار جهاز مرجعي أو مكافئ لاستنتاج معامل تصحيح خاص بالموقع.\n• الإنذارات: لا تؤدي غرضها إلا إذا ارتبط كل مستوى بإجراء تخفيف محدد وبشخص مسؤول عنه.\n• الحدود والتقارير: تعتمد على المشروع وموافقاته، فتحقق منها لدى الجهة المختصة.\n\nالتفاصيل في الرابط.\n\n#رصد_الغبار #مواقع_الإنشاء #الامتثال_البيئي #سيلورين",
+    "x": "قبل تشغيل رصد الغبار في موقع الإنشاء: PM10 وPM2.5 معًا، وجهاز في اتجاه الرياح وآخر عكسه، وقياس بصري مقارَن بمرجعي عند الحاجة، وإنذار مرتبط بإجراء، وحدود المشروع. #رصد_الغبار",
+    "link": "/ar/services/dust-monitoring/",
+    "image": {
+      "template": "checklist",
+      "title": "رصد الغبار: 5 أسئلة قبل التشغيل",
+      "kicker": "قائمة تحقق",
+      "items": [
+        "هل يشمل البرنامج PM10 وPM2.5 معًا؟",
+        "هل وُضع جهاز في اتجاه الرياح وآخر عكسه؟",
+        "هل القياس البصري مقارَن بجهاز مرجعي عند الحاجة؟",
+        "هل ارتبط كل مستوى إنذار بإجراء تخفيف ومسؤول؟",
+        "هل تحققت من حدود مشروعك ورفع التقارير؟"
+      ]
+    }
+  },
+  "en": {
+    "title": "Construction site dust monitoring: 5 questions before commissioning",
+    "text": "A device alone does not make a monitoring programme you can defend. These five questions decide the quality of your site's dust data:\n\n• PM10 or PM2.5? Usually both. Excavation and vehicle movement generate coarse particles, to which PM10 and TSP respond more clearly, while PM2.5 is more closely tied to health effects and combustion sources such as diesel engines.\n• Instrument placement: one upwind and one downwind, with wind data, to separate the site's contribution from desert background dust.\n• Measurement type: optical instruments suit real-time control and alerts, but their readings are affected by particle properties and humidity. Where a formal comparison is required, an optical instrument is installed beside a reference or equivalent instrument to derive a site-specific correction factor.\n• Alerts: they serve their purpose only when each level is tied to a specific mitigation action and a responsible person.\n• Limits and reporting: they depend on the project and its approvals, so confirm them with the competent authority.\n\nDetails at the link.\n\n#DustMonitoring #ConstructionSites #EnvironmentalCompliance #Selorin",
+    "x": "Before commissioning construction dust monitoring: PM10 and PM2.5 together, one upwind and one downwind unit, optical readings checked against a reference where needed, alerts tied to actions, and the project's limits. #DustMonitoring",
+    "link": "/services/dust-monitoring/",
+    "image": {
+      "template": "checklist",
+      "title": "Dust monitoring: 5 questions before commissioning",
+      "kicker": "Checklist",
+      "items": [
+        "Does the programme cover PM10 and PM2.5 together?",
+        "Is one unit upwind and one downwind?",
+        "Are optical readings checked against a reference where needed?",
+        "Is each alert level tied to an action and an owner?",
+        "Have you confirmed your project's limits and reporting?"
+      ]
+    }
+  }
+}

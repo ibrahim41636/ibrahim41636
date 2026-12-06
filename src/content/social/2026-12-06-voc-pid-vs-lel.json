@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "slot": 0,
+  "pillar": "رصد المركبات العضوية المتطايرة في محطات الوقود",
+  "stage": "consideration",
+  "sources": [
+    "https://selorin.co/ar/insights/fuel-station-voc-monitoring-explained/",
+    "https://selorin.co/ar/services/fuel-station-voc-monitoring/"
+  ],
+  "ar": {
+    "title": "حساس PID أم حساس LEL في محطة الوقود؟",
+    "text": "يُستخدم حساسان مختلفان لغرضين مختلفين في محطات الوقود.\n\nحساس الحد الأدنى للانفجار (LEL) صُمم للسلامة: ينبّه عندما يقترب تركيز الأبخرة القابلة للاشتعال من حد الانفجار. أما حساس التأين الضوئي (PID) فيقيس تراكيز أدنى بكثير، عادةً بأجزاء من المليون أو أقل، ولذلك يناسب الرصد البيئي ورصد التعرض.\n\nكيف يعمل PID: مصباح أشعة فوق بنفسجية يؤيّن جزيئات المركبات العضوية المتطايرة الداخلة إلى الحساس، فيتولد تيار يتناسب مع التركيز. والحساس يقرأ إجمالي المركبات لا كل مركب على حدة، فتُعرض النتيجة بما يعادل غاز المعايرة. وإذا لزم تحديد البنزين العطري تحديدًا، فالمطلوب أخذ عينات وتحليلها مخبريًا.\n\nما الذي يجعل القراءة موثوقة:\n• معايرة بغاز مرجعي قابل للتتبع.\n• اختبارات استجابة بين المعايرات.\n• تنظيف المصباح والمرشحات، لأن الغبار والرطوبة والحرارة تزيد الانحراف.\n• اعتماد الجهاز للمنطقة الخطرة التي يُركَّب فيها.\n\nقبل اختيار النظام، راجع اشتراطات الرصد في تصريح محطتك وتحقق من المتطلبات السارية لدى المركز الوطني للرقابة على الالتزام البيئي. التفاصيل في الرابط.\n\n#محطات_الوقود #المركبات_العضوية_المتطايرة #الامتثال_البيئي #سيلورين",
+    "x": "حساس LEL للسلامة: ينبّه قرب حد الانفجار. حساس PID للرصد البيئي: يقيس تراكيز أدنى بكثير، عادةً بأجزاء من المليون أو أقل. والمعايرة بغاز قابل للتتبع تجعل القراءة موثوقة. #محطات_الوقود",
+    "link": "/ar/services/fuel-station-voc-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "ما الفرق بين حساس PID وحساس LEL في محطة الوقود؟",
+      "a": "LEL للسلامة: ينبّه عند اقتراب الأبخرة القابلة للاشتعال من حد الانفجار. PID للرصد البيئي: يقيس تراكيز أدنى بكثير، عادةً بأجزاء من المليون أو أقل. وتستخدم بعض المحطات النوعين لأغراض مختلفة."
+    }
+  },
+  "en": {
+    "title": "PID or LEL sensor at a fuel station?",
+    "text": "Two different sensors serve two different purposes at fuel stations.\n\nA lower explosive limit (LEL) sensor is built for safety: it alerts when the concentration of flammable vapour approaches the explosive limit. A photoionisation detector (PID) measures far lower concentrations, typically in parts per million or below, which is why it suits environmental monitoring and exposure assessment.\n\nHow a PID works: an ultraviolet lamp ionises the volatile organic compound molecules entering the sensor, producing a current proportional to concentration. The sensor reads total compounds rather than each one, so results are reported as equivalent to the calibration gas. If a specific compound such as benzene must be identified, that calls for sampling and laboratory analysis.\n\nWhat makes a reading reliable:\n• Calibration with a traceable reference gas.\n• Response tests between calibrations.\n• Cleaning the lamp and filters, because dust, humidity and heat increase drift.\n• Certification of the device for the hazardous area where it is installed.\n\nBefore choosing a system, review the monitoring conditions in your station's permit and confirm the current requirements with the National Center for Environmental Compliance. Details at the link.\n\n#FuelStations #VOC #EnvironmentalCompliance #Selorin",
+    "x": "LEL sensor for safety: alerts near the explosive limit. PID sensor for environmental monitoring: measures far lower concentrations, typically parts per million or below. Traceable calibration makes the reading reliable. #FuelStations",
+    "link": "/services/fuel-station-voc-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "What is the difference between a PID and an LEL sensor at a fuel station?",
+      "a": "LEL is for safety: it alerts as flammable vapour nears the explosive limit. PID is for environmental monitoring: it measures far lower concentrations, typically parts per million or below. Some stations use both for different purposes."
+    }
+  }
+}

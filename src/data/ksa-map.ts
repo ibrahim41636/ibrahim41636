@@ -2,8 +2,8 @@
 // cities we serve. scripts/ksa-map.mjs draws public/images/ksa-map.svg with this same projection, so
 // the city pins placed from here sit exactly on the map.
 
-/** Geographic box shown on the map (degrees). */
-export const BOX = { west: 33.8, east: 57.0, south: 15.0, north: 32.8 };
+/** Geographic box shown on the map (degrees), wide enough for the surroundings to fade out completely. */
+export const BOX = { west: 30, east: 60.5, south: 11.5, north: 36 };
 
 const rad = (d: number) => (d * Math.PI) / 180;
 const mercY = (lat: number) => Math.log(Math.tan(Math.PI / 4 + rad(lat) / 2));

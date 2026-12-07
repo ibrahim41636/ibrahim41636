@@ -281,7 +281,7 @@ import StaffLogin from "@/components/StaffLogin.astro";
       const res = await fetch(path, { ...init, headers });
       const body = await res.json().catch(() => ({}));
       if (res.status === 401) { logout(); throw new Error("انتهى الدخول. سجّل الدخول مرة أخرى."); }
-      if (!res.ok || !body.ok) throw new Error(ERR[body.error] || `تعذّر تنفيذ الطلب (${body.error || res.status})`);
+      if (!res.ok || !body.ok) throw new Error((ERR[body.error] || `تعذّر تنفيذ الطلب (${body.error || res.status})`) + (body.detail ? ` · التفاصيل: ${body.detail}` : ""));
       return body;
     }
     const post = (path, data) => api(path, { method: "POST", body: data instanceof FormData ? data : JSON.stringify(data) });

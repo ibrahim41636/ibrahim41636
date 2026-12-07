@@ -604,6 +604,33 @@ describe("the request portal", () => {
     expect((await portal(`/api/portal/contract?t=${T}`)).status).toBe(404); // nothing approved
   });
 
+  it("saves a proposal before e-mailing it, and undoes the save when the e-mail fails", async () => {
+    // A first proposal goes out normally.
+    expect((await sendQuote()).ok).toBe(true);
+    const events = () => (db.prepare("SELECT COUNT(*) AS n FROM lead_events WHERE status = 'quoted'").get() as any).n;
+    expect(events()).toBe(1);
+
+    // The revised one cannot be e-mailed: nothing of it stays, and the first is live again.
+    const mailer = env.EMAIL_DRY_RUN;
+    env = { ...env, EMAIL_DRY_RUN: undefined, RESEND_API_KEY: undefined };
+    const res = await sendQuote({ revisionNote: "خصم" });
+    expect(res).toMatchObject({ ok: false, error: "email_failed" });
+    expect(db.prepare("SELECT quote_id, status FROM quotes").all()).toEqual([{ quote_id: `${LEAD}-Q1`, status: "sent" }]);
+    expect(db.prepare(`SELECT COUNT(*) AS n FROM quote_milestones WHERE quote_id = '${LEAD}-Q2'`).get()).toEqual({ n: 0 });
+    expect(db.prepare(`SELECT COUNT(*) AS n FROM work_stages WHERE quote_id = '${LEAD}-Q2'`).get()).toEqual({ n: 0 });
+    expect(events()).toBe(1);
+    expect((db.prepare("SELECT status FROM leads").get() as any).status).toBe("quoted");
+
+    // When the database refuses the save, the client gets no e-mail and staff see why.
+    env = { ...env, EMAIL_DRY_RUN: mailer };
+    db.exec("DROP TABLE work_stages");
+    mails = [];
+    const broken = await sendQuote({ revisionNote: "خصم" });
+    expect(broken).toMatchObject({ ok: false, error: "server_error" });
+    expect(broken.detail).toMatch(/work_stages/);
+    expect(mailsTo("sara@acme.sa")).toEqual([]);
+  });
+
   it("shows the request beside the proposal form", async () => {
     const r = (await (await admin(`/api/admin/request?id=${LEAD.toLowerCase()}`)).json()) as any;
     expect(r.request).toMatchObject({

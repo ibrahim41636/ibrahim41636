@@ -20,7 +20,7 @@ async function api(path: string, init: RequestInit = {}): Promise<any> {
   const body = await res.json().catch(() => ({}));
   if (res.status === 401) { logout(); throw new Error("انتهى الدخول. سجّل الدخول مرة أخرى."); }
   if (res.status === 503) throw new Error(body.error === "admin_not_configured" ? "لم يُضبط ADMIN_TOKEN في Cloudflare بعد" : "قاعدة البيانات غير مربوطة بعد");
-  if (!res.ok || !body.ok) throw new Error(ERR[body.error] || body.error || "تعذّر تنفيذ الطلب");
+  if (!res.ok || !body.ok) throw new Error((ERR[body.error] || body.error || "تعذّر تنفيذ الطلب") + (body.detail ? ` · التفاصيل: ${body.detail}` : ""));
   return body;
 }
 const riyadh = (s: string) => new Date(s.replace(" ", "T") + "Z").toLocaleString("ar-SA-u-ca-gregory", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Riyadh" });

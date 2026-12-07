@@ -32,6 +32,9 @@ const RATE = { windowMinutes: 10, max: 5 };
 export const json = (status: number, body: unknown) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 
+/** The reason behind a server error, for staff responses only (they are signed in), so a screenshot of the staff page is enough to diagnose it. */
+export const errorDetail = (e: unknown) => String(e instanceof Error ? e.message : e).replace(/\s+/g, " ").slice(0, 300);
+
 function originAllowed(request: Request, env: Env) {
   const origin = request.headers.get("origin");
   if (!origin) return false;

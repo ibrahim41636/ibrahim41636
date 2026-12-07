@@ -1,5 +1,5 @@
 // The Saudi Arabia coverage map on the home page: the map box, its Web Mercator projection and the
-// cities we serve. scripts/ksa-map.mjs draws public/images/ksa-map.svg with this same projection, so
+// cities we serve. scripts/ksa-map.mjs draws src/assets/ksa-map.svg with this same projection, so
 // the city pins placed from here sit exactly on the map.
 
 /** Geographic box shown on the map (degrees), wide enough for the surroundings to fade out completely. */

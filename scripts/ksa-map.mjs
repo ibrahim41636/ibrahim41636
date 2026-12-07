@@ -1,4 +1,4 @@
-// Builds the Saudi Arabia map used in the home page coverage section (public/images/ksa-map.svg) from
+// Builds the Saudi Arabia map used in the home page coverage section (src/assets/ksa-map.svg) from
 // Natural Earth 1:10m data (public domain, https://www.naturalearthdata.com). It is a line map in the
 // page colours, on a transparent background: terrain contours, coasts, borders, provinces, rivers, lakes,
 // roads, railways and urban areas. Saudi Arabia is fully drawn; the neighbouring countries fade out with distance from
@@ -316,5 +316,5 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEI
 <use href="#ksa" class="ksa-line"/>
 </svg>
 `;
-writeFileSync("public/images/ksa-map.svg", svg);
-console.log(`public/images/ksa-map.svg: ${(svg.length / 1024).toFixed(0)} KB`);
+writeFileSync("src/assets/ksa-map.svg", svg);
+console.log(`src/assets/ksa-map.svg: ${(svg.length / 1024).toFixed(0)} KB`);

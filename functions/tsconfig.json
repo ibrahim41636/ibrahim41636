@@ -27,6 +27,7 @@
     "../tests/payments.test.ts",
     "../tests/portal.test.ts",
     "../tests/staff.test.ts",
+    "../tests/schema.test.ts",
     "../tests/d1.ts"
   ]
 }

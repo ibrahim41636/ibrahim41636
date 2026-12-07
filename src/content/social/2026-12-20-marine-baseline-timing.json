@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-20",
+  "slot": 0,
+  "pillar": "الرصد البحري",
+  "stage": "consideration",
+  "sources": [
+    "https://selorin.co/ar/services/marine-monitoring/"
+  ],
+  "ar": {
+    "title": "متى يبدأ المسح البحري المرجعي لمشروع ساحلي؟",
+    "text": "متى يبدأ المسح البحري المرجعي لمشروع ساحلي؟ في أقرب وقت ممكن.\n\nتطلب الموافقات البيئية للمشاريع الساحلية والبحرية عادةً بيانات مرجعية موثوقة، ورصدًا أثناء الأعمال البحرية، وأدلة على الالتزام بالحدود المتفق عليها. وجمع البيانات البحرية مكلف ويصعب تكراره، لذلك يصنع تصميم البرنامج الفرق.\n\nما الذي يجعل خط الأساس قابلًا للدفاع عنه:\n• أن يبدأ قبل اعتماد دراسة تقييم الأثر البيئي، وبمدة كافية قبل الأعمال البحرية لالتقاط التغيرات الموسمية في الحرارة والرياح والتيارات.\n• أن تجيب مواقع المسح ومعاييره وتكراره عن أسئلة دراسة الأثر واشتراطات الموافقة.\n• أن يشمل محطات مرجعية بعيدة عن الأعمال.\n• أن يغطي جودة مياه البحر والرواسب، والشعاب المرجانية ومروج الأعشاب البحرية وأشجار المانجروف.\n\nوخط الأساس المأخوذ في موسم واحد، أو في زيارة قصيرة واحدة، أو دون محطات مرجعية، يصعب الدفاع عنه لاحقًا. وتبيّن أجهزة تسجيل العكارة المستمرة عند المستقبلات الحساسة أثناء التجريف هل بقيت الأعمال ضمن حدود الإنذار المتفق عليها.\n\nالتفاصيل في الرابط.\n\n#المسح_البحري #الرصد_البيئي #تقييم_الأثر_البيئي #سيلورين",
+    "x": "المسح البحري المرجعي يبدأ قبل اعتماد دراسة الأثر البيئي وبمدة تلتقط التغيرات الموسمية، مع محطات مرجعية بعيدة عن الأعمال. وخط الأساس من زيارة واحدة يصعب الدفاع عنه. #المسح_البحري",
+    "link": "/ar/services/marine-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "متى يجب أن يبدأ المسح البحري المرجعي لمشروع ساحلي؟",
+      "a": "في أقرب وقت ممكن، ويفضّل قبل اعتماد دراسة تقييم الأثر البيئي وبمدة كافية قبل الأعمال البحرية لالتقاط التغيرات الموسمية. فحرارة المياه والعكارة وحالة الموائل تتغير خلال العام، وخط الأساس من زيارة قصيرة واحدة يصعب مقارنته بالنتائج اللاحقة."
+    }
+  },
+  "en": {
+    "title": "When should a marine baseline survey start?",
+    "text": "When should a marine baseline survey start for a coastal project? As early as possible.\n\nEnvironmental approvals for coastal and offshore projects usually ask for credible baseline data, monitoring during marine works and evidence that agreed limits are respected. Marine data is expensive to collect and hard to repeat, so programme design matters.\n\nWhat makes a baseline defensible:\n• It starts before the environmental impact assessment is finalised, and early enough before marine works to capture seasonal changes in temperature, wind and currents.\n• Survey locations, parameters and frequency answer the questions in the impact assessment and the approval conditions.\n• It includes reference stations away from the works.\n• It covers seawater and sediment quality, coral reefs, seagrass beds and mangroves.\n\nA baseline taken in one season, in a single short visit, or without reference stations is difficult to defend later. Continuous turbidity loggers at sensitive receptors during dredging then show whether the works stay within the agreed trigger levels.\n\nDetails at the link.\n\n#MarineSurvey #EnvironmentalMonitoring #EIA #Selorin",
+    "x": "A marine baseline should start before the impact assessment is finalised, early enough to capture seasonal change, with reference stations away from the works. One short visit is hard to defend later. #MarineSurvey",
+    "link": "/services/marine-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "When should a marine baseline survey start for a coastal project?",
+      "a": "As early as possible, ideally before the environmental impact assessment is finalised and long enough before marine works to capture seasonal variation. Water temperature, turbidity and habitat condition change through the year, so a single short visit is difficult to compare with later results."
+    }
+  }
+}

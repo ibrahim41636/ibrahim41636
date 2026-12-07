@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-22",
+  "slot": 0,
+  "pillar": "إدارة النفايات",
+  "stage": "consideration",
+  "sources": [
+    "https://selorin.co/ar/insights/factory-waste-management-mwan-saudi-arabia/",
+    "https://selorin.co/ar/insights/facility-waste-management-plan-guide/",
+    "https://selorin.co/ar/services/waste-management/"
+  ],
+  "ar": {
+    "title": "الزيوت المستعملة في المنشأة: 5 خطوات من الحاوية إلى المُدوِّر المرخّص",
+    "text": "تنتج المصانع زيوتًا مستعملة ضمن نفاياتها، ويشرف المركز الوطني لإدارة النفايات (موان) على قطاع إدارة النفايات في المملكة. ومسؤولية المصنع لا تنتهي عند تسليم النفاية.\n\nخمس خطوات تصمد أمام التفتيش:\n• صنّف الزيت المستعمل وما تلوّث به، مثل الخِرق والعبوات، ووثّق أساس التصنيف. فمخلفات الصيانة المتقطعة غالبًا مصدر المشكلات.\n• افصله من المصدر في حاوية مستقلة واضحة الملصق. فخلط كمية صغيرة من مادة خطرة بمخلفات عامة قد يحوّل الحمولة كلها إلى مخلفات خطرة.\n• خزّنه على أرضية غير منفذة مع احتواء ثانوي يتسع لأكبر حاوية، وحدّد مدة وكمية قصوى للتخزين.\n• دوّن على الملصق المحتوى ونوع الخطورة وتاريخ بدء التجميع.\n• سلّمه لناقل ومُدوِّر مرخّصين لهذا النوع، وتحقق من وجهته النهائية، واحتفظ بمستند كل حمولة.\n\nواسترداد الزيوت المستعملة عبر جهات تدوير مرخّصة من فرص التقليل المعتادة.\n\nالتفاصيل في الرابط.\n\n#إدارة_النفايات #الزيوت_المستعملة #موان #سيلورين",
+    "x": "الزيت المستعمل في المصنع: صنّفه مع ما تلوّث به، وافصله من المصدر، وخزّنه على أرضية غير منفذة باحتواء ثانوي، ودوّن تاريخ بدء التجميع، وسلّمه لناقل ومُدوِّر مرخّصين فقط. #إدارة_النفايات",
+    "link": "/ar/services/waste-management/",
+    "image": {
+      "template": "checklist",
+      "title": "الزيوت المستعملة: 5 خطوات",
+      "kicker": "قائمة تحقق",
+      "items": [
+        "صنّف الزيت المستعمل وما تلوّث به ووثّق أساس التصنيف",
+        "افصله من المصدر في حاوية مستقلة واضحة الملصق",
+        "خزّنه على أرضية غير منفذة مع احتواء ثانوي لأكبر حاوية",
+        "دوّن المحتوى ونوع الخطورة وتاريخ بدء التجميع",
+        "سلّمه لناقل ومُدوِّر مرخّصين واحتفظ بمستند كل حمولة"
+      ]
+    }
+  },
+  "en": {
+    "title": "Used oil at your facility: 5 steps from the drum to the licensed recycler",
+    "text": "Factories produce used oils among their waste, and the National Center for Waste Management (MWAN) regulates waste management in the Kingdom. A factory's responsibility does not end when the waste is handed over.\n\nFive steps that hold up at inspection:\n• Classify the used oil and what it contaminates, such as rags and containers, and document the basis of the classification. Intermittent maintenance waste is often where problems start.\n• Segregate it at source in its own clearly labelled container. A small amount of hazardous material mixed into general waste can turn the whole load into hazardous waste.\n• Store it on an impermeable floor with secondary containment sized for the largest container, and set maximum storage times and quantities.\n• Label the content, hazard type and accumulation start date.\n• Hand it only to a carrier and recycler licensed for this type of waste, check the final destination, and keep the transport document for every load.\n\nRecovering used oils through licensed recyclers is one of the common waste reduction opportunities.\n\nDetails at the link.\n\n#WasteManagement #UsedOil #MWAN #Selorin",
+    "x": "Used oil at a factory: classify it with what it contaminates, segregate at source, store on an impermeable floor with secondary containment, label the accumulation start date, and hand it only to licensed carriers and recyclers. #WasteManagement",
+    "link": "/services/waste-management/",
+    "image": {
+      "template": "checklist",
+      "title": "Used oil: 5 steps",
+      "kicker": "Checklist",
+      "items": [
+        "Classify the used oil and what it contaminates, and document why",
+        "Segregate it at source in its own clearly labelled container",
+        "Store on an impermeable floor with secondary containment",
+        "Label content, hazard type and accumulation start date",
+        "Hand it only to a licensed carrier and recycler; keep every record"
+      ]
+    }
+  }
+}

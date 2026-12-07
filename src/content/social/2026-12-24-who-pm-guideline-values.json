@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-24",
+  "slot": 0,
+  "pillar": "رصد الغبار",
+  "stage": "awareness",
+  "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK574591/",
+    "https://selorin.co/ar/insights/dust-monitoring-pm10-pm25-construction/",
+    "https://selorin.co/ar/services/dust-monitoring/"
+  ],
+  "ar": {
+    "title": "قيم منظمة الصحة العالمية للجسيمات PM10 وPM2.5",
+    "text": "أصدرت منظمة الصحة العالمية في 2021 مستويات إرشادية محدّثة لجودة الهواء. وللجسيمات العالقة:\n• PM10: 45 ميكروغرام/م³ كمتوسط 24 ساعة، و15 كمتوسط سنوي.\n• PM2.5: 15 ميكروغرام/م³ كمتوسط 24 ساعة، و5 كمتوسط سنوي.\n\nوقيم الـ24 ساعة محسوبة عند النسبة المئوية 99، وهي تعني نحو 3 إلى 4 أيام تجاوز في السنة.\n\nكيف تستخدمها في موقع إنشاء؟ هذه قيم مرجعية للهواء المحيط تُستخدم معيارًا للمقارنة عند قراءة القياسات، وليست حدًا قانونيًا ملزمًا. وحدود مشروعك والتزامات رفع التقارير تحددها موافقاته والجهة المختصة.\n\nولأن غبار الخلفية الصحراوي قد يكون مرتفعًا، يوضع جهاز في اتجاه الرياح وآخر عكسه، مع بيانات الرياح، لفصل إسهام الموقع.\n\nالتفاصيل في الرابط.\n\n#رصد_الغبار #جودة_الهواء #مواقع_الإنشاء #سيلورين",
+    "x": "قيم منظمة الصحة العالمية 2021، متوسط 24 ساعة: PM10 بقيمة 45 وPM2.5 بقيمة 15 ميكروغرام/م³. هي قيم مرجعية للهواء المحيط وليست حدًا قانونيًا؛ وحدود مشروعك تحددها موافقاته. #رصد_الغبار",
+    "link": "/ar/services/dust-monitoring/",
+    "image": {
+      "template": "stat",
+      "value": "45",
+      "label": "ميكروغرام/م³: القيمة الإرشادية لـ PM10 خلال 24 ساعة",
+      "context": "القيمة الإرشادية لـ PM2.5 خلال 24 ساعة هي 15. السنوية: 15 لـ PM10 و5 لـ PM2.5. قيم مرجعية للهواء المحيط وليست حدًا قانونيًا.",
+      "source": "منظمة الصحة العالمية، 2021"
+    }
+  },
+  "en": {
+    "title": "WHO guideline values for PM10 and PM2.5",
+    "text": "In 2021 the World Health Organization published updated air quality guideline levels. For airborne particulate matter:\n• PM10: 45 micrograms per cubic metre as a 24-hour mean, and 15 as an annual mean.\n• PM2.5: 15 micrograms per cubic metre as a 24-hour mean, and 5 as an annual mean.\n\nThe 24-hour values are set at the 99th percentile, which means about 3 to 4 exceedance days per year.\n\nHow to use them on a construction site: these are reference values for ambient air, used as a benchmark when reading measurements. They are not a binding legal limit. The limits for your project and its reporting duties come from its approvals and the competent authority.\n\nBecause desert background dust can be high, place one monitor upwind and one downwind, with wind data, to separate the site's contribution.\n\nDetails at the link.\n\n#DustMonitoring #AirQuality #ConstructionSites #Selorin",
+    "x": "WHO 2021 guideline values, 24-hour mean: PM10 45 and PM2.5 15 micrograms per cubic metre. They are ambient air reference values, not a legal limit; your project's limits come from its approvals. #DustMonitoring",
+    "link": "/services/dust-monitoring/",
+    "image": {
+      "template": "stat",
+      "value": "45",
+      "label": "µg/m³: WHO 2021 guideline for PM10, 24-hour mean",
+      "context": "PM2.5 24-hour guideline: 15. Annual: 15 for PM10 and 5 for PM2.5. Reference values for ambient air, not a legal limit.",
+      "source": "WHO, 2021"
+    }
+  }
+}

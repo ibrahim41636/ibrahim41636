@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-25",
+  "slot": 0,
+  "pillar": "تأجير أجهزة الرصد",
+  "stage": "conversion",
+  "sources": [
+    "https://selorin.co/ar/equipment/dust-monitoring-station/",
+    "https://selorin.co/ar/services/dust-monitoring/"
+  ],
+  "ar": {
+    "title": "استئجار محطة رصد الغبار: ما الذي يجب أن يشمله العقد؟",
+    "text": "محطة رصد الغبار جهاز ميداني ثابت يقيس الجسيمات العالقة (PM2.5 وPM10) في الموقع بشكل مستمر، وعادةً مع الضوضاء والرياح، لمقارنة مستويات الغبار بالحدود وضبطها في الوقت المناسب.\n\nما الذي يجب أن يشمله الإيجار:\n• زيارة للموقع وخطة لمواقع الرصد مبنية على المخطط واتجاه الرياح السائد والمستقبلات القريبة.\n• التوصيل والتركيب والاختبار الوظيفي.\n• لوحة بيانات سحابية يفتحها فريقك، مع تنبيهات بالرسائل والبريد عند حدود نتفق عليها معك.\n• تقرير أسبوعي: المتوسطات اليومية والساعية والتجاوزات وبيانات الرياح.\n• تقرير شهري: رسوم بيانية ووردة الرياح ومقارنة بالمقاييس الوطنية للهواء المحيط وبحدود تصريحك، وتحليل للتجاوزات، وبيانات مدققة بصيغة Excel.\n• صيانة وقائية وفحص معايرة، ودعم فني طوال المدة، ونقل المحطة مع تقدّم الأعمال.\n\nأرسل موقع المشروع والمدة عبر نموذج الطلب لنرد عليك بالتهيئة المناسبة وعرض السعر. التفاصيل في الرابط.\n\n#رصد_الغبار #مواقع_الإنشاء #الامتثال_البيئي #سيلورين",
+    "x": "استئجار محطة رصد الغبار يجب أن يشمل خطة مواقع الرصد، والتركيب، ولوحة بيانات مباشرة بتنبيهات، وتقارير أسبوعية وشهرية، وصيانة ودعمًا، مع نقل المحطة مع تقدم الأعمال. #رصد_الغبار",
+    "link": "/ar/equipment/dust-monitoring-station/",
+    "image": {
+      "template": "checklist",
+      "title": "استئجار محطة رصد الغبار: ما يشمله",
+      "kicker": "قائمة تحقق",
+      "items": [
+        "زيارة موقع وخطة مواقع الرصد بحسب المخطط واتجاه الرياح",
+        "تركيب وتشغيل واختبار وظيفي",
+        "لوحة بيانات مباشرة وتنبيهات عند حدود متفق عليها",
+        "تقرير أسبوعي وتقرير شهري بوردة الرياح وتحليل التجاوزات",
+        "صيانة ومعايرة ودعم فني ونقل المحطة مع تقدم الأعمال"
+      ]
+    }
+  },
+  "en": {
+    "title": "Renting a dust monitoring station: what the contract should include",
+    "text": "A dust monitoring station is a fixed field instrument that continuously measures airborne particulates (PM2.5 and PM10) at a site, usually with noise and wind, so dust levels can be compared with limits and controlled in time.\n\nWhat a rental should include:\n• A site visit and a monitor location plan based on the layout, prevailing wind and nearby receptors.\n• Delivery, installation and functional testing.\n• A cloud dashboard your team can open, with SMS and email alerts at thresholds agreed with you.\n• A weekly report: daily and hourly averages, exceedances and wind data.\n• A monthly report: charts, wind rose, comparison with the national ambient standards and your permit limits, exceedance analysis and validated data in Excel.\n• Preventive maintenance and calibration checks, and technical support for the whole period, with relocation as the works move.\n\nSend the project location and period through the request form for a configuration and quotation. Details at the link.\n\n#DustMonitoring #ConstructionSites #EnvironmentalCompliance #Selorin",
+    "x": "Renting a dust monitoring station should include a siting plan, installation, a live dashboard with alerts, weekly and monthly reports, preventive maintenance and technical support, with relocation as works move. #DustMonitoring",
+    "link": "/equipment/dust-monitoring-station/",
+    "image": {
+      "template": "checklist",
+      "title": "Renting a dust station: what to include",
+      "kicker": "Checklist",
+      "items": [
+        "Site visit and a monitor location plan based on layout and wind",
+        "Installation, commissioning and functional testing",
+        "Live dashboard and alerts at thresholds agreed with you",
+        "Weekly report and monthly report with wind rose and exceedances",
+        "Maintenance, calibration, support and relocation as works move"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-23",
+  "slot": 0,
+  "pillar": "قياس الانبعاثات من المداخن",
+  "stage": "consideration",
+  "sources": [
+    "https://selorin.co/ar/services/stack-emission-monitoring/",
+    "https://www.uqn.gov.sa/details?p=17812"
+  ],
+  "ar": {
+    "title": "لماذا تُؤخذ عينات جسيمات المداخن بسرعة متساوية؟",
+    "text": "أخذ العينات بسرعة متساوية يعني سحب الغاز إلى فوهة العينة بالسرعة نفسها التي يتدفق بها الغاز في المدخنة. فإن اختلفت السرعة أُخذت الجسيمات الكبيرة بأكثر أو أقل من حقيقتها، وصارت نتيجة الجسيمات خاطئة.\n\nوقياس المداخن يعتمد على تفاصيل أخرى:\n• موقع أخذ عينات مناسب بوصول آمن.\n• ظروف تشغيل مستقرة وممثلة أثناء القياس.\n• محللات غازات معايرة.\n• قياس التدفق والحرارة والرطوبة لتحويل التراكيز إلى انبعاثات كتلية وظروف مرجعية.\n\nوأي خطأ في هذه الجوانب قد ينتج نتائج تفشل عند التفتيش أو تخفي مشكلة حقيقية. ويحدد تصريحك البيئي تكرار القياس بحسب المصدر والملوث.\n\nالتفاصيل في الرابط.\n\n#رصد_المداخن #الانبعاثات_الصناعية #الامتثال_البيئي #سيلورين",
+    "x": "أخذ العينات بسرعة متساوية يسحب غاز المدخنة إلى الفوهة بسرعة تدفقه نفسها. فإن اختلفت السرعة أُخذت الجسيمات الكبيرة بأكثر أو أقل من حقيقتها وصارت النتيجة خاطئة. #رصد_المداخن",
+    "link": "/ar/services/stack-emission-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "ما أخذ العينات بسرعة متساوية في قياس انبعاثات المداخن؟",
+      "a": "هو سحب الغاز إلى فوهة العينة بالسرعة نفسها التي يتدفق بها في المدخنة. فإن اختلفت السرعة أُخذت الجسيمات الكبيرة بأكثر أو أقل من حقيقتها فتصبح نتيجة الجسيمات خاطئة. ويُقاس التدفق والحرارة والرطوبة لتحويل التراكيز إلى انبعاثات كتلية."
+    }
+  },
+  "en": {
+    "title": "Why stack particulates are sampled isokinetically",
+    "text": "Isokinetic sampling means drawing gas into the sampling nozzle at the same velocity at which it flows in the stack. If the velocities differ, large particles are collected at more or less than their true share, and the particulate result is wrong.\n\nStack testing depends on other details too:\n• A suitable sampling location with safe access.\n• Stable, representative operating conditions during the test.\n• Calibrated gas analysers.\n• Measured flow, temperature and moisture, so that concentrations can be converted to mass emissions and reference conditions.\n\nAn error in any of these can produce results that fail at inspection, or hide a real problem. Your environmental permit sets how often each source is tested, according to the source and the pollutant.\n\nDetails at the link.\n\n#StackTesting #IndustrialEmissions #EnvironmentalCompliance #Selorin",
+    "x": "Isokinetic sampling draws stack gas into the nozzle at the stack's own velocity. If velocities differ, large particles are over or under collected and the particulate result is wrong. #StackTesting",
+    "link": "/services/stack-emission-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "What is isokinetic sampling in stack emission testing?",
+      "a": "Drawing gas into the sampling nozzle at the same velocity at which it flows in the stack. If velocities differ, large particles are collected at more or less than their true share and the particulate result is wrong. Flow, temperature and moisture are also measured to convert concentrations to mass emissions."
+    }
+  }
+}

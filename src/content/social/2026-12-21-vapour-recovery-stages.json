@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-21",
+  "slot": 0,
+  "pillar": "استرجاع أبخرة الوقود",
+  "stage": "consideration",
+  "sources": [
+    "https://pei.org/wiki_pei/stage-i-vapor-recovery/",
+    "https://pei.org/wiki_pei/stage-ii-vapor-recovery/",
+    "https://selorin.co/ar/equipment/vapour-recovery-unit/"
+  ],
+  "ar": {
+    "title": "المرحلة الأولى أم الثانية في استرجاع أبخرة محطات الوقود؟",
+    "text": "عند تعبئة خزان أرضي بالصهريج، أو تزويد سيارة بالوقود، يدفع السائل الداخل حجمًا مساويًا من الهواء المشبع ببخار الوقود إلى الخارج. وبلا ضبط، تتسرب هذه الهيدروكربونات، ومنها البنزين العطري، عند أنابيب التهوية والفوهات تلوثًا للهواء وفاقدًا من المنتج.\n\nيوصف استرجاع الأبخرة عادةً بمرحلتين:\n• المرحلة الأولى: تلتقط البخار المزاح من خزانات التخزين أثناء التوريد.\n• المرحلة الثانية: تلتقط البخار المزاح من خزانات المركبات أثناء التزويد بالوقود.\n\nوتعالج وحدة الاسترجاع البخار المجمّع في المحطات الأكبر ومستودعات الوقود. يمر البخار عبر طبقات من الكربون المنشّط تمتز الهيدروكربونات وتُطلق هواءً منقّى. وعندما تمتلئ الطبقة تعيد مضخة تفريغ تنشيطها، ويُمتص البخار المسترجع في المنتج السائل، فيعود إلى الخزان ما كان سيضيع.\n\nولإظهار الأثر، تُقاس المركبات العضوية المتطايرة قبل التركيب وبعده.\n\nالتفاصيل في الرابط.\n\n#محطات_الوقود #استرجاع_الأبخرة #الامتثال_البيئي #سيلورين",
+    "x": "المرحلة الأولى لاسترجاع الأبخرة تلتقط البخار المزاح من خزانات التخزين أثناء التوريد، والثانية من خزانات المركبات أثناء التزويد. وتعيد وحدة الاسترجاع البخار إلى الوقود السائل. #محطات_الوقود",
+    "link": "/ar/equipment/vapour-recovery-unit/",
+    "image": {
+      "template": "faq",
+      "q": "ما الفرق بين المرحلة الأولى والثانية في استرجاع أبخرة الوقود؟",
+      "a": "المرحلة الأولى تلتقط البخار المزاح من خزانات التخزين أثناء التوريد، والثانية تلتقط البخار المزاح من خزانات المركبات أثناء التزويد. وتعالج وحدة الاسترجاع البخار المجمّع بالامتزاز على كربون منشّط، ثم تعيده إلى المنتج السائل."
+    }
+  },
+  "en": {
+    "title": "Stage I or Stage II vapour recovery at a fuel station?",
+    "text": "When a tanker fills an underground tank, or a car is refuelled, the incoming liquid pushes out an equal volume of air saturated with fuel vapour. Without control, these hydrocarbons, which include benzene, escape at vent pipes and nozzles as air pollution and lost product.\n\nVapour recovery is usually described in two stages:\n• Stage I captures the vapour displaced from storage tanks during deliveries.\n• Stage II captures the vapour displaced from vehicle tanks during refuelling.\n\nA recovery unit treats the collected vapour at terminals, depots, fuel farms and larger stations. The vapour passes through beds of activated carbon that adsorb the hydrocarbons and release cleaned air. When a bed is loaded, a vacuum pump regenerates it, and the recovered vapour is absorbed back into liquid product, so what would have been lost returns to the tank.\n\nTo show the effect, VOC is measured before and after installation.\n\nDetails at the link.\n\n#FuelStations #VapourRecovery #EnvironmentalCompliance #Selorin",
+    "x": "Stage I vapour recovery captures vapour displaced from storage tanks during deliveries; Stage II captures it from vehicle tanks during refuelling. A recovery unit adsorbs it on activated carbon and returns it to liquid fuel. #FuelStations",
+    "link": "/equipment/vapour-recovery-unit/",
+    "image": {
+      "template": "faq",
+      "q": "What is the difference between Stage I and Stage II vapour recovery?",
+      "a": "Stage I captures the vapour displaced from storage tanks during deliveries. Stage II captures the vapour displaced from vehicle tanks during refuelling. A recovery unit treats the collected vapour by adsorption on activated carbon and returns it to liquid product."
+    }
+  }
+}

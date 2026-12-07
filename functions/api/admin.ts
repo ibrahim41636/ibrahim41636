@@ -7,7 +7,7 @@
 //   /api/admin/quotes…, /api/admin/milestone → proposals and payment schedules (payments.ts)
 //   /api/admin/tasks, meeting, stage, contract, contract-doc, settings → proposal timers, meetings,
 //     technical stages, the contract and its signature and stamp (portal.ts)
-import { json, sendEmail, type Env } from "./request";
+import { errorDetail, json, sendEmail, type Env } from "./request";
 import { handleSocialAdmin, type SocialEnv } from "./social";
 import { handlePaymentsAdmin } from "./payments";
 import { handlePortalAdmin } from "./portal";
@@ -18,6 +18,15 @@ import { staffAuth } from "./staff";
 const PORTAL_ADMIN = ["/api/admin/tasks", "/api/admin/meeting", "/api/admin/stage", "/api/admin/contract", "/api/admin/contract-doc", "/api/admin/settings", "/api/admin/request", "/api/admin/drive/connect", "/api/admin/drive/disconnect"];
 
 export async function handleAdmin(request: Request, env: SocialEnv & ProjectEnv, path: string): Promise<Response> {
+  try {
+    return await routeAdmin(request, env, path);
+  } catch (e) {
+    console.error("admin", path, e);
+    return json(500, { ok: false, error: "server_error", detail: errorDetail(e) });
+  }
+}
+
+async function routeAdmin(request: Request, env: SocialEnv & ProjectEnv, path: string): Promise<Response> {
   // Without a database there is no e-mail sign-in, so only ADMIN_TOKEN could open the dashboard.
   if (!env.ADMIN_TOKEN && !env.DB) return json(503, { ok: false, error: "admin_not_configured" });
   if (!(await staffAuth(request, env))) return json(401, { ok: false, error: "unauthorized" });

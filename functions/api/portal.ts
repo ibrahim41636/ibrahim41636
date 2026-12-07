@@ -23,7 +23,7 @@
 //   GET  /api/admin/request?id=       the request as submitted, shown beside the proposal form
 //   POST /api/admin/drive/connect     Google's consent URL for the one-click Drive connection
 //   POST /api/admin/drive/disconnect  remove that connection
-import { json } from "./request";
+import { errorDetail, json } from "./request";
 import type { Lead } from "../../src/lib/lead";
 import { checkUploads, extensionOf, safeName as uploadName, type CheckedFile } from "../../src/lib/uploads";
 import { LEAD_ID, normalizeEmail } from "../../src/lib/tracking";
@@ -444,7 +444,7 @@ export async function handlePortalAdmin(request: Request, env: ProjectEnv, path:
   } catch (e) {
     if (e instanceof ProjectError) return json(e.http, { ok: false, error: e.code });
     console.error("portal admin", path, e);
-    return json(500, { ok: false, error: "server_error" });
+    return json(500, { ok: false, error: "server_error", detail: errorDetail(e) });
   }
 }
 

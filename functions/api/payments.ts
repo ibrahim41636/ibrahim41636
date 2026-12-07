@@ -15,7 +15,7 @@
 // it paid in SAR for the exact amount, so callbacks and webhooks cannot be forged into payments.
 // Secrets: MOYASAR_SECRET_KEY, optional MOYASAR_WEBHOOK_SECRET. Live keys work only where
 // MOYASAR_ALLOW_LIVE is "true" (production [vars] in wrangler.toml, never previews).
-import { json } from "./request";
+import { errorDetail, json } from "./request";
 import { checkUploads } from "../../src/lib/uploads";
 import { LEAD_ID } from "../../src/lib/tracking";
 import { buildSchedule, dueEmail, formatSar, newToken, quoteEmail, sarToHalalas, type PlanRow } from "../../src/lib/payments";
@@ -125,13 +125,11 @@ export async function handlePaymentsAdmin(request: Request, env: ProjectEnv, pat
       const replaces = used?.quote_id ?? open?.quote_id ?? existing[0]?.quote_id ?? null;
       const url = await portalLink(env, site, lead);
 
-      // E-mail first: a proposal the client never received should not exist in the system.
-      try {
-        await mail(env, lead.email, quoteEmail({ lang, name: lead.contact_name, leadId, title, url, total: schedule.total, milestones: schedule.milestones, validUntil, files: names, negotiable, revised: !!replaces }), uploads.files);
-      } catch (e) {
-        console.error("quote email failed", quoteId, e);
-        return json(502, { ok: false, error: "email_failed" });
-      }
+      // Saved first, then e-mailed: a database problem never leaves the client with a proposal e-mail
+      // the system does not know about. If the e-mail fails, the save is undone below, so a proposal
+      // the client never received does not exist in the system either.
+      const before = await env.DB!.prepare(`SELECT status, status_updated_at FROM leads WHERE lead_id = ?1`).bind(leadId).first<{ status: string; status_updated_at: string | null }>();
+      const reopened = existing.filter((q) => q.status === "sent" || q.status === "change_requested");
       await env.DB!.batch([
         // One live proposal per request: an earlier open one can no longer be approved.
         env.DB!.prepare(`UPDATE quotes SET status = 'superseded' WHERE lead_id = ?1 AND status IN ('sent', 'change_requested')`).bind(leadId),
@@ -146,6 +144,20 @@ export async function handlePaymentsAdmin(request: Request, env: ProjectEnv, pat
             ? (lang === "ar" ? `أرسلنا لك العرض الفني والمالي المحدّث (${quoteId}).${revisionNote ? ` التعديلات: ${revisionNote}` : ""}` : `We sent you the revised technical and financial proposal (${quoteId}).${revisionNote ? ` Changes: ${revisionNote}` : ""}`)
             : (lang === "ar" ? `أرسلنا لك العرض الفني والمالي (${quoteId}) بالبريد وفي بوابة الطلب.` : `We sent you the technical and financial proposal (${quoteId}) by e-mail and in your portal.`)),
       ]);
+      try {
+        await mail(env, lead.email, quoteEmail({ lang, name: lead.contact_name, leadId, title, url, total: schedule.total, milestones: schedule.milestones, validUntil, files: names, negotiable, revised: !!replaces }), uploads.files);
+      } catch (e) {
+        console.error("quote email failed", quoteId, e);
+        await env.DB!.batch([
+          env.DB!.prepare(`DELETE FROM work_stages WHERE quote_id = ?1`).bind(quoteId),
+          env.DB!.prepare(`DELETE FROM quote_milestones WHERE quote_id = ?1`).bind(quoteId),
+          env.DB!.prepare(`DELETE FROM quotes WHERE quote_id = ?1`).bind(quoteId),
+          ...reopened.map((q) => env.DB!.prepare(`UPDATE quotes SET status = ?2 WHERE quote_id = ?1`).bind(q.quote_id, q.status)),
+          env.DB!.prepare(`UPDATE leads SET status = ?2, status_updated_at = ?3 WHERE lead_id = ?1`).bind(leadId, before?.status ?? lead.status, before?.status_updated_at ?? null),
+          env.DB!.prepare(`DELETE FROM lead_events WHERE id = (SELECT MAX(id) FROM lead_events WHERE lead_id = ?1 AND status = 'quoted')`).bind(leadId),
+        ]);
+        return json(502, { ok: false, error: "email_failed" });
+      }
       await archive(env, { lead_id: leadId, company: lead.company, service: serviceName(lead), drive_folder_id: lead.drive_folder_id },
         uploads.files.map((f) => ({ name: `${quoteId} | ${f.name}`, type: f.type, bytes: f.bytes })));
       return json(200, { ok: true, quoteId, link: url, total: schedule.total, negotiable, replaces });
@@ -204,7 +216,7 @@ export async function handlePaymentsAdmin(request: Request, env: ProjectEnv, pat
   } catch (e) {
     if (e instanceof ProjectError) return json(e.http, { ok: false, error: e.code });
     console.error("payments admin", path, e);
-    return json(500, { ok: false, error: "server_error" });
+    return json(500, { ok: false, error: "server_error", detail: errorDetail(e) });
   }
 }
 

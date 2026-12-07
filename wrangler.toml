@@ -75,7 +75,8 @@ QUOTE_SLA_HOURS = "3"
 
 # Lead log + sequential request IDs + rate limiting + request tracking (/track/). Create with:
 #   npx wrangler d1 create selorin-leads   → paste the database_id below
-#   npx wrangler d1 migrations apply selorin-leads --remote   (applies every file in migrations/)
+#   Tables: nothing to run. The Worker applies every file in migrations/ by itself on the first API call
+#   after a deploy (functions/api/schema.ts); `npx wrangler d1 migrations apply selorin-leads --remote` also works.
 [[d1_databases]]
 binding = "DB"
 database_name = "selorin-leads"

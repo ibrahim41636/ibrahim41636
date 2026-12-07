@@ -45,10 +45,9 @@
 
 ```bash
 npx wrangler d1 create selorin-leads          # انسخ database_id إلى wrangler.toml وأزل علامات التعليق عن [[d1_databases]]
-npx wrangler d1 migrations apply selorin-leads --remote
 ```
 
-إن كانت مفعّلة من قبل، يكفي الأمر الثاني لإضافة جدول `social_posts`.
+الجداول (ومنها `social_posts`) يضيفها الموقع بنفسه مع أول طلب بعد النشر، فلا حاجة لأمر آخر.
 
 ### 2.2 لينكد إن (صفحة الشركة)
 

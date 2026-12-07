@@ -10,6 +10,7 @@ import { handlePayCallbacks, runPaymentCron } from "../functions/api/payments";
 import { handlePortal, runSlaCron } from "../functions/api/portal";
 import { handleDriveCallback } from "../functions/api/drive";
 import { handleStaff } from "../functions/api/staff";
+import { ensureSchema } from "../functions/api/schema";
 import type { ProjectEnv } from "../functions/api/projects";
 
 interface WorkerEnv extends Env, SocialEnv, ProjectEnv {
@@ -24,6 +25,8 @@ export default {
       url.hostname = url.hostname.slice(4);
       return Response.redirect(url.toString(), 301);
     }
+    // The database brings itself up to date before the first API call of this instance (functions/api/schema.ts).
+    if (pathname.startsWith("/api/")) await ensureSchema(env.DB);
     if (pathname === "/api/request" || pathname === "/api/request/") {
       if (request.method !== "POST") return methodNotAllowed();
       return handleRequestPost(request, env, (p) => ctx.waitUntil(p));
@@ -51,6 +54,7 @@ export default {
   // remind clients about instalments that are still unpaid, and alert the team before a proposal step runs late.
   async scheduled(controller, env, ctx) {
     const now = new Date(controller.scheduledTime);
+    await ensureSchema(env.DB);
     ctx.waitUntil(runSocialCron(env, now).then((r) => console.log("social cron", JSON.stringify(r))));
     ctx.waitUntil(runPaymentCron(env, now).then((r) => console.log("payment cron", JSON.stringify(r))).catch((e) => console.error("payment cron", e)));
     ctx.waitUntil(runSlaCron(env, now).then((r) => console.log("sla cron", JSON.stringify(r))).catch((e) => console.error("sla cron", e)));

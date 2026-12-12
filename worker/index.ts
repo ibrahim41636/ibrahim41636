@@ -10,10 +10,11 @@ import { handlePayCallbacks, runPaymentCron } from "../functions/api/payments";
 import { handlePortal, runSlaCron } from "../functions/api/portal";
 import { handleDriveCallback } from "../functions/api/drive";
 import { handleStaff } from "../functions/api/staff";
+import { handleSupplierPost, type SupplierEnv } from "../functions/api/suppliers";
 import { ensureSchema } from "../functions/api/schema";
 import type { ProjectEnv } from "../functions/api/projects";
 
-interface WorkerEnv extends Env, SocialEnv, ProjectEnv {
+interface WorkerEnv extends Env, SocialEnv, ProjectEnv, SupplierEnv {
   ASSETS: Fetcher;
 }
 
@@ -30,6 +31,10 @@ export default {
     if (pathname === "/api/request" || pathname === "/api/request/") {
       if (request.method !== "POST") return methodNotAllowed();
       return handleRequestPost(request, env, (p) => ctx.waitUntil(p));
+    }
+    if (pathname === "/api/suppliers" || pathname === "/api/suppliers/") {
+      if (request.method !== "POST") return methodNotAllowed();
+      return handleSupplierPost(request, env, (p) => ctx.waitUntil(p));
     }
     if (pathname === "/api/track" || pathname === "/api/track/") {
       if (request.method !== "GET") return methodNotAllowed();

@@ -1,7 +1,8 @@
 // Analytics event layer. Every event goes to window.dataLayer with a consistent shape so GTM
 // can forward them to GA4 (and later to ad platforms / CRM) without changing the site.
 //   event names: cta_click, phone_click, email_click, whatsapp_click, file_download, language_switch,
-//                service_view, industry_view, form_start, form_step, form_error, generate_lead
+//                service_view, industry_view, form_start, form_step, form_error, generate_lead,
+//                supplier_registration (supplier sign-ups, not a client lead)
 type Params = Record<string, string | number | boolean | undefined>;
 
 declare global { interface Window { dataLayer: unknown[]; __loadGTM?: () => void; __consentState?: string | null; gtag?: (...a: unknown[]) => void } }

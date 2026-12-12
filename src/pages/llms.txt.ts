@@ -39,6 +39,7 @@ export const GET: APIRoute = async () => {
     `- [About](${u("/about/")})`,
     `- [Contact](${u("/contact/")})`,
     `- [Request a consultation](${u("/request/")})`,
+    `- [Supplier registration](${u("/suppliers/")}): equipment suppliers, consultants, laboratories and EV charger suppliers across Saudi Arabia can register with Selorin`,
     `- [Latest updates and social posts](${u("/updates/")})`,
     ...Object.entries(site.social).filter(([, url]) => url).map(([name, url]) => `- ${name}: ${url}`),
     "",

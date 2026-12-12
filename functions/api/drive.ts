@@ -104,24 +104,56 @@ export async function createFolder(env: DriveEnv, name: string, parent?: string)
   });
 }
 
-export async function uploadFile(env: DriveEnv, folderId: string, file: DriveFile) {
+/**
+ * Uploads a file into a folder. With `convertTo` (a Google type such as GOOGLE_DOC), Drive imports
+ * the content into that type: HTML becomes a Google Doc and CSV a Google Sheet.
+ */
+export async function uploadFile(env: DriveEnv, folderId: string, file: DriveFile, convertTo?: string) {
   const boundary = `selorin${crypto.randomUUID().replace(/-/g, "")}`;
   return call<{ id: string }>(env, UPLOAD, {
     method: "POST",
     headers: { "content-type": `multipart/related; boundary=${boundary}` },
-    body: multipartBody({ name: safeName(file.name), parents: [folderId] }, file.type || "application/octet-stream", file.bytes, boundary),
+    body: multipartBody({ name: safeName(file.name), parents: [folderId], ...(convertTo ? { mimeType: convertTo } : {}) }, file.type || "application/octet-stream", file.bytes, boundary),
   });
+}
+
+export const GOOGLE_DOC = "application/vnd.google-apps.document";
+export const GOOGLE_SHEET = "application/vnd.google-apps.spreadsheet";
+
+/** Replaces a file's content in place (same id and link). A Google Sheet given CSV is re-imported from it. */
+export async function replaceContent(env: DriveEnv, fileId: string, mime: string, bytes: Uint8Array) {
+  return call<{ id: string }>(env, `https://www.googleapis.com/upload/drive/v3/files/${encodeURIComponent(fileId)}?uploadType=media&fields=id&supportsAllDrives=true`, {
+    method: "PATCH",
+    headers: { "content-type": mime },
+    body: bytes,
+  });
+}
+
+/** Drive is set up and connected, so filing can be attempted. */
+export async function driveReady(env: DriveEnv) {
+  return driveClient(env) && !!(await refreshToken(env));
+}
+
+/** A top-level folder the app made, created on first use and remembered in the settings table under `key`. */
+async function topFolder(env: DriveEnv, key: string, name: string) {
+  const row = await env.DB?.prepare(`SELECT value FROM settings WHERE key = ?1`).bind(key).first<{ value: string }>();
+  if (row?.value) return row.value;
+  const { id } = await createFolder(env, name);
+  await env.DB?.prepare(`INSERT INTO settings (key, value, updated_at) VALUES (?1, ?2, datetime('now')) ON CONFLICT(key) DO NOTHING`).bind(key, id).run();
+  const kept = await env.DB?.prepare(`SELECT value FROM settings WHERE key = ?1`).bind(key).first<{ value: string }>();
+  return kept?.value ?? id;
 }
 
 async function rootFolder(env: DriveEnv) {
   if (env.DRIVE_ROOT_FOLDER_ID) return env.DRIVE_ROOT_FOLDER_ID;
-  const row = await env.DB?.prepare(`SELECT value FROM settings WHERE key = 'drive_root_id'`).first<{ value: string }>();
-  if (row?.value) return row.value;
-  const { id } = await createFolder(env, "Selorin Requests | طلبات سيلورين");
-  await env.DB?.prepare(`INSERT INTO settings (key, value, updated_at) VALUES ('drive_root_id', ?1, datetime('now')) ON CONFLICT(key) DO NOTHING`).bind(id).run();
-  const kept = await env.DB?.prepare(`SELECT value FROM settings WHERE key = 'drive_root_id'`).first<{ value: string }>();
-  return kept?.value ?? id;
+  return topFolder(env, "drive_root_id", "Selorin Requests | طلبات سيلورين");
 }
+
+/** The supplier register's folder: one folder per registration inside it, and the register sheet. */
+export const suppliersFolder = (env: DriveEnv) => topFolder(env, "drive_suppliers_root_id", "Selorin Suppliers | سجل موردي سيلورين");
+
+/** Settings that belong to one Google account's Drive: forgotten when another account is connected. */
+export const ACCOUNT_FOLDERS = ["drive_root_id", "drive_suppliers_root_id", "drive_suppliers_sheet_id"];
 
 /** The request's archive folder, created on first use and stored on the request. */
 export async function leadFolder(env: DriveEnv, lead: DriveLead) {
@@ -222,7 +254,7 @@ export async function handleDriveCallback(request: Request, env: DriveEnv) {
   const account = emailOf(t.id_token);
   // Another Google account cannot write into the previous account's root folder: start a new one.
   const previous = await setting(env, "drive_account");
-  if (previous && account && previous !== account) await env.DB.prepare(`DELETE FROM settings WHERE key = 'drive_root_id'`).run();
+  if (previous && account && previous !== account) await env.DB.prepare(`DELETE FROM settings WHERE key IN (${ACCOUNT_FOLDERS.map((k) => `'${k}'`).join(", ")})`).run();
   await putSetting(env, "drive_refresh_token", t.refresh_token);
   if (account) await putSetting(env, "drive_account", account);
   else await env.DB.prepare(`DELETE FROM settings WHERE key = 'drive_account'`).run();

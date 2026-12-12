@@ -55,6 +55,9 @@ SITE_URL = "https://selorin.co"
 # meeting time after the client's step (elapsed hours, 1 to 72). Alerts go to SALES_EMAIL 30 minutes before
 # and when overdue; set ESCALATION_EMAIL (dashboard variable) to copy a manager.
 QUOTE_SLA_HOURS = "3"
+# Supplier registration (/suppliers/, functions/api/suppliers.ts): registrations are e-mailed to SUPPLIERS_EMAIL
+# when it is set (dashboard variable or here), otherwise to SALES_EMAIL, and filed in the connected Google Drive
+# under "Selorin Suppliers | سجل موردي سيلورين" with the supplier register sheet.
 
 # Secrets (dashboard → Worker → Settings → Variables and Secrets, type "Secret", or
 # `npx wrangler secret put NAME`): RESEND_API_KEY, TURNSTILE_SECRET, and optionally ADMIN_TOKEN (staff pages;

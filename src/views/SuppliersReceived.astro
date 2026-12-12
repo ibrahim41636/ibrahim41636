@@ -1,0 +1,32 @@
+---
+import Base from "@/layouts/Base.astro";
+import Icon from "@/components/Icon.astro";
+import { href, t, type Lang } from "@/i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ar = lang === "ar";
+---
+<Base lang={lang} path="/suppliers/received/" noindex focused title={ar ? "استلمنا تسجيل منشأتك" : "Registration received"} description={ar ? "شكراً لتسجيل منشأتك ضمن موردي سيلورين." : "Thank you for registering as a Selorin supplier."} analytics={{ page_type: "suppliers_received" }}>
+  <section class="section">
+    <div class="container-narrow">
+      <span class="icon" style="width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--c-mint);color:var(--c-forest)"><Icon name="check" size={28} /></span>
+      <h1 class="mt-5" style="font-size:var(--fs-h2)">{ar ? "استلمنا تسجيلك، شكراً لك" : "Thank you, we have your registration"}</h1>
+      <p class="lead">{ar ? "وصل تسجيل منشأتك إلى فريقنا. سنراجعه ونتواصل معك عند الحاجة إلى مستندات إضافية أو عند توفر فرصة تناسب منتجاتك وخدماتك." : "Your registration has reached our team. We will review it and contact you if we need more documents or when an opportunity fits your products and services."}</p>
+      <div class="ref-id mt-5" data-ref hidden><small>{ar ? "رقم التسجيل" : "Registration number"}</small><b data-ref-id></b></div>
+      <p class="muted mt-5" data-ref-note hidden>{ar ? "احتفظ برقم التسجيل، واذكره عند مراسلتنا أو عند تحديث بيانات منشأتك." : "Keep this number and quote it when you contact us or update your details."}</p>
+      <div class="actions mt-7">
+        <a class="btn" href={href(lang, "/services/")}>{t(lang, "nav.services")}</a>
+        <a class="btn btn--ghost" href={href(lang, "/")}>{t(lang, "nav.home")}</a>
+      </div>
+    </div>
+  </section>
+  <script>
+    const id = new URLSearchParams(location.search).get("id") ?? "";
+    if (/^SUP-\d{4}-\d{6}$/.test(id)) {
+      const box = document.querySelector<HTMLElement>("[data-ref]")!;
+      box.querySelector("[data-ref-id]")!.textContent = id;
+      box.hidden = false;
+      document.querySelector<HTMLElement>("[data-ref-note]")!.hidden = false;
+    }
+  </script>
+</Base>

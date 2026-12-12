@@ -35,7 +35,7 @@ export const json = (status: number, body: unknown) =>
 /** The reason behind a server error, for staff responses only (they are signed in), so a screenshot of the staff page is enough to diagnose it. */
 export const errorDetail = (e: unknown) => String(e instanceof Error ? e.message : e).replace(/\s+/g, " ").slice(0, 300);
 
-function originAllowed(request: Request, env: Env) {
+export function originAllowed(request: Request, env: Env) {
   const origin = request.headers.get("origin");
   if (!origin) return false;
   const allowed = (env.ALLOWED_ORIGINS ?? "https://selorin.co,https://www.selorin.co").split(",").map((s) => s.trim());
@@ -43,12 +43,12 @@ function originAllowed(request: Request, env: Env) {
   return allowed.includes(origin) || url.hostname.endsWith(".pages.dev") || url.hostname.endsWith(".workers.dev") || url.hostname === "localhost" || url.hostname === "127.0.0.1";
 }
 
-async function sha256(s: string) {
+export async function sha256(s: string) {
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-async function verifyTurnstile(env: Env, token: string, ip: string) {
+export async function verifyTurnstile(env: Env, token: string, ip: string) {
   if (!env.TURNSTILE_SECRET) return true; // not configured (local/dev)
   const body = new FormData();
   body.append("secret", env.TURNSTILE_SECRET);

@@ -1,0 +1,78 @@
+---
+import { IMAGES } from "@/data/imagery";
+import Base from "@/layouts/Base.astro";
+import PageHero from "@/components/PageHero.astro";
+import RequestForm from "@/components/RequestForm.astro";
+import Icon from "@/components/Icon.astro";
+import { SAUDI_REGIONS } from "@/lib/forms";
+import { href, t, type Lang } from "@/i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ar = lang === "ar";
+const label = ar ? "تسجيل الموردين" : "Supplier registration";
+const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: label, path: "/suppliers/" }];
+const types = ar
+  ? [
+      { icon: "monitoring", h: "موردو الأجهزة والمعدات", p: "أجهزة رصد جودة الهواء والغبار والضوضاء، ومحطات الأرصاد، وأجهزة قياس جودة المياه، والأجهزة المحمولة وقطع الغيار، بيعاً أو تأجيراً." },
+      { icon: "records", h: "الاستشاريون", p: "مكاتب استشارية ومستشارون مستقلون في الدراسات البيئية، والتصاريح، والاستدامة، وإدارة المخلفات، والمباني الخضراء، والسلامة." },
+      { icon: "audit", h: "المختبرات", p: "مختبرات تحليل المياه والتربة والهواء والمخلفات، مع بيان الاعتماد وفق ISO/IEC 17025 ومواقع استلام العينات." },
+      { icon: "ev", h: "شواحن السيارات الكهربائية", p: "توريد شواحن المنازل والمباني والشواحن السريعة، وتركيبها وصيانتها وتشغيلها، مع شهادات المطابقة." },
+    ]
+  : [
+      { icon: "monitoring", h: "Equipment and devices", p: "Air quality, dust and noise monitors, weather stations, water quality instruments, handheld devices and spare parts, for sale or rent." },
+      { icon: "records", h: "Consultants", p: "Consulting firms and independent consultants in environmental studies, permitting, sustainability, waste, green buildings and safety." },
+      { icon: "audit", h: "Laboratories", p: "Laboratories testing water, soil, air and waste, with their ISO/IEC 17025 accreditation status and sample drop-off locations." },
+      { icon: "ev", h: "EV chargers", p: "Home, building and fast chargers, with installation, maintenance and operation, and their conformity certificates." },
+    ];
+const steps = ar
+  ? [["سجّل منشأتك", "عبّئ النموذج مرة واحدة وأرفق ملفك التعريفي وشهاداتك."], ["المراجعة", "يراجع فريقنا التسجيل، وقد نطلب مستندات إضافية."], ["التواصل", "نتواصل معك عند توفر مشروع أو طلب يناسب منتجاتك أو خدماتك ومناطقك."], ["التعاون", "نتفق على نطاق العمل والأسعار والجدول الزمني لكل فرصة."]]
+  : [["Register", "Complete the form once and attach your profile and certificates."], ["Review", "Our team reviews the registration and may ask for more documents."], ["Contact", "We contact you when a project or request fits your products, services and regions."], ["Work together", "We agree the scope, prices and schedule for each opportunity."]];
+---
+<Base lang={lang} path="/suppliers/" breadcrumbs={crumbs}
+  title={ar ? "تسجيل الموردين | أجهزة واستشاريون ومختبرات وشواحن" : "Supplier registration | Equipment, consultants, labs, EV chargers"}
+  description={ar ? "سجّل منشأتك موردا لدى سيلورين: موردو الأجهزة البيئية، والاستشاريون، والمختبرات، وموردو شواحن السيارات الكهربائية، في جميع مناطق المملكة." : "Register your establishment as a Selorin supplier: environmental equipment, consultants, laboratories and EV chargers, across all regions of Saudi Arabia."}
+  analytics={{ page_type: "suppliers" }}>
+  <PageHero lang={lang} crumbs={crumbs} photo={IMAGES.monitoringStation} eyebrow={label}
+    title={ar ? "سجّل منشأتك ضمن موردي سيلورين" : "Become a Selorin supplier"}
+    lead={ar ? "نعمل مع موردي الأجهزة البيئية والاستشاريين والمختبرات وموردي شواحن السيارات الكهربائية في جميع مناطق المملكة. سجّل مرة واحدة، ويصل تسجيلك مباشرة إلى فريقنا." : "We work with environmental equipment suppliers, consultants, laboratories and EV charger suppliers across every region of Saudi Arabia. Register once and your details go straight to our team."}>
+    <div class="actions"><a class="btn btn--light" href="#register" data-cta="suppliers_hero_register">{ar ? "سجّل الآن" : "Register now"} <Icon name="arrow" class="arrow" /></a></div>
+  </PageHero>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">{ar ? "من يمكنه التسجيل" : "Who can register"}</p><h2>{ar ? "أربعة أنواع من الموردين" : "Four kinds of supplier"}</h2></div><p class="lead">{ar ? "يمكن للمنشأة الواحدة اختيار أكثر من نوع، ويمكن تسجيل خدمات أخرى ذات صلة بالبيئة والطاقة." : "One establishment can choose more than one kind, and other environmental or energy services can be registered too."}</p></div>
+      <div class="grid grid-4">{types.map((c) => <article class="card"><span class="icon"><Icon name={c.icon} /></span><h3>{c.h}</h3><p>{c.p}</p></article>)}</div>
+    </div>
+  </section>
+
+  <section class="section bg-white border-top">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">{ar ? "على مستوى المملكة" : "Across the Kingdom"}</p><h2>{ar ? "التسجيل مفتوح في جميع المناطق" : "Open in every region"}</h2></div><p class="lead">{ar ? "حدّد منطقة مقرك الرئيسي والمناطق التي تستطيع العمل فيها، أو اختر جميع مناطق المملكة." : "Choose the region of your head office and the regions you can work in, or choose all regions of the Kingdom."}</p></div>
+      <ul class="area-list">{SAUDI_REGIONS.map((r) => <li><Icon name="pin" /><span>{r[lang]}</span></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">{ar ? "آلية التسجيل" : "How it works"}</p><h2>{ar ? "من التسجيل إلى التعاون" : "From registration to working together"}</h2></div></div>
+      <ol class="steps" style="list-style:none;padding:0">{steps.map(([h, p]) => <li class="step"><h3>{h}</h3><p>{p}</p></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="section bg-paper-2" id="register">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">{ar ? "نموذج التسجيل" : "Registration form"}</p>
+        <h2>{ar ? "سجّل منشأتك" : "Register your establishment"}</h2>
+        <p class="lead">{ar ? "يستغرق التسجيل بضع دقائق. جهّز رقم السجل التجاري أو الرقم الوطني الموحد، وملفك التعريفي إن وجد." : "Registration takes a few minutes. Have your CR or unified number ready, and your company profile if you have one."}</p>
+        <ul class="area-list mt-5" style="grid-template-columns:1fr">
+          <li><Icon name="check" /><span>{ar ? "يصل تسجيلك إلى فريقنا مع رقم تسجيل خاص بك" : "Your registration reaches our team with its own number"}</span></li>
+          <li><Icon name="check" /><span>{ar ? "تصلك رسالة تأكيد على بريدك الإلكتروني" : "You receive a confirmation by email"}</span></li>
+          <li><Icon name="check" /><span>{ar ? "التسجيل مجاني ولا يلزمك بأي التزام" : "Registration is free and commits you to nothing"}</span></li>
+        </ul>
+        <p class="muted mt-5" style="font-size:var(--fs-14)">{ar ? "نستخدم بيانات الموردين لتقييم التسجيل والتواصل بشأن فرص التوريد فقط، وفق " : "We use supplier details only to assess registrations and contact you about supply opportunities, as described in our "}<a href={href(lang, "/legal/privacy/")}>{t(lang, "form.privacy")}</a>.</p>
+      </div>
+      <RequestForm lang={lang} kind="supplier" />
+    </div>
+  </section>
+</Base>

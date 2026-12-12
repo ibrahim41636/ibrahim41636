@@ -68,10 +68,20 @@ export function initRequestForm(form: HTMLFormElement) {
     const values = readValues(form);
     form.querySelectorAll<HTMLElement>("[data-show-field]").forEach((el) => {
       const v = values[el.dataset.showField!];
-      el.hidden = !(typeof v === "string" && el.dataset.showIn!.split(",").includes(v));
+      const picked = Array.isArray(v) ? v : typeof v === "string" ? [v] : [];
+      const show = el.dataset.showIn!.split(",");
+      el.hidden = !picked.some((x) => show.includes(x));
     });
   }
   form.addEventListener("change", applyConditions);
+
+  // Supplier coverage: "all regions" and single regions exclude each other.
+  form.querySelectorAll<HTMLInputElement>("input[name='coverage']").forEach((box) => box.addEventListener("change", () => {
+    if (!box.checked) return;
+    form.querySelectorAll<HTMLInputElement>("input[name='coverage']").forEach((other) => {
+      if (other !== box && (box.value === "all" || other.value === "all")) other.checked = false;
+    });
+  }));
   applyConditions();
 
   // Analytics: form start
@@ -128,12 +138,21 @@ export function initRequestForm(form: HTMLFormElement) {
   }
 
   // Live re-validation once a field has been touched
+  const fieldNamed = (name: string) => [...fields(), COMMON.company].find((x) => x.name === name);
   form.addEventListener("change", (e) => {
     const el = e.target as HTMLElement;
     const name = (el as HTMLInputElement).name;
     if (!name || !el.hasAttribute("aria-invalid")) return;
-    const f = [...fields(), COMMON.company].find((x) => x.name === name);
+    const f = fieldNamed(name);
     if (f) setError(name, validateField(f, readValues(form)[name]));
+  });
+  // A corrected value clears its message while typing, not on leaving the field: removing the message
+  // then shifts the form, and the click that left the field would land on the wrong control.
+  form.addEventListener("input", (e) => {
+    const el = e.target as HTMLInputElement;
+    if (!el.name || !el.hasAttribute("aria-invalid") || el.type === "checkbox") return;
+    const f = fieldNamed(el.name);
+    if (f && !validateField(f, readValues(form)[el.name])) setError(el.name, null);
   });
 
   function go(i: number) {
@@ -201,7 +220,9 @@ export function initRequestForm(form: HTMLFormElement) {
       const body = (await res.json().catch(() => ({}))) as { ok?: boolean; requestId?: string; errors?: Record<string, string>; error?: string; reason?: string };
       if (res.ok && body.ok && body.requestId) {
         const values = readValues(form);
-        track("generate_lead", { form_kind: kind, request_id: body.requestId, service_slug: currentService() || "unspecified", industry: (values.industry as string) || undefined, urgent: values.urgent === "yes" });
+        // Supplier sign-ups are not client leads: their own event keeps them out of ad conversions.
+        if (kind === "supplier") track("supplier_registration", { form_kind: kind, request_id: body.requestId, supplier_types: ([] as string[]).concat(values.supplierTypes ?? []).join(","), region: (values.region as string) || undefined });
+        else track("generate_lead", { form_kind: kind, request_id: body.requestId, service_slug: currentService() || "unspecified", industry: (values.industry as string) || undefined, urgent: values.urgent === "yes" });
         try { sessionStorage.setItem("selorin_last_request", body.requestId); } catch {}
         location.href = `${form.dataset.received}?id=${encodeURIComponent(body.requestId)}`;
         return;

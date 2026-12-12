@@ -1,6 +1,6 @@
 // Lead record + sales email formatting. Pure functions (no I/O) so they are unit-testable
 // and reusable by any delivery adapter (email, CRM webhook, WhatsApp automation).
-import { SERVICES, displayValue, type Field, type FormKind, type Values } from "./forms";
+import { SERVICES, displayValue, latinDigits, type Field, type FormKind, type Values } from "./forms";
 
 export interface Lead {
   leadId: string;
@@ -37,7 +37,7 @@ export function formatLeadId(year: number, seq: number) {
   return `SEL-${year}-${String(seq).padStart(6, "0")}`;
 }
 
-function riyadhParts(d: Date) {
+export function riyadhParts(d: Date) {
   const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Riyadh", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(d);
   const g = (t: string) => parts.find((p) => p.type === t)?.value ?? "";
   return { date: `${g("year")}-${g("month")}-${g("day")}`, time: `${g("hour")}:${g("minute")}` };
@@ -67,7 +67,7 @@ export function buildLead(args: {
     contactName: oneLine(str(values.contactName)),
     jobTitle: oneLine(str(values.jobTitle)),
     email: oneLine(str(values.email)),
-    phone: oneLine(str(values.phone), 30),
+    phone: latinDigits(oneLine(str(values.phone), 30)),
     location: oneLine(str(values.location)),
     preferredContact: field("preferredContact") ? label("preferredContact") : "—",
     message: clean(str(values.description) || str(values.message)),

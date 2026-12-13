@@ -24,10 +24,12 @@
     "../src/lib/uploads.ts",
     "../src/lib/payments.ts",
     "../src/lib/portal.ts",
+    "../src/lib/supplier.ts",
     "../tests/payments.test.ts",
     "../tests/portal.test.ts",
     "../tests/staff.test.ts",
     "../tests/schema.test.ts",
+    "../tests/suppliers.test.ts",
     "../tests/d1.ts"
   ]
 }

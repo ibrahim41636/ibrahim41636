@@ -1,30 +1,40 @@
 ---
 import Icon from "./Icon.astro";
-import { COMMON, SERVICES, UPLOAD, serviceFields, fieldsFor, type FormKind } from "@/lib/forms";
+import { COMMON, SERVICES, SUPPLIER_STEPS, UPLOAD, serviceFields, fieldsFor, type FormKind } from "@/lib/forms";
 import { renderField } from "@/lib/form-render";
 import { href, t, type Lang } from "@/i18n/ui";
 
 interface Props { lang: Lang; kind: FormKind; service?: string }
 const { lang, kind, service } = Astro.props;
 const careers = kind === "careers";
-const receivedPath = careers ? "/careers/received/" : "/request/received/";
+const supplier = kind === "supplier";
+const receivedPath = careers ? "/careers/received/" : supplier ? "/suppliers/received/" : "/request/received/";
+const action = supplier ? "/api/suppliers" : "/api/request";
 const preset = service && SERVICES[service] ? service : undefined;
 const ui = { requiredText: t(lang, "form.required"), optionalText: t(lang, "form.optional"), selectPlaceholder: lang === "ar" ? "اختر…" : "Select…" };
 const r = (f: Parameters<typeof renderField>[0], full = false) => renderField(f, lang, { ...ui, full });
 const allFields = fieldsFor(kind, preset);
 const serviceField = allFields.find((f) => f.name === "service")!;
+const byName = new Map(allFields.map((f) => [f.name, f]));
+const supplierStep = (i: number) => SUPPLIER_STEPS[i].map((n) => r(byName.get(n)!)).join("");
 const steps = kind === "request"
   ? [
       { title: lang === "ar" ? "ما الذي تحتاجه؟" : "What do you need?", lead: lang === "ar" ? "يساعدنا ذلك على توجيه طلبك إلى المختص المناسب." : "This helps us route your request to the right specialist." },
       { title: lang === "ar" ? "تفاصيل المشروع" : "Project details", lead: lang === "ar" ? "شارك ما تعرفه الآن؛ يمكننا استكمال التفاصيل لاحقاً." : "Share what you know now, and we can fill in the gaps together." },
       { title: lang === "ar" ? "بيانات التواصل" : "Your contact details", lead: lang === "ar" ? "سيتواصل معك مختص بيئي لمراجعة متطلباتك." : "An environmental specialist will contact you to review your requirements." },
     ]
+  : supplier
+    ? [
+        { title: lang === "ar" ? "بيانات المنشأة" : "Your establishment", lead: lang === "ar" ? "سجّل منشأتك مرة واحدة، ونتواصل معك عند توفر فرصة توريد أو تعاون تناسبها." : "Register once, and we will contact you when a supply or partnership opportunity fits your work." },
+        { title: lang === "ar" ? "المنتجات والخدمات" : "Products and services", lead: lang === "ar" ? "تظهر الأسئلة حسب نوع منشأتك، فأجب عمّا ينطبق عليك." : "The questions follow the type of supplier you chose, so answer what applies to you." },
+        { title: lang === "ar" ? "مسؤول التواصل" : "Contact person", lead: lang === "ar" ? "نراسل هذا الشخص بخصوص التسجيل وفرص التوريد." : "We will contact this person about the registration and supply opportunities." },
+      ]
   : careers
     ? [{ title: lang === "ar" ? "قدّم طلبك" : "Apply to join Selorin", lead: "" }]
     : [{ title: lang === "ar" ? "أرسل استفسارك" : "Send an inquiry", lead: "" }];
 const turnstileKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY as string | undefined;
 ---
-<form class="form-shell" method="post" action="/api/request" enctype="multipart/form-data" novalidate data-request-form data-kind={kind} data-lang={lang} data-preset={preset ?? ""} data-received={href(lang, receivedPath)}>
+<form class="form-shell" method="post" action={action} enctype="multipart/form-data" novalidate data-request-form data-kind={kind} data-lang={lang} data-preset={preset ?? ""} data-received={href(lang, receivedPath)}>
   <input type="hidden" name="kind" value={kind} />
   <input type="hidden" name="lang" value={lang} />
   <input type="hidden" name="sourcePage" value="" data-source />
@@ -38,7 +48,53 @@ const turnstileKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY as string | undef
   )}
   <div class="form-alert" role="alert" hidden data-alert></div>
 
-  {kind === "request" ? (
+  {supplier ? (
+    <>
+      <section class="form-step" data-step="0" aria-labelledby="step0-title">
+        <p class="eyebrow">{t(lang, "form.step")} 1 {t(lang, "form.of")} 3</p>
+        <h2 id="step0-title" tabindex="-1">{steps[0].title}</h2>
+        <p class="muted">{steps[0].lead}</p>
+        <div class="form-grid"><Fragment set:html={supplierStep(0)} /></div>
+        <div class="form-nav"><span></span><button class="btn" type="button" data-next>{t(lang, "form.next")} <Icon name="arrow" class="arrow" /></button></div>
+      </section>
+
+      <section class="form-step" data-step="1" aria-labelledby="step1-title" hidden>
+        <p class="eyebrow">{t(lang, "form.step")} 2 {t(lang, "form.of")} 3</p>
+        <h2 id="step1-title" tabindex="-1">{steps[1].title}</h2>
+        <p class="muted">{steps[1].lead}</p>
+        <div class="form-grid">
+          <Fragment set:html={supplierStep(1)} />
+          <div class="field full" data-field="attachments">
+            <span id="att-label" style="font-size:var(--fs-14);font-weight:600">{lang === "ar" ? "الملف التعريفي والمستندات" : "Company profile and documents"} <span class="opt">({t(lang, "form.optional")})</span></span>
+            <div class="dropzone" data-dropzone>
+              <Icon name="upload" class="mt-0" />
+              <span>{lang === "ar" ? "اسحب الملفات هنا أو اضغط للاختيار" : "Drag files here or click to browse"}</span>
+              <input type="file" name="attachments" multiple accept={UPLOAD.accept} aria-labelledby="att-label" aria-describedby="att-hint f-attachments-error" />
+            </div>
+            <span class="hint" id="att-hint">{lang === "ar" ? "مثل الملف التعريفي، أو الكتالوج، أو السجل التجاري، أو شهادات الاعتماد والمطابقة. حتى 5 ملفات وبحجم إجمالي لا يتجاوز 10 ميجابايت." : "For example your company profile, catalogue, CR, or accreditation and conformity certificates. Up to 5 files, 10 MB in total."}</span>
+            <ul class="file-list" data-file-list></ul>
+            <span class="error" id="f-attachments-error" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="form-nav"><button class="btn btn--ghost" type="button" data-back>{t(lang, "form.back")}</button><button class="btn" type="button" data-next>{t(lang, "form.next")} <Icon name="arrow" class="arrow" /></button></div>
+      </section>
+
+      <section class="form-step" data-step="2" aria-labelledby="step2-title" hidden>
+        <p class="eyebrow">{t(lang, "form.step")} 3 {t(lang, "form.of")} 3</p>
+        <h2 id="step2-title" tabindex="-1">{steps[2].title}</h2>
+        <p class="muted">{steps[2].lead}</p>
+        <div class="form-grid">
+          <Fragment set:html={supplierStep(2)} />
+          <div class="field full" data-field="consent">
+            <label class="check"><input type="checkbox" name="consent" value="yes" required aria-describedby="f-consent-error" /><span>{lang === "ar" ? "أوافق على حفظ سيلورين لبيانات منشأتي واستخدامها في تقييم التسجيل والتواصل بشأن فرص التوريد، وفق" : "I agree to Selorin keeping my establishment's details to assess this registration and contact me about supply opportunities, as described in the"} <a href={href(lang, "/legal/privacy/")} target="_blank">{t(lang, "form.privacy")}</a>.</span></label>
+            <span class="error" id="f-consent-error" aria-live="polite"></span>
+          </div>
+          {turnstileKey && <div class="full cf-turnstile" data-sitekey={turnstileKey} data-language={lang} data-theme="light"></div>}
+        </div>
+        <div class="form-nav"><button class="btn btn--ghost" type="button" data-back>{t(lang, "form.back")}</button><button class="btn" type="submit" data-submit>{lang === "ar" ? "إرسال التسجيل" : "Submit registration"} <Icon name="arrow" class="arrow" /></button></div>
+      </section>
+    </>
+  ) : kind === "request" ? (
     <>
       <section class="form-step" data-step="0" aria-labelledby="step0-title">
         <p class="eyebrow">{t(lang, "form.step")} 1 {t(lang, "form.of")} 3</p>

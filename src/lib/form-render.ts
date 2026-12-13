@@ -30,7 +30,7 @@ export function renderField(f: Field, lang: FormLang, opts: { full?: boolean; re
     control = `<textarea ${common}${f.maxLength ? ` maxlength="${f.maxLength}"` : ""}></textarea>`;
   } else {
     const type = f.type === "number" ? "text\" inputmode=\"numeric\" pattern=\"[0-9]*" : f.type;
-    const dirAttr = ["email", "tel", "number", "date"].includes(f.type) ? ' dir="ltr"' : "";
+    const dirAttr = f.ltr || ["email", "tel", "number", "date"].includes(f.type) ? ' dir="ltr"' : "";
     control = `<input type="${type}" ${common}${f.maxLength ? ` maxlength="${f.maxLength}"` : ""}${dirAttr}>`;
   }
   return `<div class="${cls}" data-field="${f.name}"${show}><label for="${id}">${label}${tag}</label>${control}${hint}${err}</div>`;

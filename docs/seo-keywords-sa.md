@@ -109,7 +109,7 @@ Search volumes are Google Keyword Planner averages for Saudi Arabia (via Ryze AI
 10. ~~خطة الإدارة البيئية للإنشاء (CEMP): ماذا تتضمن ومتى تُطلب~~ ✅ 2026-11-15
 11. ~~قياس الضوضاء في مواقع الإنشاء والمنشآت: الطرق والتقارير~~ ✅ 2026-11-22
 
-12. Regulation deep-dives, one per executive regulation, each linking back to the NCEC guide (`ncec-environmental-regulations-guide`): ~~air quality (stationary sources and monitoring licences)~~ ✅ 2026-11-29, noise (waiting for a readable official text), aquatic media, soil, ~~ozone-depleting substances~~ ✅ 2026-12-06, environmental service providers.
+12. Regulation deep-dives, one per executive regulation, each linking back to the NCEC guide (`ncec-environmental-regulations-guide`): ~~air quality (stationary sources and monitoring licences)~~ ✅ 2026-11-29, noise (waiting for a readable official text), ~~aquatic media~~ ✅ 2026-12-13, soil, ~~ozone-depleting substances~~ ✅ 2026-12-06, environmental service providers.
 
 The order follows the latest monthly brief (`docs/marketing/monthly-brief.md`); when a new brief changes the
 month's focus, re-order this list to match it.
@@ -211,6 +211,22 @@ month's focus, re-order this list to match it.
   section and the GHG inventory guide (AR and EN).
   Audit: AR title 69 chars (seoTitle 50), EN title 58 (seoTitle 47); descriptions 145/160 chars with the primary keyword.
   Next: backlog item 12 continues with aquatic media, or noise once the official text can be read.
+- 2026-12-13 (weekly run): published the third backlog item 12 deep-dive as
+  `insights/{ar,en}/aquatic-media-pollution-regulation-saudi-arabia` targeting «اللائحة التنفيذية لحماية الأوساط المائية
+  من التلوث» / "Saudi aquatic media pollution regulation", with «تصريح تصريف مياه الصرف المعالجة» / "treated wastewater
+  discharge permit Saudi Arabia" as the secondary term. It uses the Article 5 ban on discharging or injecting untreated
+  wastewater, the Article 8 list of what needs an NCEC permit or licence (discharging treated wastewater, temporarily
+  exceeding its standards, ambient water monitoring networks), immediate exceedance reporting, the five-year data
+  retention, the temporary exceedance permit (technical study of the discharge site and mixing zones, six months at
+  most) and the parts of a discharge application, as quoted from the MEWA English text in search results (UQN and MEWA
+  cannot be fetched from the run environment). The scope list follows the UNEP LEAP summary. No limits, fine amounts or
+  extension periods; dewatering only as "check whether a permit is needed". No monthly brief for December yet, so the
+  backlog order stands. Links to water quality monitoring, brine and outfall studies, marine monitoring, permitting,
+  records, the water sampling equipment page, the NCEC guide, the self-monitoring guide and the water monitoring request
+  form. Linked from the NCEC guide's water section and the self-monitoring guide (AR and EN).
+  Audit: AR title 64 chars (seoTitle 46), EN title 59 (seoTitle 49); descriptions 147/162 chars with the primary keyword.
+  The site also gained the supplier registration page this week (`/ar/suppliers/`, AR title 59 chars), in the same PR.
+  Next: backlog item 12 continues with soil, then environmental service providers, or noise once its text can be read.
 - 2026-11-22: at the owner's request the home coverage section lists only the 12 Saudi cities again; the regional
   group (UAE, Qatar, Oman, Iraq, Cairo) and the Iraq and Egypt entries added to schema `areaServed` on 15 Nov are
   removed. `areaServed` is back to Saudi Arabia and the GCC states, as before.

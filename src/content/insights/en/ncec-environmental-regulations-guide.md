@@ -88,6 +88,8 @@ The [Executive Regulation for the Protection of Aquatic Media from Pollution](ht
 
 **What to do:** know your discharge points and their limits in your permit, and monitor them at the required frequency. See [water quality monitoring](/services/water-quality-monitoring/) and [water and sediment sampling equipment](/equipment/water-sediment-sampling-equipment/).
 
+Discharge and temporary exceedance permits, reporting and record keeping are explained in detail in our [guide to the aquatic media pollution regulation](/insights/aquatic-media-pollution-regulation-saudi-arabia/).
+
 ### Soil and contaminated sites
 
 The [Executive Regulation for the Prevention and Remediation of Soil Pollution](https://www.uqn.gov.sa/details?p=25431) covers preventing soil pollution and treating contaminated soil, complemented by the [regulation on rehabilitation of degraded sites and remediation of contaminated sites](https://www.uqn.gov.sa/details?p=17839).

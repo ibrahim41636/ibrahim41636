@@ -17,9 +17,13 @@ export interface Field {
   min?: number;
   max?: number;
   maxLength?: number;
-  /** Only shown (and only validated) when another field has one of these values. */
+  /** Only shown (and only validated) when another field has one of these values (or, for a multi field, any of them is ticked). */
   showIf?: { field: string; in: string[] };
   autocomplete?: string;
+  /** Regular expression the whole entry must match (Arabic-Indic digits are read as 0 to 9). */
+  pattern?: string;
+  /** Codes and numbers typed left to right inside Arabic pages. */
+  ltr?: boolean;
 }
 
 const o = (value: string, en: string, ar: string): Option => ({ value, en, ar });
@@ -444,8 +448,13 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 export function isVisible(field: Field, values: Values): boolean {
   if (!field.showIf) return true;
   const v = values[field.showIf.field];
-  return typeof v === "string" && field.showIf.in.includes(v);
+  const picked = Array.isArray(v) ? v : typeof v === "string" ? [v] : [];
+  return picked.some((x) => field.showIf!.in.includes(x));
 }
+
+/** Arabic-Indic and Persian digits read as 0 to 9, so "٠٥٥" passes the same checks as "055". */
+export const latinDigits = (s: string) =>
+  s.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/[\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - 0x06f0));
 
 export function validateField(field: Field, raw: string | string[] | undefined): Errors[string] | null {
   const empty = raw === undefined || (Array.isArray(raw) ? raw.length === 0 : raw.trim() === "");
@@ -454,8 +463,9 @@ export function validateField(field: Field, raw: string | string[] | undefined):
     const list = Array.isArray(raw) ? raw : [raw!];
     return list.every((v) => field.options!.some((op) => op.value === v)) ? null : "invalid";
   }
-  const v = (Array.isArray(raw) ? raw[0] : raw)!.trim();
+  const v = latinDigits((Array.isArray(raw) ? raw[0] : raw)!.trim());
   if (field.maxLength && v.length > field.maxLength) return "too_long";
+  if (field.pattern && !new RegExp(field.pattern).test(v)) return "invalid";
   switch (field.type) {
     case "email": return EMAIL_RE.test(v) ? null : "invalid";
     case "tel": return PHONE_RE.test(v) ? null : "invalid";
@@ -470,7 +480,7 @@ export function validateField(field: Field, raw: string | string[] | undefined):
   }
 }
 
-export type FormKind = "request" | "contact" | "careers";
+export type FormKind = "request" | "contact" | "careers" | "supplier";
 
 /** Areas candidates can apply for on the careers page. */
 export const CAREER_AREAS: Option[] = [
@@ -495,10 +505,159 @@ const CAREERS_FIELDS: Field[] = [
   { ...COMMON.message, required: false, label: { en: "About you", ar: "نبذة عنك" }, hint: { en: "Your background, qualifications and the kind of work you are looking for.", ar: "خلفيتك ومؤهلاتك ونوع العمل الذي تبحث عنه." } },
 ];
 
+// ---------------------------------------------------------------- supplier registration (/suppliers/)
+
+/** The thirteen administrative regions of Saudi Arabia. */
+export const SAUDI_REGIONS: Option[] = [
+  o("riyadh", "Riyadh", "منطقة الرياض"),
+  o("makkah", "Makkah", "منطقة مكة المكرمة"),
+  o("madinah", "Madinah", "منطقة المدينة المنورة"),
+  o("eastern", "Eastern Province", "المنطقة الشرقية"),
+  o("qassim", "Al-Qassim", "منطقة القصيم"),
+  o("asir", "Asir", "منطقة عسير"),
+  o("tabuk", "Tabuk", "منطقة تبوك"),
+  o("hail", "Hail", "منطقة حائل"),
+  o("northern-borders", "Northern Borders", "منطقة الحدود الشمالية"),
+  o("jazan", "Jazan", "منطقة جازان"),
+  o("najran", "Najran", "منطقة نجران"),
+  o("al-baha", "Al-Baha", "منطقة الباحة"),
+  o("al-jouf", "Al-Jouf", "منطقة الجوف"),
+];
+
+export const SUPPLIER_TYPES: Option[] = [
+  o("equipment", "Equipment and devices", "أجهزة ومعدات"),
+  o("consultant", "Consultants", "استشاريون"),
+  o("laboratory", "Laboratories", "مختبرات"),
+  o("ev-charging", "EV chargers", "شواحن السيارات الكهربائية"),
+  o("other", "Other services", "خدمات أخرى"),
+];
+
+const forTypes = (...types: string[]) => ({ field: "supplierTypes", in: types });
+
+const SUPPLIER_FIELDS: Field[] = [
+  // Step 1: the establishment and where it works
+  { name: "supplierTypes", type: "multi", required: true, options: SUPPLIER_TYPES, label: { en: "What do you supply?", ar: "ما الذي تقدّمه منشأتك؟" }, hint: { en: "Choose all that apply.", ar: "اختر كل ما ينطبق." } },
+  { ...COMMON.company, label: { en: "Legal name of the establishment", ar: "الاسم النظامي للمنشأة" } },
+  {
+    name: "crNumber", type: "text", required: true, maxLength: 30, pattern: "^[A-Za-z0-9 -]{4,30}$", ltr: true,
+    label: { en: "Unified number, CR or freelance certificate", ar: "الرقم الوطني الموحد أو السجل التجاري أو وثيقة العمل الحر" },
+  },
+  {
+    name: "vatNumber", type: "text", maxLength: 15, pattern: "^3[0-9]{13}3$", ltr: true,
+    label: { en: "VAT number", ar: "الرقم الضريبي" }, hint: { en: "15 digits, if the establishment is registered for VAT.", ar: "15 رقماً، إن كانت المنشأة مسجلة في ضريبة القيمة المضافة." },
+  },
+  { name: "companySite", type: "text", maxLength: 200, ltr: true, autocomplete: "url", label: { en: "Website", ar: "الموقع الإلكتروني" } },
+  { name: "region", type: "select", required: true, options: SAUDI_REGIONS, label: { en: "Head office region", ar: "منطقة المقر الرئيسي" } },
+  { name: "city", type: "text", required: true, maxLength: 80, autocomplete: "address-level2", label: { en: "Head office city", ar: "مدينة المقر الرئيسي" } },
+  {
+    name: "coverage", type: "multi", required: true, options: [o("all", "All regions of the Kingdom", "جميع مناطق المملكة"), ...SAUDI_REGIONS],
+    label: { en: "Regions you serve", ar: "المناطق التي تخدمها" }, hint: { en: "Where you can deliver, install, sample or work on site.", ar: "المناطق التي تستطيع التوريد أو التركيب أو أخذ العينات أو العمل الميداني فيها." },
+  },
+  {
+    name: "companySize", type: "select", label: { en: "Number of employees", ar: "عدد الموظفين" },
+    options: [o("1-10", "1 to 10", "من 1 إلى 10"), o("11-50", "11 to 50", "من 11 إلى 50"), o("51-200", "51 to 200", "من 51 إلى 200"), o("200+", "More than 200", "أكثر من 200")],
+  },
+  { name: "yearsActive", type: "number", min: 0, max: 100, label: { en: "Years of experience in the field", ar: "سنوات الخبرة في المجال" } },
+
+  // Step 2: what the supplier offers (each block shows for its type)
+  {
+    name: "equipmentTypes", type: "multi", required: true, showIf: forTypes("equipment"), label: { en: "Equipment you supply", ar: "الأجهزة والمعدات التي توفرها" },
+    options: [
+      o("air-quality", "Ambient air quality analysers and stations", "محللات ومحطات جودة الهواء"),
+      o("dust", "Dust and particulate monitors", "أجهزة رصد الغبار والجسيمات"),
+      o("gas-voc", "Gas and VOC detectors", "كواشف الغازات والمركبات العضوية المتطايرة"),
+      o("stack", "Stack emission analysers", "محللات انبعاثات المداخن"),
+      o("noise", "Noise and vibration meters", "أجهزة قياس الضوضاء والاهتزاز"),
+      o("water", "Water and wastewater analysers and samplers", "محللات المياه ومياه الصرف وأجهزة أخذ العينات"),
+      o("weather", "Weather stations", "محطات الأرصاد الجوية"),
+      o("data", "Data loggers, telemetry and software", "مسجلات البيانات وأنظمة الربط والبرمجيات"),
+      o("lab", "Laboratory instruments and consumables", "أجهزة المختبرات ومستلزماتها"),
+      o("other", "Other equipment", "أجهزة أخرى"),
+    ],
+  },
+  {
+    name: "supplyModes", type: "multi", required: true, showIf: forTypes("equipment"), label: { en: "How you provide it", ar: "طريقة التوفير" },
+    options: [o("sale", "Sale", "بيع"), o("rental", "Rental", "تأجير"), o("installation", "Installation and commissioning", "تركيب وتشغيل"), o("calibration", "Maintenance and calibration", "صيانة ومعايرة")],
+  },
+  {
+    name: "dealership", type: "select", showIf: forTypes("equipment"), label: { en: "Your relationship with the brands", ar: "صفتك مع العلامات التجارية" },
+    options: [o("manufacturer", "Manufacturer", "مصنّع"), o("agent", "Authorised agent or distributor", "وكيل أو موزّع معتمد"), o("reseller", "Reseller", "بائع أو موزّع غير حصري")],
+  },
+  {
+    name: "chargerTypes", type: "multi", required: true, showIf: forTypes("ev-charging"), label: { en: "Charger types", ar: "أنواع الشواحن" },
+    options: [
+      o("ac", "AC chargers for homes and destinations", "شواحن تيار متردد للمنازل والوجهات"),
+      o("dc", "DC fast chargers", "شواحن سريعة بالتيار المستمر"),
+      o("hpc", "Ultra-fast chargers, 150 kW and above", "شواحن فائقة السرعة بقدرة 150 كيلوواط فأكثر"),
+      o("fleet", "Fleet and depot charging", "شحن الأساطيل والمستودعات"),
+    ],
+  },
+  {
+    name: "evServices", type: "multi", required: true, showIf: forTypes("ev-charging"), label: { en: "EV charging services", ar: "خدمات الشحن التي تقدّمها" },
+    options: [
+      o("supply", "Supply", "توريد"), o("installation", "Installation and commissioning", "تركيب وتشغيل"), o("om", "Operation and maintenance", "تشغيل وصيانة"),
+      o("software", "Charging management software", "برمجيات إدارة الشحن"), o("cpo", "Public charge point operation", "تشغيل نقاط شحن عامة"),
+    ],
+  },
+  { name: "evCertifications", type: "text", maxLength: 300, showIf: forTypes("ev-charging"), label: { en: "Conformity certificates", ar: "شهادات المطابقة والاختبار" }, hint: { en: "Certificates held by the chargers you supply.", ar: "الشهادات الحاصلة عليها الشواحن التي توفرها." } },
+  { name: "brands", type: "text", maxLength: 300, showIf: forTypes("equipment", "ev-charging"), label: { en: "Brands you carry", ar: "العلامات التجارية التي توفرها" } },
+  {
+    name: "consultantKind", type: "select", required: true, showIf: forTypes("consultant"), label: { en: "Type of consultant", ar: "نوع الاستشاري" },
+    options: [o("firm", "Consulting firm", "مكتب أو شركة استشارية"), o("individual", "Independent consultant", "استشاري مستقل")],
+  },
+  {
+    name: "consultingFields", type: "multi", required: true, showIf: forTypes("consultant"), label: { en: "Fields of expertise", ar: "مجالات التخصص" },
+    options: [
+      o("eia", "Environmental impact assessment", "تقييم الأثر البيئي"),
+      o("permitting", "Permitting and compliance", "التصاريح والامتثال البيئي"),
+      o("monitoring", "Environmental monitoring", "الرصد البيئي"),
+      o("waste", "Waste management", "إدارة النفايات"),
+      o("esg", "Sustainability and ESG", "الاستدامة والحوكمة البيئية والاجتماعية"),
+      o("ghg", "GHG accounting", "حصر انبعاثات غازات الاحتباس الحراري"),
+      o("green-buildings", "Green buildings", "المباني الخضراء"),
+      o("renewables", "Renewable energy", "الطاقة المتجددة"),
+      o("hse", "Occupational health and safety", "الصحة والسلامة المهنية"),
+      o("other", "Other", "أخرى"),
+    ],
+  },
+  { name: "qualifications", type: "text", maxLength: 300, showIf: forTypes("consultant"), label: { en: "Qualifications and registrations", ar: "المؤهلات والتسجيلات المهنية" }, hint: { en: "Professional registrations, qualifications with authorities, certificates.", ar: "التسجيل المهني، والتأهيل لدى الجهات المختصة، والشهادات." } },
+  {
+    name: "labTests", type: "multi", required: true, showIf: forTypes("laboratory"), label: { en: "Tests you offer", ar: "الفحوص التي يقدّمها المختبر" },
+    options: [
+      o("air", "Ambient air", "الهواء المحيط"), o("stack", "Stack emissions", "انبعاثات المداخن"), o("water", "Water and wastewater", "المياه ومياه الصرف"),
+      o("soil", "Soil and sediment", "التربة والرواسب"), o("waste", "Waste characterisation", "توصيف النفايات"), o("noise", "Noise", "الضوضاء"),
+      o("micro", "Microbiology", "الأحياء الدقيقة"), o("other", "Other", "أخرى"),
+    ],
+  },
+  {
+    name: "labAccreditation", type: "select", required: true, showIf: forTypes("laboratory"), label: { en: "ISO/IEC 17025 accreditation", ar: "الاعتماد وفق ISO/IEC 17025" },
+    options: [o("accredited", "Accredited", "معتمد"), o("in-progress", "In progress", "قيد الاعتماد"), o("none", "Not accredited", "غير معتمد")],
+  },
+  { name: "accreditationBody", type: "text", maxLength: 200, showIf: forTypes("laboratory"), label: { en: "Accreditation body and certificate number", ar: "جهة الاعتماد ورقم الشهادة" } },
+  { name: "labLocations", type: "text", maxLength: 200, showIf: forTypes("laboratory"), label: { en: "Laboratory locations", ar: "مواقع المختبرات" }, hint: { en: "Cities with a laboratory or a sample drop-off point.", ar: "المدن التي فيها مختبر أو نقطة لاستلام العينات." } },
+  { name: "otherServices", type: "text", required: true, maxLength: 300, showIf: forTypes("other"), label: { en: "Which other services?", ar: "ما الخدمات الأخرى التي تقدّمها؟" } },
+  { name: "offering", type: "textarea", required: true, maxLength: 4000, label: { en: "About your products and services", ar: "نبذة عن منتجاتك وخدماتك" }, hint: { en: "What you offer, to whom, and what sets you apart.", ar: "ما الذي تقدّمه، ولمن، وأبرز ما يميّزك." } },
+  { name: "references", type: "textarea", maxLength: 2000, label: { en: "Notable clients or projects", ar: "أبرز العملاء أو المشاريع" } },
+
+  // Step 3: the contact person
+  { ...COMMON.contactName, label: { en: "Contact person", ar: "اسم مسؤول التواصل" } },
+  COMMON.jobTitle,
+  { ...COMMON.email, label: { en: "Email", ar: "البريد الإلكتروني" } },
+  COMMON.phone,
+];
+
+/** Field names on each step of the supplier form; attachments sit on step 2 and consent on step 3. */
+export const SUPPLIER_STEPS: string[][] = [
+  ["supplierTypes", "company", "crNumber", "vatNumber", "companySite", "region", "city", "coverage", "companySize", "yearsActive"],
+  ["equipmentTypes", "supplyModes", "dealership", "chargerTypes", "evServices", "evCertifications", "brands", "consultantKind", "consultingFields", "qualifications", "labTests", "labAccreditation", "accreditationBody", "labLocations", "otherServices", "offering", "references"],
+  ["contactName", "jobTitle", "email", "phone"],
+];
+
 /** Full field list for a submission, in display order. */
 export function fieldsFor(kind: FormKind, serviceSlug: string | undefined): Field[] {
   const serviceField: Field = { ...COMMON.service, options: [...Object.entries(SERVICES).map(([v, s]) => o(v, s.en, s.ar)), o("other", "Other / not sure", "أخرى / غير متأكد")] };
   if (kind === "careers") return CAREERS_FIELDS;
+  if (kind === "supplier") return SUPPLIER_FIELDS;
   if (kind === "contact") {
     return [COMMON.contactName, COMMON.company, COMMON.email, COMMON.phone, { ...serviceField, required: false }, COMMON.message];
   }

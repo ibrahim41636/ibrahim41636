@@ -39,7 +39,7 @@ Depending on the activity, monitoring usually covers one or more of:
 
 - **Stationary source emissions:** stacks, furnaces and generators. What the regulation asks of them is explained in our [guide to the Saudi air quality regulation](/insights/air-quality-regulation-stationary-sources-saudi-arabia/).
 - **Ambient air quality:** around the facility or at the site boundary, covered by [air quality monitoring](/services/air-quality-monitoring/).
-- **Water:** industrial and treated wastewater, and sometimes groundwater, covered by [water quality monitoring](/services/water-quality-monitoring/).
+- **Water:** industrial and treated wastewater, and sometimes groundwater, covered by [water quality monitoring](/services/water-quality-monitoring/). The permits and reporting the regulation requires are explained in our [guide to the aquatic media pollution regulation](/insights/aquatic-media-pollution-regulation-saudi-arabia/).
 - **Noise:** at the site boundary or near sensitive receptors.
 - **Waste:** quantities, classification and disposal routes.
 

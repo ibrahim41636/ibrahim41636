@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "slot": 0,
+  "pillar": "الحلول البيئية",
+  "stage": "awareness",
+  "sources": [
+    "https://epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-wet-scrubber-gaseous-control",
+    "https://www.epa.gov/sites/default/files/2020-11/documents/fmechcal.pdf",
+    "https://selorin.co/ar/equipment/scrubbers-ventilation/"
+  ],
+  "ar": {
+    "title": "هل يزيل برج الغسيل الرطب كل الغازات بالكفاءة نفسها؟",
+    "text": "هل يزيل برج الغسيل الرطب كل الغازات بالكفاءة نفسها؟ لا.\n\nتُزال الملوثات الغازية في أبراج الغسيل الرطب بامتصاصها في سائل، ولذلك تُسمى أحيانًا أبراج امتصاص، وأشهر تصاميمها برج الرش والبرج المحشو. فتختلف الكفاءة باختلاف الغاز والسائل وتصميم البرج.\n\nوللسائل الخارج من البرج حساب آخر: فقد يخلق مشكلة تلوث مائي إن لم يُعالج. لذلك يبدأ اختيار البرج بتحليل الغاز الصادر لا بمقاس البرج.\n\nتورّد سيلورين أبراج الغسيل الرطب وتركّبها وتصونها، وتقيس الانبعاثات بعد التشغيل للتحقق من الأداء. التفاصيل في الرابط.\n\n#أبراج_الغسيل #الانبعاثات_الصناعية #جودة_الهواء",
+    "x": "برج الغسيل الرطب لا يزيل كل الغازات بالكفاءة نفسها: الامتصاص في سائل يتوقف على الغاز والسائل والتصميم، والسائل الخارج يحتاج معالجة. ابدأ بتحليل الغاز. #أبراج_الغسيل",
+    "link": "/ar/equipment/scrubbers-ventilation/",
+    "image": {
+      "template": "myth",
+      "myth": "برج الغسيل الرطب يزيل كل الغازات بالكفاءة نفسها",
+      "fact": "تُزال الغازات بامتصاصها في سائل، فتختلف الكفاءة باختلاف الغاز والسائل وتصميم البرج، والسائل الخارج يحتاج معالجة أيضًا. لذلك يبدأ الاختيار بتحليل الغاز لا بمقاس البرج."
+    }
+  },
+  "en": {
+    "title": "Does a wet scrubber remove every gas equally well?",
+    "text": "Does a wet scrubber remove every gas equally well? No.\n\nGaseous pollutants are removed in wet scrubbers by absorbing them into a liquid, which is why they are sometimes called absorbers. Spray towers and packed beds are common designs. Efficiency varies with the gas, the liquid and the tower design.\n\nThe liquid leaving the scrubber needs its own plan: it can create a water pollution problem if it is not treated. So choosing a scrubber starts with analysing the gas stream, not with the size of the tower.\n\nSelorin supplies, installs and maintains wet scrubbers, and measures emissions after start-up to verify performance. Details at the link.\n\n#WetScrubbers #IndustrialEmissions #AirQuality",
+    "x": "A wet scrubber does not remove every gas equally well: absorption into a liquid depends on the gas, the liquid and the design, and the liquid leaving needs treatment. Start with the gas analysis. #WetScrubbers",
+    "link": "/equipment/scrubbers-ventilation/",
+    "image": {
+      "template": "myth",
+      "myth": "A wet scrubber removes every gas equally well",
+      "fact": "Gases are removed by absorbing them into a liquid, so efficiency varies with the gas, the liquid and the tower design, and the liquid leaving needs treatment too. Choosing starts with the gas analysis, not the tower size."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "slot": 0,
+  "pillar": "معالجة التربة والمياه الجوفية",
+  "stage": "consideration",
+  "sources": [
+    "https://leap.unep.org/en/countries/sa/national-legislation/executive-regulation-prevention-and-remediation-soil-pollution",
+    "https://clu-in.org/remediation/",
+    "https://selorin.co/ar/services/environmental-remediation/"
+  ],
+  "ar": {
+    "title": "كيف تختار طريقة معالجة التربة الملوثة؟ لا توجد طريقة تناسب كل المواقع",
+    "text": "كيف تختار طريقة معالجة التربة الملوثة؟ لا توجد طريقة واحدة تناسب كل المواقع.\n\nتحدد اللائحة التنفيذية للوقاية من تلوث التربة ومعالجتها في المملكة (2020) معايير حماية التربة ومتطلبات المعالجة وبروتوكولات رصد المواقع والعقوبات. أما اختيار الطريقة فعمل فني يبدأ من الموقع نفسه:\n\n• الحفر والإزالة: سريع، لكنه مكلف ويولّد نفايات يجب نقلها والتخلص منها.\n• المعالجة الحيوية: تعالج التربة الملوثة بالهيدروكربونات في الموقع بتكلفة أقل، لكنها تحتاج وقتًا ومساحة.\n• استخلاص أبخرة التربة: يناسب الملوثات المتطايرة في التربة النفاذة.\n• المياه الجوفية: قد تحتاج إلى ضخ ومعالجة، أو إلى رصد التخفيف الطبيعي.\n\nما الذي يحسم الاختيار؟ الملوثات، ونوع التربة وعمق المياه الجوفية، والمدة المتاحة، والاستخدام المقصود للأرض. ثم يُتحقق من النتيجة بعينات تؤكد بلوغ أهداف المعالجة المتفق عليها.\n\nتصمم سيلورين المعالجة وتشرف عليها، من تقييم البدائل إلى تقرير الإغلاق، لمحطات الوقود والمستودعات والمواقع الصناعية والتربة والحمأة الزيتية. التفاصيل في الرابط.\n\n#معالجة_التربة #المواقع_الملوثة #الحمأة_الزيتية #البيئة",
+    "x": "لا توجد طريقة واحدة لمعالجة التربة الملوثة تناسب كل المواقع: الحفر سريع ومكلف، والمعالجة الحيوية أرخص وأبطأ، واستخلاص الأبخرة للملوثات المتطايرة. يحسم الاختيار الملوث والتربة والمدة. #معالجة_التربة",
+    "link": "/ar/services/environmental-remediation/",
+    "image": {
+      "template": "faq",
+      "q": "كيف نختار طريقة معالجة التربة الملوثة؟",
+      "a": "لا توجد طريقة واحدة تناسب كل المواقع. الحفر سريع لكنه مكلف ويولّد نفايات، والمعالجة الحيوية أرخص لكنها تحتاج وقتًا ومساحة، واستخلاص الأبخرة للملوثات المتطايرة. يحسم الاختيار الملوث والتربة والمدة والاستخدام المقصود للأرض."
+    }
+  },
+  "en": {
+    "title": "How do you choose a method to remediate contaminated soil? No single method fits every site",
+    "text": "How do you choose a method to remediate contaminated soil? No single method fits every site.\n\nThe Kingdom's Executive Regulation for the Prevention and Remediation of Soil Pollution (2020) sets soil protection standards, remediation requirements, site monitoring protocols and penalties. Choosing the method is technical work that starts at the site itself:\n\n• Excavation and removal: fast, but costly, and it creates waste that must be hauled and disposed of.\n• Bioremediation: treats soil contaminated with hydrocarbons on site at lower cost, but needs time and space.\n• Soil vapour extraction: suits volatile contaminants in permeable soil.\n• Groundwater: may need pumping and treatment, or monitored natural attenuation.\n\nWhat decides the choice? The contaminants, the soil type and depth to groundwater, the time available and the intended use of the land. The result is then verified with samples that confirm the agreed remediation targets were met.\n\nSelorin designs and supervises remediation, from options assessment to the closure report, for fuel stations, depots, industrial sites, and oil-contaminated soil and sludge. Details at the link.\n\n#SoilRemediation #ContaminatedSites #OilySludge #Environment",
+    "x": "No single method remediates every contaminated site: excavation is fast and costly, bioremediation is cheaper and slower, vapour extraction suits volatile contaminants. Contaminant, soil and timeline decide. #SoilRemediation",
+    "link": "/services/environmental-remediation/",
+    "image": {
+      "template": "faq",
+      "q": "How do we choose a method to remediate contaminated soil?",
+      "a": "No single method fits every site. Excavation is fast but costly and creates waste, bioremediation is cheaper but needs time and space, and vapour extraction suits volatile contaminants. The contaminant, soil, timeline and intended land use decide."
+    }
+  }
+}

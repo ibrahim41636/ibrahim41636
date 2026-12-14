@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-29",
+  "slot": 0,
+  "pillar": "التصاريح البيئية",
+  "stage": "conversion",
+  "sources": [
+    "https://www.alwatan.com.sa/ampArticle/1187048",
+    "https://www.aleqt.com/الأخبار/الالتزام-البيئي-يرصد-أكثر-من-6400-مخالفة-في-الربع-الثالث-14946",
+    "https://ncec.gov.sa/",
+    "https://selorin.co/ar/services/environmental-permitting/"
+  ],
+  "ar": {
+    "title": "غرامة العمل دون تصريح بيئي تبدأ من 2,500 ريال",
+    "text": "غرامة العمل دون تصريح بيئي تبدأ من 2,500 ريال للفئة الأقل تأثيرًا، و10 آلاف ريال للمتوسطة، و25 ألف ريال للأعلى تأثيرًا. هذا ما أعلنه المركز الوطني للرقابة على الالتزام البيئي مع حصيلة الربع الثالث من 2026: 6,449 مخالفة، منها 4,726 في الفئة الأقل تأثيرًا و1,470 في المتوسطة و253 في الأعلى.\n\nوتختلف القيمة النهائية بحسب نوع المخالفة وحجم أثرها ومدى تكرارها. وتتيح الإجراءات للمنشآت تصحيح أوضاعها عبر الإنذار قبل المخالفة، والاعتراض على المخالفات خلال المدة النظامية.\n\nقبل نهاية العام، راجع في كل موقع:\n• هل لديه تصريح بيئي ساري؟\n• ما فئته بحسب الأثر البيئي؟\n• متى ينتهي التصريح، وهل بدأ تجديده؟\n• هل تغيّر النشاط أو الطاقة الإنتاجية عمّا ورد في التصريح؟\n• هل السجلات والتقارير المطلوبة بالتصريح جاهزة للتفتيش؟\n\nتساعدك سيلورين في استخراج التصاريح البيئية وتجديدها وتعديلها، وإعداد المستندات والرد على ملاحظات الجهة المختصة. التفاصيل في الرابط.\n\n#التصريح_البيئي #الالتزام_البيئي #الامتثال #السعودية",
+    "x": "غرامة العمل دون تصريح بيئي تبدأ من 2,500 ريال للفئة الأقل تأثيرًا و10 آلاف للمتوسطة و25 ألفًا للأعلى. راجع قبل نهاية العام: التصريح ساري؟ فئته؟ موعد تجديده؟ #التصريح_البيئي",
+    "link": "/ar/services/environmental-permitting/",
+    "image": {
+      "template": "stat",
+      "value": "2,500",
+      "label": "ريال: أدنى غرامة للعمل دون تصريح بيئي",
+      "context": "للفئة الأقل تأثيرًا. وتبدأ من 10 آلاف ريال للمتوسطة و25 ألفًا للأعلى تأثيرًا، وتتغير القيمة بحسب نوع المخالفة وأثرها وتكرارها.",
+      "source": "المركز الوطني للرقابة على الالتزام البيئي، 2026"
+    }
+  },
+  "en": {
+    "title": "The fine for operating without an environmental permit starts at 2,500 riyals",
+    "text": "The fine for operating without an environmental permit starts at 2,500 riyals for the lowest-impact category, 10,000 riyals for the medium category and 25,000 riyals for the highest-impact category. That is what the National Center for Environmental Compliance announced with its third-quarter 2026 figures: 6,449 violations, of which 4,726 were in the lowest-impact category, 1,470 in the medium category and 253 in the highest.\n\nThe final amount depends on the type of violation, the size of its impact and how often it recurs. The procedures let facilities correct their position through a warning before a violation is issued, and object to violations within the statutory period.\n\nBefore the year ends, check each site:\n• Does it hold a valid environmental permit?\n• Which category does it fall into by environmental impact?\n• When does the permit expire, and has renewal started?\n• Has the activity or production capacity changed from what the permit states?\n• Are the records and reports the permit requires ready for inspection?\n\nSelorin helps obtain, renew and amend environmental permits, prepare the documents and respond to the competent authority's comments. Details at the link.\n\n#EnvironmentalPermit #EnvironmentalCompliance #Compliance #SaudiArabia",
+    "x": "The fine for operating without an environmental permit starts at 2,500 riyals (lowest impact), 10,000 (medium) and 25,000 (highest). Before year end: is the permit valid, what is its category, when does it expire? #EnvironmentalPermit",
+    "link": "/services/environmental-permitting/",
+    "image": {
+      "template": "stat",
+      "value": "2,500",
+      "label": "riyals: lowest fine for operating without a permit",
+      "context": "For the lowest-impact category. It starts at 10,000 riyals for the medium category and 25,000 for the highest, and varies with the violation, its impact and repetition.",
+      "source": "National Center for Environmental Compliance, 2026"
+    }
+  }
+}

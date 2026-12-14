@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-28",
+  "slot": 0,
+  "pillar": "تقييم الأثر البيئي",
+  "stage": "consideration",
+  "sources": [
+    "https://selorin.co/ar/insights/how-environmental-impact-assessment-works/",
+    "https://ncec.gov.sa/",
+    "https://selorin.co/ar/services/environmental-impact-assessment/"
+  ],
+  "ar": {
+    "title": "هل يحتاج مشروعك إلى تقييم أثر بيئي شامل؟ المراحل بالترتيب",
+    "text": "هل يحتاج مشروعك إلى تقييم أثر بيئي شامل؟ ليس كل مشروع يحتاجه، فالمشاريع تُصنَّف بحسب أثرها المحتمل، ويتحدد مستوى الدراسة وفق هذا التصنيف. قد تكفي الأنشطة الأقل أثرًا دراسة بيئية مبسطة، وتستلزم الأعلى أثرًا دراسة شاملة.\n\nيراجع المركز الوطني للرقابة على الالتزام البيئي دراسات تقييم الأثر البيئي بموجب نظام البيئة ولوائحه التنفيذية. وتسير معظم الدراسات في التسلسل نفسه:\n\n• الفرز والتصنيف: لتحديد مستوى الدراسة المطلوب.\n• تحديد النطاق: ما الذي ستدرسه وما حدوده.\n• خط الأساس: مسوحات الموقع، وهي كثيرًا ما تكون الأطول زمنًا، ولا سيما المرتبطة بالمواسم.\n• تقييم الآثار وتدابير التخفيف.\n• خطة الإدارة البيئية للإنشاء والتشغيل.\n• المراجعة النظامية والرد على ملاحظات الجهة.\n\nلماذا يهم الترتيب؟ لأن الدراسة تعطي أكبر فائدة حين تسير بالتوازي مع التصميم، فتبقى نتائجها قادرة على تغيير المخططات والتقنيات قبل التنفيذ. وبعد الاعتماد تتحول التزامات الدراسة وخطة الإدارة إلى واجبات ملزمة تنعكس غالبًا في اشتراطات التصاريح.\n\nمعايير التصنيف ومدد المراجعة تحددها الجهة المختصة وقد تتغير، فتحقق منها في بداية كل مشروع. تعد سيلورين دراسات تقييم الأثر البيئي وتتولى الرد على ملاحظات الجهة. التفاصيل في الرابط.\n\n#تقييم_الأثر_البيئي #الدراسات_البيئية #خطة_الإدارة_البيئية #السعودية",
+    "x": "هل يحتاج مشروعك إلى تقييم أثر بيئي شامل؟ تُصنَّف المشاريع بحسب أثرها المحتمل. المراحل: فرز، نطاق، خط أساس، تقييم الآثار، تخفيف، خطة إدارة، ثم مراجعة. #تقييم_الأثر_البيئي",
+    "link": "/ar/services/environmental-impact-assessment/",
+    "image": {
+      "template": "checklist",
+      "kicker": "تقييم الأثر البيئي",
+      "title": "مراحل الدراسة بالترتيب",
+      "items": [
+        "الفرز والتصنيف: يحدد مستوى الدراسة المطلوب",
+        "تحديد النطاق: ما الذي ستدرسه وما حدوده",
+        "خط الأساس: مسوحات الموقع، وغالبًا الأطول زمنًا",
+        "تقييم الآثار وتدابير التخفيف",
+        "خطة الإدارة البيئية للإنشاء والتشغيل",
+        "المراجعة النظامية والرد على الملاحظات"
+      ]
+    }
+  },
+  "en": {
+    "title": "Does your project need a full environmental impact assessment? The stages in order",
+    "text": "Does your project need a full environmental impact assessment? Not every project does. Projects are classified by their potential environmental impact, and the level of study follows that classification. Lower-impact activities may need only a simplified environmental study, while higher-impact projects need a full assessment.\n\nThe National Center for Environmental Compliance reviews impact assessment studies under the Environmental Law and its executive regulations. Most studies follow the same sequence:\n\n• Screening and classification: sets the level of study required.\n• Scoping: what the study will examine and where it stops.\n• Baseline: site surveys, often the longest item, especially seasonal ones.\n• Impact assessment and mitigation measures.\n• An environmental management plan for construction and operation.\n• Statutory review and responses to the authority's comments.\n\nWhy does the order matter? A study delivers the most value when it runs alongside design, so its findings can still change layouts and technologies before construction. After approval, the study's commitments and its management plan become binding duties, usually reflected in permit conditions.\n\nClassification criteria and review times are set by the competent authority and may change, so check them at the start of every project. Selorin prepares impact assessment studies and handles responses to the authority's comments. Details at the link.\n\n#EnvironmentalImpactAssessment #EnvironmentalStudies #EnvironmentalManagementPlan #SaudiArabia",
+    "x": "Does your project need a full environmental impact assessment? Projects are classified by potential impact. The stages: screening, scoping, baseline, impact assessment, mitigation, management plan, review. #EIA",
+    "link": "/services/environmental-impact-assessment/",
+    "image": {
+      "template": "checklist",
+      "kicker": "Impact assessment",
+      "title": "The study stages in order",
+      "items": [
+        "Screening: sets the level of study required",
+        "Scoping: what the study examines and where it stops",
+        "Baseline: site surveys, often the longest item",
+        "Impact assessment and mitigation measures",
+        "Environmental management plan for build and operation",
+        "Statutory review and responses to comments"
+      ]
+    }
+  }
+}

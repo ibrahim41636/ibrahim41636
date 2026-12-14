@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "slot": 0,
+  "pillar": "رصد جودة المياه",
+  "stage": "consideration",
+  "sources": [
+    "https://www.mewa.gov.sa/ar/InformationCenter/DocsCenter/RulesLibrary/Documents/%D8%A7%D9%84%D9%84%D8%A7%D9%8A%D9%94%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D9%94%D9%88%D8%B3%D8%A7%D8%B7%20%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D9%94%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D9%84%D9%88%D8%AB.pdf",
+    "https://www.standardmethods.org/",
+    "https://selorin.co/ar/services/water-quality-monitoring/"
+  ],
+  "ar": {
+    "title": "هل تثبت نتيجة مخبرية واحدة أن تصريف المنشأة ملتزم؟",
+    "text": "هل تثبت نتيجة مخبرية واحدة مطابقة أن تصريف المنشأة ملتزم؟ لا.\n\nتغطي اللائحة التنفيذية لحماية الأوساط المائية من التلوث المياه السطحية والجوفية، وتتناول ضوابط تصريف مياه الصرف المعالجة. وتحدد اشتراطات التصريح البيئي حدود المؤشرات وتكرار الرصد. أما قيمة النتيجة فتتوقف على كيفية أخذ العينة.\n\nما الذي يجعل العينة ممثلة؟\n• نقطة اعتيان محددة في التصريح: عند مخرج المعالجة أو نقطة التصريف.\n• نوع العينة المناسب: لحظية لمؤشرات تتغير بسرعة كالأس الهيدروجيني، ومركّبة على مدى زمني لتمثيل تصريف متغير.\n• قياسات ميدانية بأجهزة معايرة: الأس الهيدروجيني ودرجة الحرارة والتوصيل الكهربائي.\n• حفظ صحيح للعينة ونقلها بسلسلة حيازة موقعة إلى مختبر يعتمد طرق التحليل القياسية، ومنها طرق «Standard Methods» لفحص المياه ومياه الصرف.\n\nوتشمل المؤشرات عادة الأس الهيدروجيني والمواد الصلبة العالقة والطلب الحيوي والكيميائي على الأكسجين والزيوت والشحوم، وتُحدَّد قائمتها وفق تصريحك ونوع منشأتك.\n\nتنسق سيلورين الاعتيان الميداني والتحاليل المخبرية وتعد تقارير الامتثال لتصريحك. التفاصيل في الرابط.\n\n#رصد_جودة_المياه #مياه_الصرف #التصريح_البيئي #السعودية",
+    "x": "نتيجة مخبرية واحدة مطابقة لا تثبت التزام التصريف. التمثيل يحتاج نقطة اعتيان محددة، ونوع عينة مناسبًا، وقياسات ميدانية، وسلسلة حيازة موقعة. #رصد_جودة_المياه",
+    "link": "/ar/services/water-quality-monitoring/",
+    "image": {
+      "template": "myth",
+      "myth": "نتيجة مخبرية واحدة مطابقة تثبت أن تصريف المنشأة ملتزم",
+      "fact": "التصريف يتغير مع الإنتاج والوقت. التمثيل يحتاج نقطة اعتيان محددة، ونوع عينة مناسبًا (لحظية أو مركّبة)، وقياسات ميدانية، وحفظًا صحيحًا وسلسلة حيازة موقعة قبل التحليل."
+    }
+  },
+  "en": {
+    "title": "Does one compliant lab result prove a facility's discharge complies?",
+    "text": "Does one compliant lab result prove a facility's discharge complies? No.\n\nThe Executive Regulation for Protecting Aquatic Environments from Pollution covers surface water and groundwater and addresses the rules for discharging treated wastewater. The environmental permit sets parameter limits and monitoring frequency. But what a result is worth depends on how the sample was taken.\n\nWhat makes a sample representative?\n• A sampling point defined in the permit: at the treatment outlet or the discharge point.\n• The right sample type: grab samples for parameters that change quickly, such as pH, and composite samples over a period to represent a variable discharge.\n• Field measurements with calibrated instruments: pH, temperature and electrical conductivity.\n• Correct preservation and transport under a signed chain of custody to a laboratory that uses standard analytical methods, such as the Standard Methods for the Examination of Water and Wastewater.\n\nParameters usually include pH, total suspended solids, biochemical and chemical oxygen demand, and oil and grease, and the list is set by your permit and facility type.\n\nSelorin coordinates field sampling and laboratory analysis and prepares compliance reports for your permit. Details at the link.\n\n#WaterQualityMonitoring #Wastewater #EnvironmentalPermit #SaudiArabia",
+    "x": "One compliant lab result does not prove discharge compliance. A representative sample needs a defined sampling point, the right sample type, field measurements and a signed chain of custody. #WaterQuality",
+    "link": "/services/water-quality-monitoring/",
+    "image": {
+      "template": "myth",
+      "myth": "One compliant lab result proves a facility's discharge complies",
+      "fact": "Discharge changes with production and time. A representative sample needs a defined sampling point, the right sample type (grab or composite), field measurements, correct preservation and a signed chain of custody before analysis."
+    }
+  }
+}

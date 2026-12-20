@@ -96,6 +96,8 @@ The [Executive Regulation for the Prevention and Remediation of Soil Pollution](
 
 **What to do:** before buying or leasing land, and when replacing fuel tanks or closing a site, test the soil and soil gas. See [environmental due diligence](/services/environmental-due-diligence/) and [soil and soil gas sampling equipment](/equipment/soil-sampling-equipment/).
 
+Soil standards, reporting, prohibitions and the remediation steps are explained in detail in our [guide to the soil pollution regulation](/insights/soil-pollution-regulation-saudi-arabia/).
+
 ## Inspection, audit and violations
 
 The [Executive Regulation for Environmental Inspection and Audit](https://www.mewa.gov.sa/ar/MediaCenter/News/Pages/News2122020.aspx), applied from March 2021, sets the scope of NCEC's inspection and audit work. The [regulation on recording violations and imposing penalties](https://www.uqn.gov.sa/details?p=17879) sets the enforcement procedures.

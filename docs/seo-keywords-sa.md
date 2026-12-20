@@ -109,7 +109,7 @@ Search volumes are Google Keyword Planner averages for Saudi Arabia (via Ryze AI
 10. ~~خطة الإدارة البيئية للإنشاء (CEMP): ماذا تتضمن ومتى تُطلب~~ ✅ 2026-11-15
 11. ~~قياس الضوضاء في مواقع الإنشاء والمنشآت: الطرق والتقارير~~ ✅ 2026-11-22
 
-12. Regulation deep-dives, one per executive regulation, each linking back to the NCEC guide (`ncec-environmental-regulations-guide`): ~~air quality (stationary sources and monitoring licences)~~ ✅ 2026-11-29, noise (waiting for a readable official text), ~~aquatic media~~ ✅ 2026-12-13, soil, ~~ozone-depleting substances~~ ✅ 2026-12-06, environmental service providers.
+12. Regulation deep-dives, one per executive regulation, each linking back to the NCEC guide (`ncec-environmental-regulations-guide`): ~~air quality (stationary sources and monitoring licences)~~ ✅ 2026-11-29, noise (waiting for a readable official text), ~~aquatic media~~ ✅ 2026-12-13, ~~soil~~ ✅ 2026-12-20, ~~ozone-depleting substances~~ ✅ 2026-12-06, environmental service providers.
 
 The order follows the latest monthly brief (`docs/marketing/monthly-brief.md`); when a new brief changes the
 month's focus, re-order this list to match it.
@@ -227,6 +227,22 @@ month's focus, re-order this list to match it.
   Audit: AR title 64 chars (seoTitle 46), EN title 59 (seoTitle 49); descriptions 147/162 chars with the primary keyword.
   The site also gained the supplier registration page this week (`/ar/suppliers/`, AR title 59 chars), in the same PR.
   Next: backlog item 12 continues with soil, then environmental service providers, or noise once its text can be read.
+- 2026-12-20 (weekly run): published the fourth backlog item 12 deep-dive as
+  `insights/{ar,en}/soil-pollution-regulation-saudi-arabia` targeting «اللائحة التنفيذية لمنع ومعالجة تلوث التربة» /
+  "Saudi soil pollution regulation", with «التربة الملوثة» and «فحص التربة» as secondary terms. It uses the regulation's
+  scope (all persons and activities in the Kingdom), its structure, NCEC's tasks, the annex standards (pollution levels
+  above which a site counts as polluted, varying by land use and soil texture), the role of persons, the violations
+  (including failing to inform NCEC as soon as soil pollution is detected), the factors used to set fines, and the
+  rehabilitation regulation's rule that remediation plans are prepared by a licensed service provider. Facts come from
+  the MEWA English text and UQN as quoted in search results (neither host can be fetched from the run environment) and
+  from NCEC's spokesperson as reported in the press. No limits, fine amounts or review timelines: the press and law-firm
+  figures conflict and are not from the official text. The sources table (tanks, stores, workshops, loading, waste areas)
+  is practical guidance, not regulation. No December monthly brief, so the backlog order stands; the topic sits within
+  the owner's 6 December content scope (environmental consulting). Links to contaminated site assessment, remediation,
+  due diligence, audits, records, the soil sampling equipment page, the NCEC guide, the facility waste plan and the site
+  assessment request form. Linked from the NCEC guide's soil section and the CEMP guide's soil bullet (AR and EN).
+  Audit: AR title 56 chars (seoTitle 48), EN title 61 (seoTitle 50); descriptions 149/165 chars with the primary keyword.
+  Next: backlog item 12 continues with environmental service providers, or noise once its text can be read.
 - 2026-11-22: at the owner's request the home coverage section lists only the 12 Saudi cities again; the regional
   group (UAE, Qatar, Oman, Iraq, Cairo) and the Iraq and Egypt entries added to schema `areaServed` on 15 Nov are
   removed. `areaServed` is back to Saudi Arabia and the GCC states, as before.

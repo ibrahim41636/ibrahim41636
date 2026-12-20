@@ -71,7 +71,7 @@ Details vary by site, but most projects need controls on these topics:
 - **Dust and air quality:** watering roads, covering stockpiles and trucks, scaling back work on very windy days, and [dust monitoring](/services/dust-monitoring/) at boundaries near sensitive receptors. Our guide to [dust monitoring on construction sites](/insights/dust-monitoring-pm10-pm25-construction/) explains the methods.
 - **Noise and vibration:** working hours, placement of fixed equipment, barriers, and [noise monitoring](/services/noise-monitoring/) near homes, schools and hospitals.
 - **Water and drainage:** managing dewatering from excavations, concrete washout water, stormwater, and sewage at labour camps.
-- **Soil and hazardous materials:** storing fuel and oils in bunded areas, spill kits on hand, and a clear procedure for dealing with contaminated soil.
+- **Soil and hazardous materials:** storing fuel and oils in bunded areas, spill kits on hand, and a clear procedure for dealing with contaminated soil that starts with informing the National Center for Environmental Compliance (NCEC), as the [soil pollution regulation](/insights/soil-pollution-regulation-saudi-arabia/) requires.
 - **Waste:** segregation, storage and handover to licensed providers, which a [construction and demolition waste management plan](/insights/construction-demolition-waste-management-plan/) sets out in detail.
 - **Natural environment and heritage:** work boundaries, protecting vegetation and wadis, and a stop-work procedure if archaeological finds turn up, where relevant.
 

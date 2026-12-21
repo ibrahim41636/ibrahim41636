@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-05",
+  "slot": 0,
+  "pillar": "خطط الإدارة البيئية",
+  "stage": "consideration",
+  "sources": [
+    "https://sabq.org/article/2fj55to",
+    "https://arynews.tv/saudi-arabia-riyadh-tightens-grip-on-construction-dust",
+    "https://www.arabnews.pk/saudi-arabia/construction-projects-in-riyadh-fined-525m-for-dust-pollution-3000333",
+    "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+    "https://selorin.co/ar/services/environmental-management-plans/"
+  ],
+  "ar": {
+    "title": "غرامات غبار المشاريع الإنشائية في الرياض بلغت 20 مليون ريال: ماذا تطلب خطة الإدارة البيئية؟",
+    "text": "بلغت غرامات الغبار على المشاريع الإنشائية في الرياض 20 مليون ريال بحسب آخر ما نشره المركز الوطني للرقابة على الالتزام البيئي (سبتمبر 2026)، بعد أن كانت أكثر من 16 مليون ريال في يوليو عن 557 مخالفة.\n\nتنفذ الجولات مع الهيئة الملكية لمدينة الرياض وأمانة الرياض، وتتناول متطلبات الدليل الإجرائي للتحكم والسيطرة على الغبار في مدينة الرياض، ومنها بحسب التغطية الصحفية: رش مثبطات الغبار، وتغطية شاحنات النقل، وتركيب أجهزة قياس جودة الهواء في المواقع. وهذا الدليل خاص بمدينة الرياض، فتحقق من متطلبات موقعك مع الجهة المختصة.\n\nما الذي يثبته جهاز القياس؟ الجسيمات PM10 هي التي لا يتجاوز قطرها 10 ميكرومترات، وPM2.5 هي التي لا يتجاوز قطرها 2.5 ميكرومتر بحسب منظمة الصحة العالمية. وتسجيل تركيزها لحظيًا يحول عبارة «نسيطر على الغبار» إلى سجل مؤرخ يمكن عرضه عند التفتيش.\n\nوخطة الإدارة البيئية للإنشاء تحول هذه المتطلبات إلى إجراءات في الموقع: مسؤول لكل إجراء، وجدول رصد ومؤشرات أداء، وقوائم فحص وسجلات يستخدمها فريق الموقع من اليوم الأول. تعد سيلورين خطط الإدارة البيئية للإنشاء والتشغيل، وتربط تعهدات دراسة الأثر وشروط التصريح بإجراءات قابلة للتنفيذ. التفاصيل في الرابط.\n\n#خطة_الإدارة_البيئية #الغبار #المواقع_الإنشائية #السعودية",
+    "x": "غرامات الغبار على المشاريع الإنشائية في الرياض بلغت 20 مليون ريال بحسب المركز الوطني للرقابة على الالتزام البيئي (سبتمبر 2026). خطة إدارة بيئية للإنشاء تحول متطلبات الغبار إلى إجراءات وسجلات. #الغبار",
+    "link": "/ar/services/environmental-management-plans/",
+    "image": {
+      "template": "stat",
+      "value": "20",
+      "label": "مليون ريال: غرامات غبار على مشاريع إنشائية في الرياض",
+      "context": "بحسب المركز الوطني للرقابة على الالتزام البيئي، من جولات مع الهيئة الملكية لمدينة الرياض وأمانة الرياض. وكانت أكثر من 16 مليونًا في يوليو 2026.",
+      "source": "المركز الوطني للرقابة على الالتزام البيئي، سبتمبر 2026"
+    }
+  },
+  "en": {
+    "title": "Dust fines on construction projects in Riyadh reached 20 million riyals: what does an environmental management plan require?",
+    "text": "Dust fines on construction projects in Riyadh reached 20 million riyals according to the latest figure published by the National Center for Environmental Compliance (September 2026), up from more than 16 million riyals in July for 557 violations.\n\nThe inspection rounds are carried out with the Royal Commission for Riyadh City and the Riyadh Municipality, and cover the requirements of the procedural guide for dust control in Riyadh. According to press coverage, these include spraying dust suppressants, covering haul trucks and installing air quality measuring devices on sites. The guide is specific to Riyadh, so check your own site's requirements with the competent authority.\n\nWhat does a measuring device prove? PM10 means particles no wider than 10 micrometres and PM2.5 means particles no wider than 2.5 micrometres, according to the World Health Organization. Recording their concentration in real time turns the statement \"we control dust\" into a dated record that can be shown at inspection.\n\nA construction environmental management plan turns these requirements into site actions: an owner for each action, a monitoring schedule and performance indicators, and checklists and registers the site team can use from day one. Selorin prepares construction and operational environmental management plans and links the commitments in the impact assessment and permit conditions to actions that can be carried out. Details at the link.\n\n#EnvironmentalManagementPlan #Dust #ConstructionSites #SaudiArabia",
+    "x": "Dust fines on construction projects in Riyadh reached 20 million riyals per the National Center for Environmental Compliance (September 2026). A construction environmental management plan turns dust requirements into actions and records. #Dust",
+    "link": "/services/environmental-management-plans/",
+    "image": {
+      "template": "stat",
+      "value": "SAR 20m",
+      "label": "in dust fines on construction projects in Riyadh",
+      "context": "According to the National Center for Environmental Compliance, from rounds with the Royal Commission for Riyadh City and the Riyadh Municipality. It was over 16 million in July 2026.",
+      "source": "National Center for Environmental Compliance, September 2026"
+    }
+  }
+}

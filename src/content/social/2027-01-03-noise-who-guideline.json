@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-03",
+  "slot": 0,
+  "pillar": "رصد الضوضاء",
+  "stage": "consideration",
+  "sources": [
+    "https://www.who.int/europe/publications/i/item/9789289053563",
+    "https://www.who.int/europe/news/item/10-10-2018-new-who-noise-guidelines-for-europe-released",
+    "https://selorin.co/ar/services/noise-monitoring/"
+  ],
+  "ar": {
+    "title": "ما مستوى ضوضاء الطرق الذي توصي به منظمة الصحة العالمية؟ 53 ديسيبل",
+    "text": "ما مستوى ضوضاء الطرق الذي توصي به منظمة الصحة العالمية؟ 53 ديسيبل بمؤشر Lden.\n\nأصدرت المنظمة عام 2018 إرشادات الضوضاء البيئية للإقليم الأوروبي، وأوصت بشدة بخفض ضوضاء حركة الطرق دون 53 ديسيبل بمؤشر Lden، ودون 45 ديسيبل بمؤشر Lnight ليلًا، لأن ما فوقهما يرتبط بآثار صحية، منها اضطراب النوم.\n\nما هذان المؤشران؟\n• Lden: مؤشر الضوضاء المتوسط لليوم كله بفتراته النهارية والمسائية والليلية.\n• Lnight: مؤشر الضوضاء المتوسط لفترة الليل وحدها.\n• كلاهما متوسط يُحسب على فترة زمنية، وليس قراءة لحظية واحدة.\n\nهذه توصية صحية للإقليم الأوروبي وليست حدًّا نظاميًا في المملكة. أما الحدود الواجبة التطبيق على منشأتك فتحددها اشتراطات تصريحها البيئي ودراسة الأثر والجهة المختصة.\n\nتقيس سيلورين الضوضاء الأساسية قبل المشروع والضوضاء الإنشائية والحدودية، وتشغّل محطات رصد مستمر، وتعد تقارير تقارن النتائج بالحدود وخط الأساس المنطبقين وتقترح تدابير التخفيف. التفاصيل في الرابط.\n\n#رصد_الضوضاء #الصحة_البيئية #الضوضاء #السعودية",
+    "x": "توصي منظمة الصحة العالمية بخفض ضوضاء حركة الطرق دون 53 ديسيبل (Lden) ودون 45 ديسيبل ليلًا (Lnight). إرشاد صحي للإقليم الأوروبي، وحدود منشأتك تحددها اشتراطات تصريحها. #رصد_الضوضاء",
+    "link": "/ar/services/noise-monitoring/",
+    "image": {
+      "template": "stat",
+      "value": "53",
+      "label": "ديسيبل Lden: توصية الصحة العالمية لضوضاء الطرق",
+      "context": "وتوصي بألا يتجاوز مؤشر الليل Lnight 45 ديسيبل. إرشاد صحي للإقليم الأوروبي وليس حدًّا نظاميًا في المملكة.",
+      "source": "منظمة الصحة العالمية، إرشادات الضوضاء 2018"
+    }
+  },
+  "en": {
+    "title": "What road noise level does the WHO recommend? 53 decibels",
+    "text": "What road noise level does the World Health Organization recommend? 53 decibels as Lden.\n\nIn 2018 the WHO issued its environmental noise guidelines for the European Region. It strongly recommends reducing road traffic noise below 53 decibels Lden, and below 45 decibels Lnight at night, because levels above them are linked to adverse health effects, including disturbed sleep.\n\nWhat are the two indicators?\n• Lden: the average noise level over the whole day, covering the day, evening and night periods.\n• Lnight: the average noise level over the night period alone.\n• Both are averages calculated over a period of time, not a single instantaneous reading.\n\nThis is a health recommendation for the European Region, not a statutory limit in the Kingdom. The limits that apply to your facility are set by its environmental permit conditions, the impact assessment and the competent authority.\n\nSelorin measures baseline noise before a project and construction and boundary noise, runs continuous monitoring terminals, and prepares reports that compare results with the applicable limits and baseline and suggest mitigation. Details at the link.\n\n#NoiseMonitoring #EnvironmentalHealth #Noise #SaudiArabia",
+    "x": "The WHO recommends reducing road traffic noise below 53 dB Lden and below 45 dB Lnight at night. It is a health guideline for the European Region; your facility's limits come from its permit conditions. #NoiseMonitoring",
+    "link": "/services/noise-monitoring/",
+    "image": {
+      "template": "stat",
+      "value": "53",
+      "label": "dB Lden: the WHO recommendation for road traffic noise",
+      "context": "It also recommends keeping the night indicator, Lnight, below 45 dB. A health guideline for the European Region, not a statutory limit in the Kingdom.",
+      "source": "World Health Organization, noise guidelines 2018"
+    }
+  }
+}

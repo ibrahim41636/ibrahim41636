@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-07",
+  "slot": 0,
+  "pillar": "رصد جودة الهواء",
+  "stage": "consideration",
+  "sources": [
+    "https://www.law.cornell.edu/cfr/text/40/appendix-D_to_part_58",
+    "https://www.law.cornell.edu/cfr/text/40/appendix-E_to_part_58",
+    "https://selorin.co/ar/services/air-quality-monitoring/"
+  ],
+  "ar": {
+    "title": "هل تكفي محطة واحدة لقياس جودة الهواء لتمثيل الموقع كله؟",
+    "text": "هل تكفي محطة واحدة لقياس جودة الهواء لتمثيل الموقع كله؟ لا.\n\nيقوم تصميم شبكات الرصد في معايير وكالة حماية البيئة الأمريكية (الباب 58، الملحق D) على مطابقة المقياس المكاني الذي تمثله عينة الهواء مع هدف الرصد. فيُحدَّد الهدف أولًا، ثم نوع الموقع، ثم المقياس المناسب:\n• ميكروي: حجم هواء يمتد من أمتار قليلة إلى نحو 100 متر.\n• متوسط: من نحو 100 متر إلى نصف كيلومتر.\n• حيي: من نصف كيلومتر إلى 4 كيلومترات.\n\nوإذا وُضع مدخل العينة أقرب إلى عائق مما تسمح به معايير الموقع، صُنّفت المحطة على مقياس أصغر، فلا تمثل المحيط الأوسع. ولذلك قد تعطي المحطة نفسها أرقامًا صحيحة لا تصلح لتمثيل ما يتجاوز موقعها.\n\nهذه معايير أمريكية نستخدمها مرجعًا منهجيًا في اختيار المواقع، أما المتطلبات الواجبة التطبيق فتحددها اشتراطات تصريحك. تبدأ سيلورين تصميم الشبكة من المصادر والرياح السائدة والمتلقين وشروط التصريح، وتراجع صحة البيانات، وتحلل اتجاه الرياح عند القمم. التفاصيل في الرابط.\n\n#جودة_الهواء #رصد_الهواء #الانبعاثات #السعودية",
+    "x": "محطة واحدة لقياس جودة الهواء لا تمثل الموقع كله: معايير وكالة حماية البيئة الأمريكية تطابق المقياس المكاني (من ميكروي نحو 100 متر إلى حيي 0.5 إلى 4 كم) مع هدف الرصد. #جودة_الهواء",
+    "link": "/ar/services/air-quality-monitoring/",
+    "image": {
+      "template": "myth",
+      "myth": "محطة واحدة لقياس جودة الهواء تمثل الموقع كله",
+      "fact": "يُطابَق المقياس المكاني الذي تمثله المحطة مع هدف الرصد: من ميكروي (حتى نحو 100 متر) إلى حيي (من 0.5 إلى 4 كم). فموقع المحطة يحدد ما الذي تمثله قراءتها."
+    }
+  },
+  "en": {
+    "title": "Does one air quality monitoring station represent the whole site?",
+    "text": "Does one air quality monitoring station represent the whole site? No.\n\nMonitoring network design in the US Environmental Protection Agency's criteria (Part 58, Appendix D) rests on matching the spatial scale that an air sample represents to the monitoring objective. The objective is set first, then the type of site, then the right scale:\n• Microscale: an air volume from a few metres up to about 100 metres.\n• Middle scale: from about 100 metres to half a kilometre.\n• Neighbourhood scale: from half a kilometre to 4 kilometres.\n\nIf the sampler inlet is closer to an obstacle than the siting criteria allow, the station is classified at a smaller scale, so it does not represent the wider surroundings. That is why a station can give accurate numbers that still do not represent anything beyond its own location.\n\nThese are US criteria that we use as a methodological reference for choosing locations; the requirements that apply to you are set by your permit conditions. Selorin starts network design from the sources, prevailing winds, receptors and permit conditions, validates the data, and analyses wind direction at peaks. Details at the link.\n\n#AirQuality #AirMonitoring #Emissions #SaudiArabia",
+    "x": "One air quality station does not represent a whole site: the US EPA's criteria match the spatial scale (microscale, about 100 m, to neighbourhood scale, 0.5 to 4 km) to the monitoring objective. #AirQuality",
+    "link": "/services/air-quality-monitoring/",
+    "image": {
+      "template": "myth",
+      "myth": "One air quality station represents the whole site",
+      "fact": "The spatial scale a station represents is matched to the monitoring objective, from microscale (up to about 100 m) to neighbourhood scale (0.5 to 4 km). Where it is placed decides what its reading represents."
+    }
+  }
+}

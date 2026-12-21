@@ -1,0 +1,47 @@
+{
+  "date": "2027-01-04",
+  "slot": 0,
+  "pillar": "التدقيق البيئي",
+  "stage": "consideration",
+  "sources": [
+    "https://www.okaz.com.sa/local/na/2257658",
+    "https://www.al-madina.com/ampArticle/997556",
+    "https://selorin.co/ar/services/environmental-audits/"
+  ],
+  "ar": {
+    "title": "70% من الزيارات التفتيشية للأنشطة الأعلى أثرًا: ماذا يغطي تدقيق الامتثال البيئي؟",
+    "text": "70% من الزيارات التفتيشية في النصف الأول من 2026 كانت على الأنشطة الأعلى تأثيرًا بيئيًا، من أكثر من 26 ألف زيارة، بحسب المركز الوطني للرقابة على الالتزام البيئي، وذلك بعد تفعيل الرقابة الموجهة.\n\nماذا يعني ذلك للمنشأة؟ أن التفتيش يتجه إلى حيث الأثر أكبر، وأن الجاهزية لا تُبنى يوم الزيارة. والتدقيق الداخلي الدوري يكشف الفجوات قبل أن يكشفها غيرك.\n\nما الذي يغطيه تدقيق الامتثال البيئي؟\n• شروط التصريح: لكل شرط دليل في الممارسة الفعلية.\n• السجلات والتقارير الدورية: مكتملة ومؤرخة وبالصيغة المطلوبة.\n• نتائج الرصد الذاتي: مقارنة بحدود التصريح مع تفسير أي تجاوز.\n• النفايات والمواد الخطرة: سجلات التوليد والتخزين والنقل والتخلص.\n• الإجراءات التصحيحية: لكل ملاحظة مسؤول وتاريخ ودليل إغلاق.\n\nتُصنَّف النتائج بحسب أهميتها لتذهب الجهود إلى الأعلى خطرًا أولًا. تجري سيلورين تدقيق الامتثال مقابل شروط التصاريح والأنظمة المنطبقة، وتعد ملاحظات مرتبة بالأدلة، وتتحقق من تنفيذ الإجراءات التصحيحية. التفاصيل في الرابط.\n\n#التدقيق_البيئي #الالتزام_البيئي #الامتثال #السعودية",
+    "x": "70% من الزيارات التفتيشية للمركز الوطني للرقابة على الالتزام البيئي في النصف الأول من 2026 (أكثر من 26 ألف زيارة) كانت على الأنشطة الأعلى تأثيرًا. ما الذي يغطيه تدقيق الامتثال الداخلي؟ #التدقيق_البيئي",
+    "link": "/ar/services/environmental-audits/",
+    "image": {
+      "template": "checklist",
+      "kicker": "تدقيق الامتثال",
+      "title": "ما يغطيه تدقيق الامتثال البيئي",
+      "items": [
+        "شروط التصريح: لكل شرط دليل في الممارسة الفعلية",
+        "السجلات والتقارير الدورية: مكتملة ومؤرخة",
+        "الرصد الذاتي مقابل حدود التصريح، مع تفسير التجاوز",
+        "النفايات والمواد الخطرة: التوليد والتخزين والنقل",
+        "الإجراءات التصحيحية: مسؤول وتاريخ ودليل إغلاق"
+      ]
+    }
+  },
+  "en": {
+    "title": "70% of inspection visits went to the highest-impact activities: what does an environmental compliance audit cover?",
+    "text": "70% of inspection visits in the first half of 2026 were on the highest-impact activities, out of more than 26,000 visits, according to the National Center for Environmental Compliance, after it activated targeted oversight.\n\nWhat does that mean for a facility? Inspection is heading to where the impact is greatest, and readiness is not built on the day of the visit. A regular internal audit finds the gaps before anyone else does.\n\nWhat does an environmental compliance audit cover?\n• Permit conditions: each one backed by evidence in actual practice.\n• Records and periodic reports: complete, dated and in the required format.\n• Self-monitoring results: compared with permit limits, with any exceedance explained.\n• Waste and hazardous materials: records of generation, storage, transport and disposal.\n• Corrective actions: every finding has an owner, a date and evidence of closure.\n\nFindings are classified by significance so effort goes to the highest risk first. Selorin carries out compliance audits against permit conditions and applicable regulations, prepares evidence-based findings, and verifies that corrective actions were carried out. Details at the link.\n\n#EnvironmentalAudit #EnvironmentalCompliance #Compliance #SaudiArabia",
+    "x": "70% of the National Center for Environmental Compliance's inspection visits in H1 2026 (more than 26,000) were on the highest-impact activities. What does an internal compliance audit cover? #EnvironmentalAudit",
+    "link": "/services/environmental-audits/",
+    "image": {
+      "template": "checklist",
+      "kicker": "Compliance audit",
+      "title": "What an environmental compliance audit covers",
+      "items": [
+        "Permit conditions: each backed by evidence in practice",
+        "Records and periodic reports: complete and dated",
+        "Self-monitoring against permit limits, exceedances explained",
+        "Waste and hazardous materials: generation, storage, transport",
+        "Corrective actions: owner, date and evidence of closure"
+      ]
+    }
+  }
+}

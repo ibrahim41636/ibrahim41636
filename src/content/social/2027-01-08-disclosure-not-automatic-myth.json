@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-08",
+  "slot": 0,
+  "pillar": "الامتثال البيئي",
+  "stage": "consideration",
+  "sources": [
+    "https://www.al-madina.com/article/1017040/محليات/بدء-استقبال-طلبات-الإفصاح-الطوعي-عن-المخالفات-البيئية",
+    "https://www.al-jazirahonline.com/2026/12/13/557220/",
+    "https://www.okaz.com.sa/local/na/2240535",
+    "https://selorin.co/ar/services/environmental-compliance/"
+  ],
+  "ar": {
+    "title": "هل يكفي تقديم طلب الإفصاح الطوعي لتفادي العقوبة؟",
+    "text": "هل يكفي تقديم طلب الإفصاح الطوعي لتفادي العقوبة؟ لا.\n\nبحسب ما نُشر عن ضوابط المركز الوطني للرقابة على الالتزام البيئي:\n• تبدأ المهلة التصحيحية بعد قبول الطلب وليس عند تقديمه، بإشعار يحدد مدتها وتاريخ بدايتها وموعد استحقاق العقوبة.\n• يجب أن يسبق الإفصاح علم المركز بالمخالفة، وألا تكون متعمدة أو ناتجة عن إهمال مفرط.\n• على المنشأة تنفيذ الخطة التصحيحية خلال المهلة وتمكين المفتشين من المتابعة.\n• الإفصاح لا يعفي من التعويض عن الأضرار، وللمركز رفض الطلب إذا كان الأثر السلبي على البيئة جسيمًا.\n• تُقبل طلبات المخالفات السابقة للضوابط، التي نشأت بعد 14 نوفمبر 2024، حتى 3 مارس 2027.\n\nما الذي يفيد عمليًا؟ حصر حالات عدم الالتزام مقابل شروط التصريح مبكرًا، وخطة تصحيحية بتواريخ ومسؤولين وأدلة إغلاق، وسجلات رصد تثبت التنفيذ. تراجع سيلورين وضع الامتثال مقابل شروط التصريح، وتعد الخطط التصحيحية، وتساعد في الرد على إشعارات الجهة المختصة. والنص النهائي للضوابط على منصة المركز، فتحقق منه قبل التقديم. التفاصيل في الرابط.\n\n#الإفصاح_الطوعي #الالتزام_البيئي #الامتثال #السعودية",
+    "x": "تقديم طلب الإفصاح الطوعي لا يكفي وحده: تبدأ المهلة بعد قبول الطلب، ويجب أن يسبق علم المركز بالمخالفة، ولا يعفي من التعويض عن الأضرار. المخالفات السابقة للضوابط حتى 3 مارس 2027. #الإفصاح_الطوعي",
+    "link": "/ar/services/environmental-compliance/",
+    "image": {
+      "template": "myth",
+      "myth": "تقديم طلب الإفصاح الطوعي يكفي وحده لتفادي العقوبة",
+      "fact": "تبدأ المهلة بعد قبول الطلب لا عند تقديمه. ويجب أن يسبق الإفصاح علم المركز، وتُنفذ الخطة التصحيحية خلال المهلة، ولا يعفي الإفصاح من التعويض عن الأضرار، وللمركز رفض الطلب."
+    }
+  },
+  "en": {
+    "title": "Is filing a voluntary disclosure request enough to avoid a penalty?",
+    "text": "Is filing a voluntary disclosure request enough to avoid a penalty? No.\n\nAccording to what has been published about the National Center for Environmental Compliance's controls:\n• The grace period starts once the request is accepted, not when it is filed, by a notice stating its length, its start date and the date a penalty falls due.\n• Disclosure must come before the Center becomes aware of the violation, and the violation must not be intentional or the result of excessive negligence.\n• The facility must carry out its corrective plan within the grace period and let inspectors follow up.\n• Disclosure does not remove liability for compensation for damage, and the Center may reject a request if the negative impact on the environment is serious.\n• Requests for violations that predate the controls and arose after 14 November 2024 are accepted until 3 March 2027.\n\nWhat helps in practice? Listing cases of non-compliance against permit conditions early, a corrective plan with dates, owners and evidence of closure, and monitoring records that show it was carried out. Selorin reviews compliance status against permit conditions, prepares corrective action plans and helps respond to the competent authority's notices. The final text of the controls is on the Center's platform, so check it before filing. Details at the link.\n\n#VoluntaryDisclosure #EnvironmentalCompliance #Compliance #SaudiArabia",
+    "x": "A voluntary disclosure request alone is not enough: the grace period starts on acceptance, disclosure must precede the Center's awareness, and liability for damage remains. Violations that predate the controls: until 3 March 2027. #VoluntaryDisclosure",
+    "link": "/services/environmental-compliance/",
+    "image": {
+      "template": "myth",
+      "myth": "Filing a voluntary disclosure request is enough to avoid a penalty",
+      "fact": "The grace period starts once the request is accepted, not when it is filed. Disclosure must come before the Center is aware, the corrective plan must be carried out in time, it does not remove liability for damage, and the Center may reject it."
+    }
+  }
+}

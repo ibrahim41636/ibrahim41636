@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-06",
+  "slot": 0,
+  "pillar": "الرصد البيئي",
+  "stage": "consideration",
+  "sources": [
+    "https://www.okaz.com.sa/local/na/2272492",
+    "https://www.alwatan.com.sa/ampArticle/1187048",
+    "https://selorin.co/ar/services/environmental-monitoring/"
+  ],
+  "ar": {
+    "title": "ما الذي يثبت موقف المنشأة عند ورود بلاغ بيئي؟ بيانات قياس موثقة",
+    "text": "باشر المركز الوطني للرقابة على الالتزام البيئي أكثر من 3,600 بلاغ بيئي في الربع الثالث من 2026 في مناطق المملكة. فما الذي يثبت موقف المنشأة عند ورود بلاغ ضدها؟ بيانات قياس موثقة، لا الانطباع.\n\nما الذي يجعل بيانات الرصد قابلة للاعتماد؟\n• برنامج رصد مكتوب: مواقع القياس والمؤشرات والتكرار والطرق مربوطة بشروط التصريح.\n• خط أساس سابق، ليظهر ما الذي تغيّر.\n• قياسات ميدانية بأجهزة معايرة، مع سجل للظروف وأي انحراف عن الخطة.\n• عينات بسلسلة حيازة مسجلة إلى مختبر مناسب، وتدقيق للبيانات بعينات فارغة ومكررة.\n• تقارير دورية تقارن النتائج بالحدود وخط الأساس وتبرز أي تجاوز وإجراء المتابعة.\n\nفالرصد المنتظم يوفر الدليل قبل أن تحتاجه، فلا تبدأ المنشأة من الصفر حين يصلها بلاغ.\n\nتصمم سيلورين برامج الرصد حول شروط التصريح والتزامات دراسة الأثر وخطة الإدارة، وتنفذ القياس والاعتيان الميداني، وتنسق التحليل المخبري، وتراجع جودة البيانات، وتعد التقارير الدورية. التفاصيل في الرابط.\n\n#الرصد_البيئي #الالتزام_البيئي #جودة_البيانات #السعودية",
+    "x": "باشر المركز الوطني للرقابة على الالتزام البيئي أكثر من 3,600 بلاغ بيئي في الربع الثالث من 2026. ما يثبت موقف المنشأة هو بيانات قياس موثقة: برنامج مكتوب وخط أساس ومعايرة وسلسلة حيازة. #الرصد_البيئي",
+    "link": "/ar/services/environmental-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "ما الذي يثبت موقف المنشأة عند ورود بلاغ بيئي؟",
+      "a": "بيانات قياس موثقة: برنامج رصد مكتوب مربوط بشروط التصريح، وخط أساس سابق، وقياسات بأجهزة معايرة، وسلسلة حيازة للعينات، وتقارير دورية تقارن النتائج بالحدود. باشر المركز أكثر من 3,600 بلاغ في الربع الثالث من 2026."
+    }
+  },
+  "en": {
+    "title": "What proves a facility's position when an environmental complaint arrives? Documented measurement data",
+    "text": "The National Center for Environmental Compliance handled more than 3,600 environmental reports in the third quarter of 2026 across the Kingdom. So what proves a facility's position when a report is made against it? Documented measurement data, not impressions.\n\nWhat makes monitoring data dependable?\n• A written monitoring programme: measurement locations, parameters, frequency and methods tied to the permit conditions.\n• An earlier baseline, so it is clear what has changed.\n• Field measurements with calibrated instruments, and a record of conditions and any deviation from the plan.\n• Samples under a recorded chain of custody to a suitable laboratory, and data checks using blanks and duplicates.\n• Periodic reports that compare results with limits and the baseline and flag any exceedance and the follow-up action.\n\nRegular monitoring provides the evidence before you need it, so a facility does not start from zero when a report arrives.\n\nSelorin designs monitoring programmes around permit conditions and the commitments in the impact assessment and management plan, carries out field measurement and sampling, coordinates laboratory analysis, reviews data quality and prepares the periodic reports. Details at the link.\n\n#EnvironmentalMonitoring #EnvironmentalCompliance #DataQuality #SaudiArabia",
+    "x": "The National Center for Environmental Compliance handled 3,600+ environmental reports in Q3 2026. What proves a facility's position is documented measurement data: a written programme, a baseline, calibration and chain of custody. #EnvironmentalMonitoring",
+    "link": "/services/environmental-monitoring/",
+    "image": {
+      "template": "faq",
+      "q": "What proves a facility's position when an environmental report is made?",
+      "a": "Documented measurement data: a written monitoring programme tied to the permit conditions, an earlier baseline, measurements with calibrated instruments, a chain of custody for samples, and periodic reports that compare results with limits. The Center handled 3,600+ reports in Q3 2026."
+    }
+  }
+}

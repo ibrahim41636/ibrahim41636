@@ -5,8 +5,8 @@ description: "What drives the cost of home solar in Saudi Arabia: system size, r
 category: industry-guides
 date: 2026-10-11
 author: selorin-editorial
-heroImage: /images/rooftop-solar.jpg
-heroAlt: "Solar panels on the tiled roof of a house"
+heroImage: /images/renew-villa-solar.jpg
+heroAlt: "Villa with solar panels on its roof"
 translationKey: home-solar-cost-saudi-arabia
 relatedServices: [solar-energy-systems, battery-energy-storage, renewable-energy-feasibility, renewable-operations-maintenance]
 relatedIndustries: [real-estate, energy]

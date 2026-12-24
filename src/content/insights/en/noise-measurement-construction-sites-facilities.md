@@ -5,8 +5,8 @@ description: "A practical guide to noise measurement at construction sites and f
 category: technical-articles
 date: 2026-11-22
 author: selorin-editorial
-heroImage: /images/demolition.jpg
-heroAlt: "Partly demolished building and a pile of rubble"
+heroImage: /images/monitoring-station.jpg
+heroAlt: "Weather and environmental monitoring station in open country"
 translationKey: noise-measurement-construction-sites-facilities
 relatedServices: [noise-monitoring, environmental-management-plans, environmental-impact-assessment, environmental-monitoring]
 relatedIndustries: [construction, industrial-manufacturing, infrastructure, energy]

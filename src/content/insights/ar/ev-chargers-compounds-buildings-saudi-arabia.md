@@ -5,8 +5,8 @@ description: "اشتراطات تركيب شواحن السيارات الكهر
 category: industry-guides
 date: 2026-10-18
 author: selorin-editorial
-heroImage: /images/ev-charging.jpg
-heroAlt: "سيارة كهربائية موصولة بكابل الشحن"
+heroImage: /images/renew-home-storage.jpg
+heroAlt: "عاكس شمسي وبطاريات منزلية على جدار"
 translationKey: ev-chargers-compounds-buildings-saudi-arabia
 relatedServices: [ev-charging-stations, solar-energy-systems, battery-energy-storage, renewable-energy-feasibility]
 relatedIndustries: [real-estate, hospitality, commercial-facilities]

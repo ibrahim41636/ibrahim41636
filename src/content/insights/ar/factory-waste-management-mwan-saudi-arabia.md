@@ -5,8 +5,8 @@ description: "دليل إدارة نفايات المصانع في السعود�
 category: industry-guides
 date: 2026-11-01
 author: selorin-editorial
-heroImage: /images/sat-yanbu.jpg
-heroAlt: "صورة فضائية للساحل الصناعي في ينبع وخزاناته وأرصفته"
+heroImage: /images/refinery.jpg
+heroAlt: "أبراج المعالجة في منشأة صناعية عند الغروب"
 translationKey: factory-waste-management-mwan-saudi-arabia
 relatedServices: [waste-management, circular-economy, environmental-records, environmental-audits]
 relatedIndustries: [industrial-manufacturing, oil-gas, waste-recycling]

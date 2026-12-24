@@ -5,7 +5,6 @@ import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { getInsights, insightSlug } from "@/lib/content";
 import { socialAsset } from "@/lib/social-assets";
-import { creditText, photoBySrc } from "@/data/imagery";
 import { site, LANGS } from "@/i18n/ui";
 import type { CampaignPost, FeedArticle } from "@/lib/social";
 
@@ -16,7 +15,6 @@ export const GET: APIRoute = async () => {
   for (const lang of LANGS) {
     for (const p of await getInsights(lang)) {
       const slug = insightSlug(p);
-      const credit = photoBySrc(p.data.heroImage)?.credit;
       const img = (kind: string) => abs(socialAsset(`/social/${lang}/${slug}/${kind}.jpg`));
       articles.push({
         slug, lang,
@@ -30,7 +28,6 @@ export const GET: APIRoute = async () => {
         faqs: p.data.faqs,
         images: { launch: img("launch"), takeaway: img("takeaway"), faq: img("faq"), checklist: img("checklist") },
         video: abs(socialAsset(`/social/video/${lang}/${slug}.mp4`)),
-        ...(credit ? { photoCredit: creditText(credit, lang) } : {}),
       });
     }
   }

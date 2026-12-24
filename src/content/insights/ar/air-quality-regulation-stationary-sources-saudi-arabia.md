@@ -5,8 +5,8 @@ description: "شرح اللائحة التنفيذية لجودة الهواء �
 category: regulatory-updates
 date: 2026-11-29
 author: selorin-editorial
-heroImage: /images/power-station-stacks.jpg
-heroAlt: "مداخن محطة كهرباء بجوار مسطح مائي"
+heroImage: /images/power-plant.jpg
+heroAlt: "مداخن محطة توليد طاقة وسلالمها تحت سماء صافية"
 translationKey: air-quality-regulation-stationary-sources-saudi-arabia
 relatedServices: [stack-emission-monitoring, air-quality-monitoring, environmental-monitoring, environmental-permitting, dust-monitoring]
 relatedIndustries: [industrial-manufacturing, energy, oil-gas, mining-quarrying]

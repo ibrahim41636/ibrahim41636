@@ -5,8 +5,8 @@ description: "EV charger requirements for Saudi compounds and buildings: electri
 category: industry-guides
 date: 2026-10-18
 author: selorin-editorial
-heroImage: /images/ev-charging.jpg
-heroAlt: "Electric car plugged into a charging cable"
+heroImage: /images/renew-home-storage.jpg
+heroAlt: "Solar inverter and home batteries on a wall"
 translationKey: ev-chargers-compounds-buildings-saudi-arabia
 relatedServices: [ev-charging-stations, solar-energy-systems, battery-energy-storage, renewable-energy-feasibility]
 relatedIndustries: [real-estate, hospitality, commercial-facilities]

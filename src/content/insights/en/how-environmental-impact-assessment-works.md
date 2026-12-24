@@ -5,8 +5,8 @@ description: "The stages of an environmental impact assessment in Saudi Arabia e
 category: regulatory-updates
 date: 2026-09-08
 author: selorin-editorial
-heroImage: /images/sat-ahsa-oasis.jpg
-heroAlt: "Satellite view of the date palm groves of Al-Ahsa oasis"
+heroImage: /images/hero-fields.jpg
+heroAlt: "Farm fields seen from above"
 translationKey: how-environmental-impact-assessment-works
 relatedServices: [environmental-impact-assessment, environmental-management-plans, environmental-permitting]
 relatedIndustries: [infrastructure, real-estate, industrial-manufacturing, energy, mining-quarrying, construction]

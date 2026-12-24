@@ -4,8 +4,8 @@ description: "كيف تُهيّئ منشأتك للتفتيش البيئي في 
 category: environmental-compliance
 date: 2026-09-22
 author: selorin-editorial
-heroImage: /images/refinery-columns.jpg
-heroAlt: "أبراج مصفاة عند الغروب"
+heroImage: /images/power-plant.jpg
+heroAlt: "مداخن محطة توليد طاقة وسلالمها تحت سماء صافية"
 translationKey: preparing-for-an-environmental-inspection
 relatedServices: [environmental-compliance, environmental-records, environmental-audits]
 relatedIndustries: [industrial-manufacturing, oil-gas, energy, food-beverage, healthcare, logistics-warehousing]

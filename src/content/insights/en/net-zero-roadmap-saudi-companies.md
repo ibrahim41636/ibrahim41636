@@ -5,8 +5,8 @@ description: "How a company builds a net zero roadmap in Saudi Arabia: emissions
 category: sustainability
 date: 2026-11-08
 author: selorin-editorial
-heroImage: /images/solar-panels.jpg
-heroAlt: "Photovoltaic panels against a blue sky"
+heroImage: /images/wind-farm.jpg
+heroAlt: "Wind turbines across green fields"
 translationKey: net-zero-roadmap-saudi-companies
 relatedServices: [net-zero-advisory, ghg-carbon-accounting, esg-advisory, renewable-energy-feasibility]
 relatedIndustries: [industrial-manufacturing, energy, real-estate, logistics-warehousing]

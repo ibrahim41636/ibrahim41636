@@ -326,20 +326,3 @@ describe("social cron", () => {
     expect(db.posts.map((p) => new URL(p.link).searchParams.get("utm_source"))).toEqual(["linkedin", "x"]);
   });
 });
-
-describe("photo source in captions", () => {
-  const credited = { ...article, photoCredit: "Photo: A. Author, CC BY 2.0", images: { launch: "https://selorin.co/l.jpg", takeaway: "https://selorin.co/t.jpg" } };
-  const now = new Date("2026-12-24T08:00:00Z");
-
-  it("names the source on the post that shows the photo, on every channel", () => {
-    const posts = articleSeries(credited, ["x", "linkedin", "instagram", "google_business", "tiktok"], now, ["launch"]);
-    expect(posts.length).toBeGreaterThan(0);
-    for (const p of posts) expect(p.text).toContain(credited.photoCredit);
-    expect(xLength(posts.find((p) => p.channel === "x")!.text)).toBeLessThanOrEqual(280);
-  });
-
-  it("leaves it out of text cards", () => {
-    const [takeaway] = articleSeries(credited, ["linkedin"], now, ["takeaway"]);
-    expect(takeaway.text).not.toContain(credited.photoCredit);
-  });
-});

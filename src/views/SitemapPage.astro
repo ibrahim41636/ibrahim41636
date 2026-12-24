@@ -18,7 +18,7 @@ const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "foote
     <div><h2>{t(lang, "footer.company")}</h2><ul>
       {[["/", "nav.home"], ["/about/", "nav.about"], ["/projects/", "nav.projects"], ["/insights/", "nav.insights"], ["/contact/", "nav.contact"], ["/request/", "cta.consultation"]].map(([p, k]) => <li><a href={href(lang, p)}>{t(lang, k as any)}</a></li>)}
       <li><a href={href(lang, "/careers/")}>{lang === "ar" ? "الوظائف" : "Careers"}</a></li><li><a href={href(lang, "/suppliers/")}>{lang === "ar" ? "تسجيل الموردين" : "Supplier registration"}</a></li>
-      <li><a href={href(lang, "/legal/privacy/")}>{t(lang, "footer.privacy")}</a></li><li><a href={href(lang, "/legal/terms/")}>{t(lang, "footer.terms")}</a></li><li><a href={href(lang, "/legal/cookies/")}>{t(lang, "footer.cookies")}</a></li><li><a href={href(lang, "/photo-credits/")}>{t(lang, "footer.credits")}</a></li>
+      <li><a href={href(lang, "/legal/privacy/")}>{t(lang, "footer.privacy")}</a></li><li><a href={href(lang, "/legal/terms/")}>{t(lang, "footer.terms")}</a></li><li><a href={href(lang, "/legal/cookies/")}>{t(lang, "footer.cookies")}</a></li>
     </ul>
     <h2>{t(lang, "nav.industries")}</h2><ul>{industries.map((i) => <li><a href={href(lang, `/industries/${i.id}/`)}>{i.data[lang].name}</a></li>)}</ul>
     <h2><a href={href(lang, "/equipment/")}>{t(lang, "nav.equipment")}</a></h2><ul>{equipment.map((e) => <li><a href={href(lang, `/equipment/${e.id}/`)}>{e.data[lang].name}</a></li>)}</ul></div>

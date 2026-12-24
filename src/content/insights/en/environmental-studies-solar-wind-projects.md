@@ -5,8 +5,8 @@ description: "What solar and wind projects must plan for environmentally: site s
 category: sustainability
 date: 2026-10-06
 author: selorin-editorial
-heroImage: /images/sat-sudair-solar.jpg
-heroAlt: "Satellite view of a solar power plant in Sudair, Riyadh Region"
+heroImage: /images/wind-farm.jpg
+heroAlt: "Wind turbines across green fields"
 translationKey: environmental-studies-solar-wind-projects
 relatedServices: [environmental-impact-assessment, environmental-permitting, environmental-management-plans, dust-monitoring, sustainability-advisory]
 relatedIndustries: [energy, infrastructure]

@@ -104,7 +104,7 @@ description: "… (≤ 160 chars)"
 category: industry-guides
 date: 2026-10-05
 author: selorin-editorial
-heroImage: /images/sat-jubail.jpg
+heroImage: /images/refinery.jpg
 heroAlt: "…"
 translationKey: environmental-permit-guide   # same in EN and AR versions
 relatedServices: [environmental-permitting, environmental-compliance]
@@ -120,9 +120,9 @@ faqs:
 ```
 Body: Markdown, 900–1300 words, H2/H3 structure, starts with a 2–3 sentence answer-first summary, includes a short checklist or table where useful. No H1 in body (the title is the H1). The Arabic version uses the same slug filename and translationKey and is written natively.
 
-Available hero images: /images/sat-jubail.jpg, /images/sat-yanbu.jpg, /images/sat-raskhair.jpg, /images/sat-shuaibah.jpg, /images/sat-wajh-coast.jpg, /images/sat-sirhan-farms.jpg, /images/sat-sudair-solar.jpg, /images/sat-ahsa-oasis.jpg, /images/sat-wadi-hanifah.jpg, /images/sat-riyadh.jpg, /images/sat-jeddah.jpg, /images/sat-jeddah-port.jpg, /images/power-station-stacks.jpg, /images/mill-stacks.jpg, /images/refinery-columns.jpg, /images/solar-rows.jpg, /images/solar-panels.jpg, /images/solar-farm.jpg, /images/rooftop-solar.jpg, /images/quarry.jpg, /images/ev-charging.jpg, /images/demolition.jpg, /images/waste-pile.jpg, /images/fuel-pumps.jpg, /images/recycling-bin.jpg, /images/ac-condenser.jpg, /images/weather-station.jpg, /images/water-samples.jpg, /images/soil-samples.jpg
+Available hero images: /images/dust-station-front.jpg, /images/dust-station-hero.jpg, /images/dust-station-site.jpg, /images/hero-fields.jpg, /images/monitoring-station.jpg, /images/offshore-wind.jpg, /images/open-pit-mine.jpg, /images/power-plant.jpg, /images/refinery.jpg, /images/renew-factory.jpg, /images/renew-home-storage.jpg, /images/renew-villa-solar.jpg, /images/river.jpg, /images/wind-aerial.jpg, /images/wind-farm.jpg, /images/wind-hills.jpg.
 
-Images: use photographs only, each with a recorded licence that allows commercial use. No AI-generated pictures. Never show people, offices, vehicles or equipment as Selorin's own unless the photo really shows them. Every photograph is listed with its credit in `src/data/photos.json`, which feeds the page at `/photo-credits/` and the captions of social posts that show the photo. No credit or caption is written on or under a picture. Add a photo there before using it. Files named `sat-…` are Sentinel-2 satellite views of Saudi places; the others are CC BY 2.0. The home page keeps its earlier pictures at the company's request; no licence is recorded for them.
+Images: never name a picture's source anywhere on the site or in a post: no captions, no credit lines, no credits page. So use only pictures that need no credit, such as the company's own, and never Creative Commons "BY" photos or satellite views. Never show invented people, offices, vehicles or equipment as Selorin's own. No licence is recorded for the generic pictures listed above.
 
 Logo: use only the company's own artwork (`src/data/logo.json`, `public/icons/`), taken from the company profile. Never redraw the symbol or set the name in a font.
 

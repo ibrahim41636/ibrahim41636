@@ -5,8 +5,8 @@ description: "How to design dust monitoring for construction: PM1, PM2.5, PM10 a
 category: technical-articles
 date: 2026-09-29
 author: selorin-editorial
-heroImage: /images/quarry.jpg
-heroAlt: "Excavator loading rock into trucks at a quarry"
+heroImage: /images/dust-station-site.jpg
+heroAlt: "The Selorin station with its solar panel at a construction site boundary (illustrative image)"
 translationKey: dust-monitoring-pm10-pm25-construction
 relatedServices: [dust-monitoring, air-quality-monitoring, environmental-management-plans]
 relatedIndustries: [construction, infrastructure, real-estate, mining-quarrying]

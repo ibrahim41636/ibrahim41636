@@ -4,8 +4,8 @@ description: "ما الذي يجب أن تتضمنه خطة إدارة المخ�
 category: industry-guides
 date: 2026-10-06
 author: selorin-editorial
-heroImage: /images/recycling-bin.jpg
-heroAlt: "حاوية داخلية بفتحات منفصلة للورق والعلب والنفايات"
+heroImage: /images/renew-factory.jpg
+heroAlt: "مجاري هواء وضواغط في غرفة معدات صناعية"
 translationKey: facility-waste-management-plan-guide
 relatedServices: [waste-management, circular-economy, environmental-compliance, environmental-records]
 relatedIndustries: [industrial-manufacturing, construction, healthcare, hospitality, waste-recycling]

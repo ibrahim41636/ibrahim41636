@@ -5,8 +5,8 @@ description: "شهادة مستدام للمباني الخضراء أم LEED؟ 
 category: sustainability
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/sat-riyadh.jpg
-heroAlt: "صورة فضائية لوسط مدينة الرياض"
+heroImage: /images/renew-villa-solar.jpg
+heroAlt: "فيلا على سطحها ألواح شمسية"
 translationKey: green-building-certification-mostadam-leed
 relatedServices: [green-building-advisory, sustainable-buildings, life-cycle-assessment, sustainability-advisory]
 relatedIndustries: [real-estate, construction, hospitality, commercial-facilities]

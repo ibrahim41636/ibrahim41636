@@ -5,8 +5,8 @@ description: "دليل عملي لإعداد أول حصر مؤسسي للانب
 category: esg
 date: 2026-09-01
 author: selorin-editorial
-heroImage: /images/mill-stacks.jpg
-heroAlt: "منشأة صناعية يتصاعد البخار والانبعاثات من مداخنها"
+heroImage: /images/power-plant.jpg
+heroAlt: "مداخن محطة توليد طاقة وسلالمها تحت سماء صافية"
 translationKey: ghg-inventory-scope-1-2-3
 relatedServices: [ghg-carbon-accounting, esg-advisory, net-zero-advisory]
 relatedIndustries: [industrial-manufacturing, energy, oil-gas, real-estate, logistics-warehousing, food-beverage]

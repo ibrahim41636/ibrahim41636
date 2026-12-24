@@ -5,8 +5,8 @@ description: "كيف تبني الشركة خطة الحياد الصفري في
 category: sustainability
 date: 2026-11-08
 author: selorin-editorial
-heroImage: /images/solar-panels.jpg
-heroAlt: "ألواح كهروضوئية تحت سماء زرقاء"
+heroImage: /images/wind-farm.jpg
+heroAlt: "توربينات رياح في حقول خضراء"
 translationKey: net-zero-roadmap-saudi-companies
 relatedServices: [net-zero-advisory, ghg-carbon-accounting, esg-advisory, renewable-energy-feasibility]
 relatedIndustries: [industrial-manufacturing, energy, real-estate, logistics-warehousing]

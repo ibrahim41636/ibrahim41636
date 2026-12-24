@@ -4,8 +4,8 @@ description: "متطلبات تقارير الرصد الذاتي للمنشآت
 category: environmental-compliance
 date: 2026-10-25
 author: selorin-editorial
-heroImage: /images/weather-station.jpg
-heroAlt: "محطة طقس آلية بلوح شمسي وحساسات للرياح"
+heroImage: /images/monitoring-station.jpg
+heroAlt: "محطة رصد بيئي وأحوال جوية في أرض مفتوحة"
 translationKey: self-monitoring-reports-saudi-arabia
 relatedServices: [environmental-monitoring, air-quality-monitoring, water-quality-monitoring, environmental-compliance]
 relatedIndustries: [industrial-manufacturing, oil-gas, waste-recycling]

@@ -5,8 +5,8 @@ description: "The Saudi air quality regulation for facilities: emission standard
 category: regulatory-updates
 date: 2026-11-29
 author: selorin-editorial
-heroImage: /images/power-station-stacks.jpg
-heroAlt: "Power station chimneys beside a body of water"
+heroImage: /images/power-plant.jpg
+heroAlt: "Power plant exhaust stacks and access stairways under a clear sky"
 translationKey: air-quality-regulation-stationary-sources-saudi-arabia
 relatedServices: [stack-emission-monitoring, air-quality-monitoring, environmental-monitoring, environmental-permitting, dust-monitoring]
 relatedIndustries: [industrial-manufacturing, energy, oil-gas, mining-quarrying]

@@ -5,8 +5,8 @@ description: "What a facility waste management plan should cover: inventory, cla
 category: industry-guides
 date: 2026-10-06
 author: selorin-editorial
-heroImage: /images/recycling-bin.jpg
-heroAlt: "Indoor bin with separate openings for paper, cans and waste"
+heroImage: /images/renew-factory.jpg
+heroAlt: "Ducts and compressors in an industrial plant room"
 translationKey: facility-waste-management-plan-guide
 relatedServices: [waste-management, circular-economy, environmental-compliance, environmental-records]
 relatedIndustries: [industrial-manufacturing, construction, healthcare, hospitality, waste-recycling]

@@ -5,8 +5,8 @@ description: "دليل اللوائح التنفيذية لنظام البيئة
 category: regulatory-updates
 date: 2026-10-28
 author: selorin-editorial
-heroImage: /images/sat-jeddah.jpg
-heroAlt: "صورة فضائية لمدينة جدة وبحيراتها على البحر الأحمر"
+heroImage: /images/wind-hills.jpg
+heroAlt: "توربينات رياح على تلال خضراء"
 translationKey: ncec-environmental-regulations-guide
 relatedServices: [environmental-permitting, environmental-compliance, environmental-audits, air-quality-monitoring, noise-monitoring, water-quality-monitoring]
 relatedIndustries: [industrial-manufacturing, construction, oil-gas, energy]

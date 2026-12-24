@@ -4,8 +4,8 @@ description: "دليل إعداد خطة إدارة مخلفات البناء و
 category: environmental-compliance
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/waste-pile.jpg
-heroAlt: "كومة من الأخشاب ومواد البناء المرمية في مردم"
+heroImage: /images/open-pit-mine.jpg
+heroAlt: "منجم مفتوح تعمل فيه شاحنات النقل ومعدات الحفر"
 translationKey: construction-demolition-waste-management-plan
 relatedServices: [waste-management, circular-economy, environmental-management-plans, environmental-compliance]
 relatedIndustries: [construction, real-estate, infrastructure]

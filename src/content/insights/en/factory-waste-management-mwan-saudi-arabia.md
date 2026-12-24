@@ -5,8 +5,8 @@ description: "Factory waste management in Saudi Arabia: MWAN's role, classifying
 category: industry-guides
 date: 2026-11-01
 author: selorin-editorial
-heroImage: /images/sat-yanbu.jpg
-heroAlt: "Satellite view of the industrial coast at Yanbu, with storage tanks and jetties"
+heroImage: /images/refinery.jpg
+heroAlt: "Process columns of an industrial plant at dusk"
 translationKey: factory-waste-management-mwan-saudi-arabia
 relatedServices: [waste-management, circular-economy, environmental-records, environmental-audits]
 relatedIndustries: [industrial-manufacturing, oil-gas, waste-recycling]

@@ -5,8 +5,8 @@ description: "شرح اللائحة التنفيذية لحماية الأوسا
 category: regulatory-updates
 date: 2026-12-13
 author: selorin-editorial
-heroImage: /images/sat-wajh-coast.jpg
-heroAlt: "صورة فضائية لساحل البحر الأحمر وشعابه المرجانية قرب الوجه"
+heroImage: /images/offshore-wind.jpg
+heroAlt: "توربينات رياح بحرية فوق مياه فيروزية"
 translationKey: aquatic-media-pollution-regulation-saudi-arabia
 relatedServices: [water-quality-monitoring, desalination-brine-discharge, marine-monitoring, environmental-permitting, environmental-records]
 relatedIndustries: [industrial-manufacturing, food-beverage, oil-gas, energy, infrastructure]

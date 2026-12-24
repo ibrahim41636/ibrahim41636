@@ -5,8 +5,8 @@ description: "A practical guide to a first corporate GHG inventory under the GHG
 category: esg
 date: 2026-09-01
 author: selorin-editorial
-heroImage: /images/mill-stacks.jpg
-heroAlt: "Industrial plant releasing steam and emissions from several stacks"
+heroImage: /images/power-plant.jpg
+heroAlt: "Power plant exhaust stacks and access stairways under a clear sky"
 translationKey: ghg-inventory-scope-1-2-3
 relatedServices: [ghg-carbon-accounting, esg-advisory, net-zero-advisory]
 relatedIndustries: [industrial-manufacturing, energy, oil-gas, real-estate, logistics-warehousing, food-beverage]

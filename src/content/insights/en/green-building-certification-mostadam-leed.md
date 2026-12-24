@@ -5,8 +5,8 @@ description: "Mostadam vs LEED for Saudi projects: how each green building ratin
 category: sustainability
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/sat-riyadh.jpg
-heroAlt: "Satellite view of central Riyadh"
+heroImage: /images/renew-villa-solar.jpg
+heroAlt: "Villa with solar panels on its roof"
 translationKey: green-building-certification-mostadam-leed
 relatedServices: [green-building-advisory, sustainable-buildings, life-cycle-assessment, sustainability-advisory]
 relatedIndustries: [real-estate, construction, hospitality, commercial-facilities]

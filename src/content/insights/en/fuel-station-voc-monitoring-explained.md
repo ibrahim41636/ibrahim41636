@@ -4,8 +4,8 @@ description: "Why VOC monitoring at fuel stations matters, how PID sensors work,
 category: technical-articles
 date: 2026-09-15
 author: selorin-editorial
-heroImage: /images/fuel-pumps.jpg
-heroAlt: "Fuel pumps at a filling station"
+heroImage: /images/refinery.jpg
+heroAlt: "Process columns of an industrial plant at dusk"
 translationKey: fuel-station-voc-monitoring-explained
 relatedServices: [fuel-station-voc-monitoring, air-quality-monitoring]
 relatedIndustries: [oil-gas, energy, commercial-facilities, logistics-warehousing]

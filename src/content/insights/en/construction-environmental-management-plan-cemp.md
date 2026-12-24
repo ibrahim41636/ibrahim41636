@@ -5,8 +5,8 @@ description: "A practical guide to the construction environmental management pla
 category: environmental-compliance
 date: 2026-11-15
 author: selorin-editorial
-heroImage: /images/sat-wadi-hanifah.jpg
-heroAlt: "Satellite view of Wadi Hanifah in western Riyadh"
+heroImage: /images/dust-station-site.jpg
+heroAlt: "The Selorin station with its solar panel at a construction site boundary (illustrative image)"
 translationKey: construction-environmental-management-plan-cemp
 relatedServices: [environmental-management-plans, dust-monitoring, noise-monitoring, environmental-audits]
 relatedIndustries: [construction, real-estate, infrastructure]

@@ -4,8 +4,8 @@ description: "شرح مراحل تقييم الأثر البيئي في المم
 category: regulatory-updates
 date: 2026-09-08
 author: selorin-editorial
-heroImage: /images/sat-ahsa-oasis.jpg
-heroAlt: "صورة فضائية لبساتين النخيل في واحة الأحساء"
+heroImage: /images/hero-fields.jpg
+heroAlt: "حقول زراعية من الأعلى"
 translationKey: how-environmental-impact-assessment-works
 relatedServices: [environmental-impact-assessment, environmental-management-plans, environmental-permitting]
 relatedIndustries: [infrastructure, real-estate, industrial-manufacturing, energy, mining-quarrying, construction]

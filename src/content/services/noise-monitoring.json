@@ -6,7 +6,7 @@
   "related": ["environmental-monitoring", "environmental-impact-assessment", "environmental-management-plans", "environmental-compliance"],
   "en": {
     "name": "Noise Monitoring",
-    "seoTitle": "Noise & Vibration Monitoring in Saudi Arabia | Selorin",
+    "seoTitle": "Noise Survey & Vibration Monitoring in Saudi Arabia | Selorin",
     "metaDescription": "Environmental noise and vibration monitoring in Saudi Arabia: baseline surveys, construction and boundary noise, continuous terminals and mitigation advice.",
     "valueProp": "Noise and vibration measurement that shows clearly how your site affects its neighbours and workforce, and what to do about it.",
     "cardDescription": "Baseline, construction, boundary and occupational noise surveys, continuous noise monitoring terminals and vibration measurement, with reports and practical mitigation recommendations.",
@@ -60,14 +60,16 @@
       { "q": "How long should a noise survey last?", "a": "It depends on the purpose. A baseline survey usually needs measurements covering representative day and night periods, and sometimes weekdays and weekends. Construction and operational monitoring may continue for the duration of the activity. Short attended measurements can identify sources, while continuous terminals capture variation over time. We propose a duration that fits your permit, project specification and the variability of noise at the site." },
       { "q": "Do you monitor vibration as well as noise?", "a": "Yes. Construction activities such as piling, compaction, demolition and blasting can cause ground-borne vibration affecting nearby buildings, sensitive equipment or occupants. We measure vibration at agreed locations, set trigger levels where required and report results together with noise data, so project teams can manage both impacts with one monitoring arrangement." },
       { "q": "How can continuous noise monitoring help with complaints?", "a": "Continuous terminals record noise levels throughout the day and night, and can send alerts and capture short audio recordings when levels rise. When a complaint is received, the data shows what levels occurred at the relevant time and, often, what caused them. This allows a factual response and helps distinguish site noise from other sources such as traffic or neighbouring activities." },
-      { "q": "What kind of mitigation do you recommend?", "a": "Recommendations depend on the source and the receptor. They may include rescheduling noisy activities, selecting quieter equipment, maintaining silencers, relocating plant, installing enclosures or acoustic barriers, and adjusting operating procedures. We prioritise measures by expected effect and practicality, so your team can decide where to act first." }
+      { "q": "What kind of mitigation do you recommend?", "a": "Recommendations depend on the source and the receptor. They may include rescheduling noisy activities, selecting quieter equipment, maintaining silencers, relocating plant, installing enclosures or acoustic barriers, and adjusting operating procedures. We prioritise measures by expected effect and practicality, so your team can decide where to act first." },
+      { "q": "How is a noise survey carried out at a facility or construction site?", "a": "Calibrated sound level meters are used at the site boundary, at the nearest sensitive receptors or in the workplace, during periods that represent real operation, including night time where relevant. Results are compared with the applicable limits and the main sources and ways to reduce them are identified." }
     ]
   },
   "ar": {
     "name": "رصد الضوضاء",
-    "seoTitle": "رصد الضوضاء والاهتزازات في السعودية | سيلورين",
-    "metaDescription": "رصد الضوضاء والاهتزازات البيئية في المملكة: مسوحات مرجعية، وضوضاء الإنشاء وحدود المواقع، ومحطات رصد مستمرة، وتوصيات عملية للحد من الضوضاء وآثارها.",
-    "valueProp": "قياس للضوضاء والاهتزازات يوضح أثر موقعكم على الجوار والعاملين، ويحدد الإجراءات العملية اللازمة.",
+    "h1": "قياس الضوضاء والاهتزازات للمنشآت ومواقع الإنشاء",
+    "seoTitle": "قياس الضوضاء والاهتزازات في السعودية | سيلورين",
+    "metaDescription": "قياس الضوضاء والاهتزازات للمنشآت ومواقع الإنشاء في السعودية: مسوحات مرجعية، وحدود المواقع، ومحطات رصد مستمرة، وتوصيات عملية للتخفيف.",
+    "valueProp": "قياس الضوضاء والاهتزازات يوضح أثر موقعكم على الجوار والعاملين، ويحدد الإجراءات العملية اللازمة.",
     "cardDescription": "مسوحات الضوضاء المرجعية وضوضاء الإنشاء وحدود الموقع وبيئة العمل، ومحطات رصد مستمرة، وقياس الاهتزازات، مع تقارير وتوصيات عملية للتخفيف.",
     "keyBenefit": "شكاوى ضوضاء أقل وأدلة واضحة للجهات المختصة",
     "definition": "رصد الضوضاء هو قياس مستويات الصوت، والاهتزازات المنقولة عبر الأرض عند الحاجة، على حدود الموقع أو عند المستقبِلات الحساسة القريبة أو في بيئة العمل، لتقييم الآثار والتحقق من الالتزام بالحدود المعمول بها. ويعتمد على أجهزة قياس مستوى الصوت المعايرة أو محطات الرصد المستمر، ويعرض مؤشرات مثل المستوى المكافئ المستمر (LAeq) والمستويات القصوى والتركيب الترددي.",
@@ -119,7 +121,8 @@
       { "q": "كم يستغرق مسح الضوضاء؟", "a": "يعتمد ذلك على الغرض منه. فالمسح المرجعي يحتاج عادةً إلى قياسات تغطي فترات نهارية وليلية ممثلة، وأحيانًا أيام العمل وعطلة نهاية الأسبوع. وقد يستمر رصد الإنشاء والتشغيل طوال مدة النشاط. وتساعد القياسات القصيرة بحضور فني على تحديد المصادر، بينما تلتقط المحطات المستمرة التغيرات عبر الزمن. ونقترح مدة تناسب تصريحكم ومواصفات مشروعكم ومدى تباين الضوضاء في الموقع." },
       { "q": "هل ترصدون الاهتزازات إلى جانب الضوضاء؟", "a": "نعم. فأنشطة الإنشاء مثل دق الركائز والدمك والهدم والتفجير قد تُحدث اهتزازات منقولة عبر الأرض تؤثر في المباني المجاورة أو الأجهزة الحساسة أو شاغلي المباني. ونقيس الاهتزازات في مواقع متفق عليها، ونحدد قيم التنبيه عند الحاجة، ونعرض النتائج مع بيانات الضوضاء، ليتمكن فريق المشروع من إدارة الأثرين ضمن ترتيب رصد واحد." },
       { "q": "كيف يساعد الرصد المستمر للضوضاء في التعامل مع الشكاوى؟", "a": "تسجل المحطات المستمرة مستويات الضوضاء على مدار النهار والليل، ويمكنها إرسال التنبيهات والتقاط تسجيلات صوتية قصيرة عند ارتفاع المستويات. وعند ورود شكوى، تُظهر البيانات المستويات التي سُجلت في التوقيت المعني، وغالبًا مسبباتها. ويتيح ذلك ردًا مبنيًا على الوقائع، ويساعد على تمييز ضوضاء الموقع عن المصادر الأخرى كحركة المرور أو أنشطة الجوار." },
-      { "q": "ما نوع إجراءات التخفيف التي توصون بها؟", "a": "تعتمد التوصيات على المصدر والمستقبِل. وقد تشمل إعادة جدولة الأنشطة عالية الضوضاء، واختيار معدات أهدأ، وصيانة كواتم الصوت، ونقل المعدات، وتركيب حاويات عازلة أو حواجز صوتية، وتعديل إجراءات التشغيل. ونرتب الإجراءات حسب أثرها المتوقع وسهولة تطبيقها، ليقرر فريقكم من أين يبدأ." }
+      { "q": "ما نوع إجراءات التخفيف التي توصون بها؟", "a": "تعتمد التوصيات على المصدر والمستقبِل. وقد تشمل إعادة جدولة الأنشطة عالية الضوضاء، واختيار معدات أهدأ، وصيانة كواتم الصوت، ونقل المعدات، وتركيب حاويات عازلة أو حواجز صوتية، وتعديل إجراءات التشغيل. ونرتب الإجراءات حسب أثرها المتوقع وسهولة تطبيقها، ليقرر فريقكم من أين يبدأ." },
+      { "q": "كيف يتم قياس الضوضاء في المنشآت ومواقع الإنشاء؟", "a": "بأجهزة قياس مستوى الصوت المعايرة عند حدود الموقع وأقرب المستقبِلات الحساسة أو في بيئة العمل، في أوقات تمثل التشغيل الفعلي نهارًا وليلًا عند الحاجة. ثم تُقارن النتائج بالحدود المعمول بها، وتُحدد مصادر الضوضاء الرئيسة وإجراءات خفضها." }
     ]
   }
 }

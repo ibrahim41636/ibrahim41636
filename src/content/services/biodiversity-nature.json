@@ -61,11 +61,13 @@
       { "q": "Why do wind farms need bird and bat studies?", "a": "Turbines can cause collisions and disturbance, particularly for large soaring birds and for bats. Studies identify flight activity, heights and routes, especially during migration, and estimate collision risk. The results inform turbine layout and, during operation, can support measures such as carcass monitoring or shutting down turbines when risk is high." },
       { "q": "What is the mitigation hierarchy?", "a": "It is the order in which impacts on biodiversity are managed: first avoid impacts, for example through layout or timing; then minimise those that cannot be avoided; then restore affected areas; and only as a last step offset residual impacts elsewhere. Applying it in this order usually gives better outcomes at lower cost than relying on offsets." },
       { "q": "What is TNFD?", "a": "The Taskforce on Nature-related Financial Disclosures (TNFD) provides recommendations for companies to assess and report their dependencies and impacts on nature and the related risks and opportunities, with a structure similar to climate disclosures. We help companies apply it proportionately, starting with their most significant locations and activities." },
-      { "q": "Can landscaping really support biodiversity?", "a": "Yes, when it uses native, drought tolerant plants, provides varied structure such as shrubs, trees and open ground, and avoids invasive species. Such landscaping usually needs less irrigation and maintenance and gives local birds and insects food and shelter, which supports both sustainability goals and green building credits." }
+      { "q": "Can landscaping really support biodiversity?", "a": "Yes, when it uses native, drought tolerant plants, provides varied structure such as shrubs, trees and open ground, and avoids invasive species. Such landscaping usually needs less irrigation and maintenance and gives local birds and insects food and shelter, which supports both sustainability goals and green building credits." },
+      { "q": "When does a project need a biodiversity assessment?", "a": "When it sits near sensitive habitats, coasts, wadis or protected areas, when the impact assessment or a lender asks for it, and for large wind and solar projects. Surveys are planned around the seasons so that results reflect the species actually present." }
     ]
   },
   "ar": {
     "name": "تقييم التنوع الأحيائي والطبيعة",
+    "h1": "تقييم التنوع الأحيائي للمشاريع",
     "seoTitle": "تقييم التنوع الأحيائي في السعودية | سيلورين",
     "metaDescription": "تقييم التنوع الأحيائي في المملكة: مسوحات الموائل والأنواع، ودراسات الطيور والخفافيش لمشاريع الرياح والطاقة الشمسية، وخطط الإدارة والإفصاح عن الطبيعة.",
     "valueProp": "نمسح الموائل والأنواع حول مشروعكم، ونحوّل النتائج إلى إجراءات وخطط وإفصاحات عملية تحمي الطبيعة وموافقاتكم.",
@@ -121,7 +123,8 @@
       { "q": "لماذا تحتاج مزارع الرياح إلى دراسات للطيور والخفافيش؟", "a": "قد تسبب التوربينات اصطداماً وإزعاجاً، خاصة للطيور الحوامة الكبيرة والخفافيش. وتحدد الدراسات نشاط الطيران وارتفاعاته ومساراته، خاصة أثناء الهجرة، وتقدّر خطر الاصطدام. وتوجّه النتائج مواقع التوربينات، ويمكن أن تدعم أثناء التشغيل إجراءات مثل رصد النفوق أو إيقاف التوربينات حين يرتفع الخطر." },
       { "q": "ما تسلسل التخفيف؟", "a": "هو الترتيب الذي تُدار به الآثار على التنوع الأحيائي: أولاً تجنب الآثار عبر التخطيط أو التوقيت مثلاً، ثم تقليل ما لا يمكن تجنبه، ثم إصلاح المناطق المتأثرة، وأخيراً تعويض الآثار المتبقية في مكان آخر. وتطبيقه بهذا الترتيب يحقق عادةً نتائج أفضل بتكلفة أقل من الاعتماد على التعويض." },
       { "q": "ما TNFD؟", "a": "فريق عمل الإفصاحات المالية المتعلقة بالطبيعة (TNFD) يقدم توصيات للشركات لتقييم اعتمادها على الطبيعة وأثرها فيها والمخاطر والفرص المرتبطة بها والإفصاح عنها، بهيكل مشابه للإفصاحات المناخية. ونساعد الشركات على تطبيقه بطريقة متناسبة، بدءاً بأهم مواقعها وأنشطتها." },
-      { "q": "هل يدعم التشجير التنوع الأحيائي فعلاً؟", "a": "نعم، حين يستخدم نباتات محلية متحملة للجفاف، ويوفر بنية متنوعة من شجيرات وأشجار ومساحات مفتوحة، ويتجنب الأنواع الغازية. ويحتاج هذا التشجير عادةً إلى ري وصيانة أقل، ويوفر للطيور والحشرات المحلية الغذاء والمأوى، بما يدعم أهداف الاستدامة ونقاط المباني الخضراء معاً." }
+      { "q": "هل يدعم التشجير التنوع الأحيائي فعلاً؟", "a": "نعم، حين يستخدم نباتات محلية متحملة للجفاف، ويوفر بنية متنوعة من شجيرات وأشجار ومساحات مفتوحة، ويتجنب الأنواع الغازية. ويحتاج هذا التشجير عادةً إلى ري وصيانة أقل، ويوفر للطيور والحشرات المحلية الغذاء والمأوى، بما يدعم أهداف الاستدامة ونقاط المباني الخضراء معاً." },
+      { "q": "متى يحتاج المشروع إلى تقييم التنوع الأحيائي؟", "a": "حين يقع المشروع قرب موائل حساسة أو سواحل أو أودية أو مناطق محمية، أو حين تطلبه دراسة تقييم الأثر البيئي أو جهة التمويل، وفي مشاريع الرياح والطاقة الشمسية الكبيرة. ويُخطط للمسوحات بحسب المواسم حتى تعكس النتائج الأنواع الموجودة فعلًا." }
     ]
   }
 }

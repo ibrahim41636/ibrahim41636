@@ -59,11 +59,13 @@
       { "q": "What do we need to prepare?", "a": "Safe access to the sampling location, suitable sampling ports, a power supply and a stable, representative operating condition during the tests. We survey the site in advance and tell you if ports or platforms need to be added. Your operations team also records process data during each run so results can be interpreted correctly." },
       { "q": "What is isokinetic sampling?", "a": "Isokinetic sampling means drawing gas into the sampling nozzle at the same velocity as the gas flowing in the stack. If the speeds differ, larger particles are over or under sampled and the particulate result is wrong. Correct isokinetic sampling, with flow measured across the stack, is essential for credible dust emission results." },
       { "q": "Can you test generators and boilers in commercial buildings?", "a": "Yes. Standby generators, boilers and other combustion units in hospitals, malls, hotels and data centres can be subject to permit conditions too. Testing is planned around the building's operations, often during scheduled generator runs, to avoid disruption." },
-      { "q": "What if results exceed the limits?", "a": "We first check the measurement and the operating conditions to confirm the result. If the exceedance is real, we help identify the cause, such as combustion tuning, fuel quality or abatement performance, recommend corrective actions and plan a retest. Documenting the cause and the corrective action also prepares you for any questions from the authority." }
+      { "q": "What if results exceed the limits?", "a": "We first check the measurement and the operating conditions to confirm the result. If the exceedance is real, we help identify the cause, such as combustion tuning, fuel quality or abatement performance, recommend corrective actions and plan a retest. Documenting the cause and the corrective action also prepares you for any questions from the authority." },
+      { "q": "How are stack emissions measured?", "a": "The sources and permit conditions are reviewed and sampling ports and safe access are confirmed. Gas velocity, temperature and moisture are then measured, particulate samples are taken isokinetically and gases are analysed with calibrated instruments. The report compares the results with the applicable limits." }
     ]
   },
   "ar": {
     "name": "قياس انبعاثات المداخن",
+    "h1": "قياس انبعاثات المداخن للمصانع والمنشآت",
     "seoTitle": "قياس انبعاثات المداخن في السعودية | سيلورين",
     "metaDescription": "قياس انبعاثات المداخن في المملكة للغلايات والأفران والمولدات والمحارق: عينات الجسيمات متساوية السرعة، وتحليل الغازات، وتقارير الامتثال للتصريح.",
     "valueProp": "نقيس ما يخرج من مداخنكم بدقة وأمان، ونقدّمه بالصيغة التي يتوقعها تصريحكم والجهات المختصة.",
@@ -117,7 +119,8 @@
       { "q": "ماذا نحتاج أن نجهّز؟", "a": "وصولاً آمناً إلى موقع أخذ العينات، وفتحات مناسبة له، ومصدر كهرباء، وحالة تشغيل مستقرة وممثلة أثناء القياس. نعاين الموقع مسبقاً ونبلغكم إن لزمت إضافة فتحات أو منصات، ويسجل فريق التشغيل لديكم بيانات العملية خلال كل جولة لتفسير النتائج بشكل صحيح." },
       { "q": "ما أخذ العينات بسرعة متساوية؟", "a": "يعني سحب الغاز إلى فوهة أخذ العينات بالسرعة نفسها التي يتدفق بها الغاز في المدخنة. فإن اختلفت السرعة أُخذت الجسيمات الكبيرة بأكثر أو أقل من حقيقتها وأصبحت نتيجة الجسيمات خاطئة. وأخذ العينات الصحيح بسرعة متساوية، مع قياس التدفق عبر مقطع المدخنة، أساسي لنتائج غبار موثوقة." },
       { "q": "هل تقيسون المولدات والغلايات في المباني التجارية؟", "a": "نعم. قد تخضع المولدات الاحتياطية والغلايات ووحدات الاحتراق الأخرى في المستشفيات والمراكز التجارية والفنادق ومراكز البيانات لاشتراطات التصاريح أيضاً. ونخطط القياس حول تشغيل المبنى، وغالباً أثناء التشغيل المجدول للمولدات، لتجنب أي تعطيل." },
-      { "q": "ماذا لو تجاوزت النتائج الحدود؟", "a": "نتحقق أولاً من القياس وظروف التشغيل لتأكيد النتيجة. فإن كان التجاوز حقيقياً ساعدناكم على تحديد السبب، كضبط الاحتراق أو جودة الوقود أو أداء معدات المعالجة، وأوصينا بالإجراءات التصحيحية وخططنا لإعادة القياس. كما يهيئكم توثيق السبب والإجراء التصحيحي لأي استفسار من الجهة المختصة." }
+      { "q": "ماذا لو تجاوزت النتائج الحدود؟", "a": "نتحقق أولاً من القياس وظروف التشغيل لتأكيد النتيجة. فإن كان التجاوز حقيقياً ساعدناكم على تحديد السبب، كضبط الاحتراق أو جودة الوقود أو أداء معدات المعالجة، وأوصينا بالإجراءات التصحيحية وخططنا لإعادة القياس. كما يهيئكم توثيق السبب والإجراء التصحيحي لأي استفسار من الجهة المختصة." },
+      { "q": "كيف يتم قياس انبعاثات المداخن؟", "a": "نبدأ بمراجعة مصادر الانبعاث واشتراطات التصريح والتأكد من فتحات القياس ومنصة الوصول الآمن، ثم تُقاس سرعة الغاز ودرجة حرارته ورطوبته، وتؤخذ عينات الجسيمات بسرعة متساوية، وتُحلل الغازات بأجهزة معايرة. وتُعرض النتائج في تقرير يقارنها بالحدود المعمول بها." }
     ]
   }
 }

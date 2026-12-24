@@ -139,11 +139,16 @@
       {
         "q": "Do you maintain the chargers after installation?",
         "a": "Yes. We offer preventive maintenance, fault response and usage reporting, and plan additional chargers as demand grows."
+      },
+      {
+        "q": "How is an EV charger installed in a building or compound?",
+        "a": "Available electrical capacity, the expected number of vehicles and parking locations are checked, then AC or DC chargers and load management are selected, regulatory and safety requirements are met, and the chargers are installed, tested and commissioned with a plan for maintenance and growth."
       }
     ]
   },
   "ar": {
     "name": "محطات شحن السيارات الكهربائية",
+    "h1": "تركيب شواحن ومحطات شحن السيارات الكهربائية",
     "seoTitle": "شواحن ومحطات شحن السيارات الكهربائية في السعودية | سيلورين",
     "metaDescription": "محطات شحن السيارات الكهربائية في السعودية للكمباوندات والمباني والفنادق وأساطيل المركبات: دراسة الأحمال واختيار الشواحن والربط بالطاقة الشمسية والتركيب.",
     "valueProp": "شحن للسيارات الكهربائية يناسب القدرة الكهربائية لموقعك ومستخدميك ونموك المستقبلي، مع إمكانية تشغيله بالطاقة الشمسية.",
@@ -264,6 +269,10 @@
       {
         "q": "هل تصونون الشواحن بعد التركيب؟",
         "a": "نعم. نقدم الصيانة الوقائية والاستجابة للأعطال وتقارير الاستخدام، ونخطط لشواحن إضافية مع نمو الطلب."
+      },
+      {
+        "q": "كيف يتم تركيب شاحن سيارة كهربائية في مبنى أو كمباوند؟",
+        "a": "تُفحص القدرة الكهربائية المتاحة وعدد المركبات المتوقع ومواقع المواقف، ثم تُختار شواحن AC أو DC وإدارة الأحمال المناسبة، وتُستكمل المتطلبات النظامية ومتطلبات السلامة، ثم تُركب الشواحن وتُختبر وتُشغل مع خطة للصيانة والتوسع."
       }
     ]
   }

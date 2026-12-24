@@ -60,11 +60,13 @@
       { "q": "Do we need climate risk analysis if we are not listed?", "a": "Not always for disclosure, but often for decisions. Lenders, insurers, investors and large customers increasingly ask about climate exposure, and assets built today will operate through decades of changing conditions. A proportionate assessment helps avoid costly surprises and strengthens discussions with funders and insurers." },
       { "q": "Which climate hazards matter most in Saudi Arabia?", "a": "It depends on location and activity, but extreme heat, water stress, dust storms and flash flooding are common concerns, and coastal sites must also consider sea level rise and storm surge. Heat affects worker safety, cooling loads and equipment performance, while flash floods can damage infrastructure and cut access. Screening identifies which hazards matter for each site." },
       { "q": "Which climate scenarios do you use?", "a": "We use recognised scenario families, typically including a lower emissions pathway and a higher emissions pathway for physical risks, and policy scenarios for transition risks. The choice depends on the purpose and on any framework requirements. We explain the assumptions and limitations so the results are used appropriately." },
-      { "q": "How does this connect with our net zero plan?", "a": "Transition risks and opportunities depend on your emissions profile and decarbonisation plans. We use your greenhouse gas inventory and net zero pathway to assess exposure to carbon costs, technology change and market shifts, so that climate risk, emissions and strategy are reported consistently." }
+      { "q": "How does this connect with our net zero plan?", "a": "Transition risks and opportunities depend on your emissions profile and decarbonisation plans. We use your greenhouse gas inventory and net zero pathway to assess exposure to carbon costs, technology change and market shifts, so that climate risk, emissions and strategy are reported consistently." },
+      { "q": "How are climate risks assessed for a facility?", "a": "Assets, operations and supply chains are mapped, then physical risks such as heat, floods, dust and water scarcity and transition risks such as changes in regulation and markets are examined under climate scenarios. They are ranked by likelihood and impact, with adaptation actions and owners." }
     ]
   },
   "ar": {
     "name": "تقييم المخاطر المناخية والتكيّف",
+    "h1": "تقييم المخاطر المناخية للمنشآت والتكيّف معها",
     "seoTitle": "تقييم المخاطر المناخية في السعودية | سيلورين",
     "metaDescription": "تقييم المخاطر المناخية والتكيّف في المملكة: الحرارة الشديدة والسيول والعواصف الترابية وشح المياه والمخاطر الساحلية، والسيناريوهات والإفصاح وفق IFRS S2.",
     "valueProp": "نوضح كيف قد تؤثر الحرارة والسيول والعواصف الترابية وشح المياه في أصولكم وعملياتكم، وماذا تفعلون حيالها، بلغة يفهمها المستثمرون.",
@@ -119,7 +121,8 @@
       { "q": "هل نحتاج إلى تحليل المخاطر المناخية إن لم نكن شركة مدرجة؟", "a": "ليس دائماً لأجل الإفصاح، لكن كثيراً لأجل القرار. فالممولون وشركات التأمين والمستثمرون وكبار العملاء يسألون بشكل متزايد عن التعرض المناخي، والأصول التي تُبنى اليوم ستعمل عقوداً في ظروف متغيرة. والتقييم المتناسب يساعد على تجنب مفاجآت مكلفة ويقوّي النقاش مع الممولين وشركات التأمين." },
       { "q": "ما أهم المخاطر المناخية في المملكة؟", "a": "يعتمد ذلك على الموقع والنشاط، لكن الحرارة الشديدة وشح المياه والعواصف الترابية والسيول المفاجئة مخاوف شائعة، وعلى المواقع الساحلية أن تراعي أيضاً ارتفاع مستوى سطح البحر وعرام العواصف. فالحرارة تؤثر في سلامة العاملين وأحمال التبريد وأداء المعدات، والسيول قد تتلف البنية التحتية وتقطع الوصول. ويحدد الفرز أي المخاطر تهم كل موقع." },
       { "q": "ما السيناريوهات المناخية التي تستخدمونها؟", "a": "نستخدم عائلات سيناريوهات معترفاً بها، تشمل عادةً مساراً منخفض الانبعاثات وآخر مرتفع الانبعاثات للمخاطر المادية، وسيناريوهات سياسات للمخاطر الانتقالية. ويعتمد الاختيار على الغرض وأي متطلبات للأطر، ونوضح الافتراضات والقيود لتُستخدم النتائج بشكل مناسب." },
-      { "q": "كيف يرتبط ذلك بخطة الحياد الصفري؟", "a": "تعتمد المخاطر والفرص الانتقالية على ملف انبعاثاتكم وخطط خفضها. ونستخدم حصر غازات الاحتباس الحراري ومسار الحياد الصفري لديكم لتقييم التعرض لتكاليف الكربون وتغير التقنيات وتحولات السوق، لتُعرض المخاطر المناخية والانبعاثات والاستراتيجية بشكل متسق." }
+      { "q": "كيف يرتبط ذلك بخطة الحياد الصفري؟", "a": "تعتمد المخاطر والفرص الانتقالية على ملف انبعاثاتكم وخطط خفضها. ونستخدم حصر غازات الاحتباس الحراري ومسار الحياد الصفري لديكم لتقييم التعرض لتكاليف الكربون وتغير التقنيات وتحولات السوق، لتُعرض المخاطر المناخية والانبعاثات والاستراتيجية بشكل متسق." },
+      { "q": "كيف يتم تقييم المخاطر المناخية لمنشأة؟", "a": "تُحصر الأصول والعمليات وسلاسل الإمداد، ثم تُفحص المخاطر المادية مثل الحرارة والسيول والغبار وشح المياه، والمخاطر الانتقالية مثل تغير الأنظمة والأسواق، ضمن سيناريوهات مناخية. وتُرتب حسب الاحتمال والأثر، وتُقترح إجراءات تكيّف ومسؤوليات متابعة." }
     ]
   }
 }

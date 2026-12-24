@@ -6,7 +6,7 @@
   "related": ["esg-advisory", "net-zero-advisory", "circular-economy", "green-building-advisory"],
   "en": {
     "name": "Sustainability Advisory",
-    "seoTitle": "Sustainability Strategy Advisory in Saudi Arabia | Selorin",
+    "seoTitle": "Sustainability Advisory in Saudi Arabia | Selorin",
     "metaDescription": "Sustainability strategy advisory in Saudi Arabia: priorities, policies, targets, KPIs and governance that build sustainability into operations and projects.",
     "valueProp": "A sustainability strategy built around your business priorities, with clear targets, owners and actions that operations and projects can deliver.",
     "cardDescription": "Sustainability strategy, policies, targets and KPIs, governance and roadmap, integrated into day-to-day operations and project delivery.",
@@ -61,14 +61,16 @@
       { "q": "Does a sustainability strategy include net-zero targets?", "a": "A sustainability strategy usually includes climate as one priority alongside topics such as water, waste, procurement and people. Where emissions reduction is a major priority, the detailed work of modelling pathways, costing abatement measures and setting science-based targets is done through net zero advisory, and the results are then brought into the overall strategy. This keeps the strategy balanced while giving climate the technical depth it needs." },
       { "q": "How many targets should a sustainability strategy have?", "a": "Usually fewer than organisations expect. A small number of well-defined targets, each with an owner, a baseline and reliable data, is more useful than a long list that nobody tracks. We typically focus on the priorities with the greatest business and environmental relevance and keep secondary topics under monitoring. The right number depends on your size, sector and how mature your data and management systems are." },
       { "q": "Can the strategy work with our ISO 14001 system?", "a": "Yes, and it usually should. An ISO 14001 environmental management system already provides processes for identifying environmental aspects, setting objectives, assigning responsibilities and reviewing performance. We align the sustainability strategy with these processes so that targets and initiatives are managed through the existing system rather than a parallel one. This reduces duplication and makes progress easier to track and audit." },
-      { "q": "How do you integrate sustainability into projects?", "a": "We translate corporate commitments into practical project requirements: criteria for design reviews, specifications for materials and equipment, contractor obligations on waste, water, energy and site management, and reporting templates. These are added to existing project documents and approval gates, so project teams apply them as part of normal delivery. Where projects pursue Mostadam, LEED or Envision ratings, the requirements are aligned with those systems." }
+      { "q": "How do you integrate sustainability into projects?", "a": "We translate corporate commitments into practical project requirements: criteria for design reviews, specifications for materials and equipment, contractor obligations on waste, water, energy and site management, and reporting templates. These are added to existing project documents and approval gates, so project teams apply them as part of normal delivery. Where projects pursue Mostadam, LEED or Envision ratings, the requirements are aligned with those systems." },
+      { "q": "What does sustainability advisory provide to a company?", "a": "It assesses where the company stands, sets environmental and social priorities linked to the business, turns them into policies, targets, indicators and clear ownership, then helps build them into operations, procurement and projects and track progress." }
     ]
   },
   "ar": {
     "name": "استشارات الاستدامة",
-    "seoTitle": "استشارات استراتيجية الاستدامة في السعودية | سيلورين",
-    "metaDescription": "استشارات استراتيجية الاستدامة في السعودية: أولويات وسياسات ومستهدفات ومؤشرات أداء وحوكمة تدمج الاستدامة في العمليات اليومية وتنفيذ المشاريع.",
-    "valueProp": "استراتيجية استدامة تنطلق من أولويات أعمالكم، بمستهدفات ومسؤوليات وإجراءات واضحة تستطيع فرق العمليات والمشاريع تنفيذها.",
+    "h1": "استشارات الاستدامة للشركات",
+    "seoTitle": "استشارات الاستدامة للشركات في السعودية | سيلورين",
+    "metaDescription": "استشارات الاستدامة للشركات في السعودية: أولويات وسياسات ومستهدفات ومؤشرات أداء وحوكمة تدمج الاستدامة في العمليات اليومية وتنفيذ المشاريع.",
+    "valueProp": "استشارات استدامة تنطلق من أولويات أعمالكم، بمستهدفات ومسؤوليات وإجراءات واضحة تستطيع فرق العمليات والمشاريع تنفيذها.",
     "cardDescription": "استراتيجية الاستدامة وسياساتها ومستهدفاتها ومؤشرات أدائها، مع الحوكمة وخارطة الطريق ودمجها في العمليات اليومية وتنفيذ المشاريع.",
     "keyBenefit": "استدامة مدمجة في طريقة إدارة الأعمال",
     "definition": "استشارات الاستدامة دعم مهني لصياغة استراتيجية الاستدامة في المنشأة وتطبيقها. فهي تحدد الأولويات في الموضوعات البيئية وموضوعات الموارد والموضوعات الاجتماعية، وتترجمها إلى سياسات ومستهدفات ومؤشرات أداء رئيسية، وتضع ترتيبات الحوكمة وتوزع المسؤوليات، وتدمج متطلبات الاستدامة في العمليات والمشتريات والمشاريع، لتصبح الالتزامات جزءًا من الإدارة المعتادة لا مبادرة منفصلة عنها.",
@@ -121,7 +123,8 @@
       { "q": "هل تتضمن استراتيجية الاستدامة مستهدفات الحياد الصفري؟", "a": "تتضمن استراتيجية الاستدامة عادةً المناخ بوصفه أولوية إلى جانب موضوعات مثل المياه والنفايات والمشتريات والموارد البشرية. وحين يكون خفض الانبعاثات أولوية رئيسية، يُنفذ العمل التفصيلي من نمذجة المسارات وتقدير تكاليف إجراءات الخفض ووضع المستهدفات القائمة على العلم ضمن استشارات الحياد الصفري، ثم تُدمج نتائجه في الاستراتيجية الشاملة، فتبقى متوازنة ويحظى المناخ بالعمق الفني اللازم." },
       { "q": "كم مستهدفًا ينبغي أن تتضمن استراتيجية الاستدامة؟", "a": "عادةً أقل مما تتوقعه المنشآت. فعدد محدود من المستهدفات المحددة بوضوح، لكل منها مسؤول وخط أساس وبيانات موثوقة، أنفع من قائمة طويلة لا يتابعها أحد. ونركز عادةً على الأولويات الأوثق صلة بالأعمال والبيئة، ونُبقي الموضوعات الثانوية قيد المتابعة. ويتوقف العدد المناسب على حجم المنشأة وقطاعها ومدى نضج بياناتها وأنظمة إدارتها." },
       { "q": "هل يمكن أن تعمل الاستراتيجية مع نظام ISO 14001 لدينا؟", "a": "نعم، وهذا هو الأصل في الغالب. فنظام الإدارة البيئية وفق ISO 14001 يوفر بالفعل إجراءات لتحديد الجوانب البيئية ووضع الأهداف وإسناد المسؤوليات ومراجعة الأداء. ونواءم استراتيجية الاستدامة مع هذه الإجراءات بحيث تُدار المستهدفات والمبادرات عبر النظام القائم لا عبر نظام موازٍ، مما يقلل الازدواجية ويُيسّر متابعة التقدم وتدقيقه." },
-      { "q": "كيف تدمجون الاستدامة في المشاريع؟", "a": "نترجم الالتزامات المؤسسية إلى متطلبات عملية للمشروع: معايير لمراجعات التصميم، ومواصفات للمواد والمعدات، والتزامات على المقاولين في النفايات والمياه والطاقة وإدارة الموقع، ونماذج لرفع التقارير. وتُضاف هذه المتطلبات إلى وثائق المشروع ومراحل اعتماده القائمة، فتطبقها فرق المشروع ضمن التنفيذ المعتاد. وحين يستهدف المشروع تصنيف مستدام أو LEED أو Envision، نواءم المتطلبات مع تلك الأنظمة." }
+      { "q": "كيف تدمجون الاستدامة في المشاريع؟", "a": "نترجم الالتزامات المؤسسية إلى متطلبات عملية للمشروع: معايير لمراجعات التصميم، ومواصفات للمواد والمعدات، والتزامات على المقاولين في النفايات والمياه والطاقة وإدارة الموقع، ونماذج لرفع التقارير. وتُضاف هذه المتطلبات إلى وثائق المشروع ومراحل اعتماده القائمة، فتطبقها فرق المشروع ضمن التنفيذ المعتاد. وحين يستهدف المشروع تصنيف مستدام أو LEED أو Envision، نواءم المتطلبات مع تلك الأنظمة." },
+      { "q": "ماذا تقدم استشارات الاستدامة للشركات؟", "a": "تقيّم الوضع الحالي، وتحدد الأولويات البيئية والاجتماعية المرتبطة بالأعمال، وتحولها إلى سياسات ومستهدفات ومؤشرات أداء ومسؤوليات واضحة، ثم تساعد على دمجها في العمليات والمشتريات والمشاريع ومتابعة التقدم دوريًا." }
     ]
   }
 }

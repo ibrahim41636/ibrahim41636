@@ -60,11 +60,13 @@
       { "q": "Can oily soil be treated on site?", "a": "Often, yes. Hydrocarbon contaminated soils can frequently be treated by bioremediation in biopiles or landfarms, where moisture, nutrients and aeration are controlled to help natural microbes break down the oil. It requires space, time and monitoring, and its suitability is confirmed by trials. Treated soil may then be reused on site where results allow." },
       { "q": "How do we prove the site is clean?", "a": "Through validation sampling designed before works start. Samples are taken from excavation floors and walls, treated soil and groundwater wells at agreed locations and frequencies, analysed by a qualified laboratory and compared with the agreed targets. The closure report presents this evidence with the record of works so owners, buyers and authorities can rely on it." },
       { "q": "Who carries out the remediation works?", "a": "Remediation works are carried out by specialised contractors with the equipment and licences the method requires, under our design and supervision. We can manage the contractors on your behalf, and we keep validation sampling independent of the contractor so the results give you an objective check." },
-      { "q": "What about groundwater contamination?", "a": "Groundwater is assessed separately because it moves and can affect neighbouring land and wells. Depending on the contaminants and risks, options include removing the source, pumping and treating groundwater, treating it in place, or monitoring natural attenuation over time. We design the monitoring network and report trends until the agreed conditions are met." }
+      { "q": "What about groundwater contamination?", "a": "Groundwater is assessed separately because it moves and can affect neighbouring land and wells. Depending on the contaminants and risks, options include removing the source, pumping and treating groundwater, treating it in place, or monitoring natural attenuation over time. We design the monitoring network and report trends until the agreed conditions are met." },
+      { "q": "What are the steps to remediate contaminated soil?", "a": "Define the type and extent of contamination from the site assessment, compare options such as excavation, bioremediation or soil vapour extraction, design the chosen method and supervise the works, then take verification samples and report that the target level has been reached." }
     ]
   },
   "ar": {
     "name": "معالجة التربة والمياه الجوفية الملوثة",
+    "h1": "معالجة التربة الملوثة والمياه الجوفية",
     "seoTitle": "معالجة التربة والمياه الجوفية الملوثة في السعودية | سيلورين",
     "metaDescription": "معالجة التربة والمياه الجوفية الملوثة في المملكة: تقييم بدائل المعالجة، والتصميم، والإشراف على المقاولين، وعينات التحقق، وتقارير الإغلاق.",
     "valueProp": "نصمم معالجة التربة والمياه الجوفية الملوثة ونشرف عليها، من اختيار الطريقة إلى إثبات صلاحية الموقع للاستخدام.",
@@ -119,7 +121,8 @@
       { "q": "هل يمكن معالجة التربة الزيتية في الموقع؟", "a": "في كثير من الحالات نعم. فالتربة الملوثة بالهيدروكربونات يمكن معالجتها حيوياً في أكوام معالجة أو أحواض فرد، حيث تُضبط الرطوبة والمغذيات والتهوية لمساعدة الكائنات الدقيقة الطبيعية على تفكيك الزيوت. ويتطلب ذلك مساحة ووقتاً ورصداً، وتُؤكد ملاءمته بالتجارب، وقد يُعاد استخدام التربة المعالجة في الموقع إذا سمحت النتائج." },
       { "q": "كيف نثبت أن الموقع أصبح نظيفاً؟", "a": "بعينات تحقق تُصمَّم قبل بدء الأعمال، تؤخذ من قيعان الحفريات وجدرانها والتربة المعالجة وآبار المياه الجوفية في مواقع وبتكرار متفق عليهما، وتُحلل في مختبر مؤهل وتُقارن بالأهداف المتفق عليها. ويعرض تقرير الإغلاق هذه الأدلة مع سجل الأعمال ليعتمد عليها الملاك والمشترون والجهات المختصة." },
       { "q": "من ينفذ أعمال المعالجة؟", "a": "ينفذها مقاولون متخصصون يملكون المعدات والتراخيص التي تتطلبها الطريقة، وفق تصميمنا وتحت إشرافنا. ويمكننا إدارة المقاولين نيابة عنكم، ونُبقي عينات التحقق مستقلة عن المقاول لتمنحكم النتائج فحصاً موضوعياً للأداء." },
-      { "q": "ماذا عن تلوث المياه الجوفية؟", "a": "تُقيَّم المياه الجوفية بشكل منفصل لأنها تتحرك وقد تؤثر في الأراضي والآبار المجاورة. وبحسب الملوثات والمخاطر تشمل البدائل إزالة المصدر، أو ضخ المياه الجوفية ومعالجتها، أو معالجتها في مكانها، أو رصد التخفيف الطبيعي مع الوقت. ونصمم شبكة الرصد ونعرض الاتجاهات حتى تتحقق الشروط المتفق عليها." }
+      { "q": "ماذا عن تلوث المياه الجوفية؟", "a": "تُقيَّم المياه الجوفية بشكل منفصل لأنها تتحرك وقد تؤثر في الأراضي والآبار المجاورة. وبحسب الملوثات والمخاطر تشمل البدائل إزالة المصدر، أو ضخ المياه الجوفية ومعالجتها، أو معالجتها في مكانها، أو رصد التخفيف الطبيعي مع الوقت. ونصمم شبكة الرصد ونعرض الاتجاهات حتى تتحقق الشروط المتفق عليها." },
+      { "q": "ما خطوات معالجة التربة الملوثة؟", "a": "تبدأ بتحديد نوع التلوث وامتداده من تقييم الموقع، ثم مقارنة بدائل المعالجة كالحفر والإزالة أو المعالجة الحيوية أو استخلاص الأبخرة، وتصميم الخيار المناسب والإشراف على تنفيذه، ثم أخذ عينات تحقق وإعداد تقرير يثبت بلوغ المستوى المستهدف." }
     ]
   }
 }

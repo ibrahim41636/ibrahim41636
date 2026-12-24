@@ -60,13 +60,15 @@
       { "q": "Do we always need a Phase II?", "a": "No. If the Phase I finds no credible source of contamination, a Phase II may not be needed, which saves time and cost. It is recommended when the history or inspection points to likely contamination, when a lender or authority requires data, or when the planned land use is sensitive, such as housing or schools." },
       { "q": "Which contaminants are tested?", "a": "Analyses are chosen from the site history. Fuel and oil sites typically need petroleum hydrocarbons and related compounds, workshops and industry may need metals and solvents, and filled ground a broader suite. Testing for everything is costly and rarely necessary, while targeting analyses to likely sources gives clearer answers within the budget." },
       { "q": "How long does an assessment take?", "a": "The duration of a Phase I depends on access to records and to the site. A Phase II depends on site size, drilling access, the number of samples and laboratory turnaround. We set out the programme in the proposal and let you know if fieldwork or results change it." },
-      { "q": "What happens if contamination is found?", "a": "The report explains whether the contamination poses a risk for the intended use and what options exist: further delineation, management in place or remediation. Because the investigation already maps the contamination, it provides the data needed to design remediation and estimate its cost, which our remediation service can take forward." }
+      { "q": "What happens if contamination is found?", "a": "The report explains whether the contamination poses a risk for the intended use and what options exist: further delineation, management in place or remediation. Because the investigation already maps the contamination, it provides the data needed to design remediation and estimate its cost, which our remediation service can take forward." },
+      { "q": "How is soil contamination investigated on a site?", "a": "Past uses are reviewed and the site is walked over to locate suspect areas. Soil samples, and groundwater samples where needed, are then taken to a defined plan and analysed for pollutants linked to the activity. Results are compared with the applicable standards to define the extent of contamination and the next step." }
     ]
   },
   "ar": {
     "name": "تقييم المواقع الملوثة (المرحلة الأولى والثانية)",
-    "seoTitle": "تقييم المواقع الملوثة في السعودية | سيلورين",
-    "metaDescription": "تقييم بيئي للمواقع في المملكة بمرحلتيه الأولى والثانية: تاريخ الموقع، وفحص التربة والمياه الجوفية، والتحاليل المخبرية، وتقييم المخاطر.",
+    "h1": "تقييم المواقع الملوثة وفحص التربة والمياه الجوفية",
+    "seoTitle": "تقييم المواقع الملوثة وفحص التربة | سيلورين",
+    "metaDescription": "تقييم المواقع الملوثة وفحص التربة والمياه الجوفية في السعودية بمرحلتين: تاريخ الموقع، والعينات، والتحاليل المخبرية، وتقييم المخاطر.",
     "valueProp": "نكشف هل التربة والمياه الجوفية في الموقع ملوثة، وإلى أي مدى يمتد التلوث، وماذا يعني ذلك لخططكم.",
     "cardDescription": "تقييم مكتبي وميداني في المرحلة الأولى، وفحص للتربة والمياه الجوفية وأبخرة التربة في المرحلة الثانية، مع تحاليل مخبرية واستنتاجات مبنية على المخاطر للأراضي والمنشآت والصفقات.",
     "keyBenefit": "فهم التلوث قبل أن يتحول إلى تكلفة أو تأخير",
@@ -119,7 +121,8 @@
       { "q": "هل نحتاج دائماً إلى المرحلة الثانية؟", "a": "لا. إذا لم تجد المرحلة الأولى مصدراً محتملاً للتلوث فقد لا تلزم المرحلة الثانية، وهذا يوفر الوقت والتكلفة. ويُوصى بها حين يشير التاريخ أو المعاينة إلى تلوث محتمل، أو حين يطلب ممول أو جهة مختصة بيانات، أو حين يكون الاستخدام المخطط حساساً كالسكن أو المدارس." },
       { "q": "ما الملوثات التي تُفحص؟", "a": "تُختار التحاليل بناءً على تاريخ الموقع. فمواقع الوقود والزيوت تحتاج عادةً إلى الهيدروكربونات البترولية والمركبات المرتبطة بها، والورش والصناعة قد تحتاج إلى المعادن والمذيبات، ومناطق الردم إلى مجموعة أوسع. وفحص كل شيء مكلف ونادراً ما يلزم، أما توجيه التحاليل إلى المصادر المحتملة فيعطي إجابات أوضح ضمن الميزانية." },
       { "q": "كم يستغرق التقييم؟", "a": "تعتمد مدة المرحلة الأولى على إمكانية الوصول إلى السجلات والموقع، وتعتمد مدة المرحلة الثانية على مساحة الموقع وإمكانية الحفر وعدد العينات ومدة التحليل في المختبر. ونوضح البرنامج الزمني في العرض ونبلغكم إن غيّر العمل الميداني أو النتائج شيئاً منه." },
-      { "q": "ماذا يحدث إذا اكتُشف تلوث؟", "a": "يوضح التقرير هل يشكّل التلوث خطراً على الاستخدام المقصود، وما البدائل المتاحة: مزيد من تحديد الامتداد، أو الإدارة في الموقع، أو المعالجة. ولأن الفحص يرسم خريطة التلوث بالفعل، فهو يوفر البيانات اللازمة لتصميم المعالجة وتقدير تكلفتها، وهو ما تتولاه خدمة المعالجة لدينا." }
+      { "q": "ماذا يحدث إذا اكتُشف تلوث؟", "a": "يوضح التقرير هل يشكّل التلوث خطراً على الاستخدام المقصود، وما البدائل المتاحة: مزيد من تحديد الامتداد، أو الإدارة في الموقع، أو المعالجة. ولأن الفحص يرسم خريطة التلوث بالفعل، فهو يوفر البيانات اللازمة لتصميم المعالجة وتقدير تكلفتها، وهو ما تتولاه خدمة المعالجة لدينا." },
+      { "q": "كيف يتم فحص التربة الملوثة في موقع ما؟", "a": "تُراجع أولًا استخدامات الموقع السابقة ويُعاين لتحديد المناطق المشتبهة، ثم تؤخذ عينات تربة، ومياه جوفية عند الحاجة، بخطة محددة وتُحلل مخبريًا للملوثات المرتبطة بالنشاط. وتُقارن النتائج بالمعايير المعمول بها لتحديد امتداد التلوث وما يلزم بعده." }
     ]
   }
 }

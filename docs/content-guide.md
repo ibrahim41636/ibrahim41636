@@ -120,7 +120,9 @@ faqs:
 ```
 Body: Markdown, 900–1300 words, H2/H3 structure, starts with a 2–3 sentence answer-first summary, includes a short checklist or table where useful. No H1 in body (the title is the H1). The Arabic version uses the same slug filename and translationKey and is written natively.
 
-Available hero images: /images/fields.jpg, /images/water.jpg, /images/sky.jpg, /images/river.jpg, /images/construction.jpg, /images/station.jpg, /images/handheld.jpg, /images/team-event.jpg, /images/hq.jpg, /images/signage.jpg, /images/engineer.jpg, /images/landscape-logo.jpg
+Available hero images: /images/hero-fields.jpg, /images/water.jpg, /images/sky.jpg, /images/river.jpg, /images/refinery.jpg, /images/power-plant.jpg, /images/open-pit-mine.jpg, /images/offshore-wind.jpg
+
+Images: use photographs only, each with a recorded licence that allows commercial use. No AI-generated pictures. Never show people, offices, vehicles or equipment as Selorin's own unless the photo really shows them.
 
 ### Legal page — `src/content/legal/{en|ar}/{privacy|terms|cookies}.md`
 Front matter: `title`, `description`, `updated: 2026-10-05`, `translationKey`. Body in Markdown. Use `[CONTENT REQUIRED: …]` for legal entity name, CR number, registered address, governing details, and DPO contact. Reference the Saudi Personal Data Protection Law (PDPL) generically. Must be marked as a draft pending legal review at the top.

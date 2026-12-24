@@ -126,7 +126,7 @@
       },
       {
         "q": "How long can a battery power my home or facility?",
-        "a": "It depends on the battery's stored energy and the loads connected. We size the system for the loads and duration you need, for example keeping essential circuits running during an outage, rather than the whole building."
+        "a": "It depends on the battery's stored energy and the loads connected. We size the system for the loads and duration you need, for example to keep essential circuits running during an outage without backing up the whole building."
       },
       {
         "q": "Are batteries safe in hot climates?",

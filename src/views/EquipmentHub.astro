@@ -35,7 +35,7 @@ const faqs = [
   description={L("Rent or supply dust, noise, air quality, stack emissions and VOC monitoring equipment in Saudi Arabia, with installation, live data and regular reports.", "تأجير وتوريد أجهزة رصد الغبار والضوضاء وجودة الهواء والانبعاثات والمركبات العضوية المتطايرة في السعودية، مع التركيب والبيانات المباشرة والتقارير.")}
   schema={[collectionSchema(lang, "/equipment/", t(lang, "nav.equipment"), items.map((e) => ({ name: e.data[lang].name, path: `/equipment/${e.id}/` }))), faqSchema(faqs)]}
   analytics={{ page_type: "equipment_hub" }}>
-  <PageHero lang={lang} crumbs={crumbs} photo={pageImage("equipment")} eyebrow={t(lang, "nav.equipment")}
+  <PageHero lang={lang} crumbs={crumbs} photo={pageImage("equipment")}
     title={L("Environmental monitoring equipment, for rent or supply", "أجهزة الرصد البيئي، تأجيرًا أو توريدًا")}
     lead={L("Monitoring stations, emissions analysers, samplers and emission control systems, installed, connected and supported by one team, with the data turned into weekly and monthly reports.", "محطات رصد، ومحللات انبعاثات، ومعدات أخذ عينات، وأنظمة تحكم في الانبعاثات، يركّبها ويربطها ويدعمها فريق واحد، ويحوّل بياناتها إلى تقارير أسبوعية وشهرية.")}>
     <div class="actions mt-6">
@@ -75,16 +75,14 @@ const faqs = [
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">{String(i + 1).padStart(2, "0")} · {t(lang, "nav.equipment")}</p>
             <h2 id={`h-${g}`}>{GROUPS[g].name[lang]}</h2>
           </div>
           <p class="lead" style="max-width:52ch">{GROUPS[g].intro[lang]}</p>
         </div>
         <div class="grid grid-3">
           {items.filter((e) => e.data.group === g).map((e) => (
-            <article class="card reveal">
-              <span class="icon"><Icon name={GROUPS[g].icon} /></span>
-              <h3><a class="card-link" href={href(lang, `/equipment/${e.id}/`)} data-cta="equipment_card" data-equipment={e.id} style="text-decoration:none">{e.data[lang].name}</a></h3>
+            <article class="card">
+              <h3><a class="card-link" href={href(lang, `/equipment/${e.id}/`)} data-cta="equipment_card" data-equipment={e.id}>{e.data[lang].name}</a></h3>
               <p>{e.data[lang].cardDescription}</p>
               <p class="benefit"><Icon name="check" /><span>{e.data.modes.map((m) => MODES[m][lang]).join(ar ? "، " : " · ")}</span></p>
               <span class="link" aria-hidden="true">{L("View equipment", "عرض الجهاز")} <Icon name="arrow" /></span>

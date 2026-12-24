@@ -34,7 +34,7 @@
     "seoTitle": "Air Quality Monitoring Station (AQMS) in Saudi Arabia | Selorin",
     "metaDescription": "Ambient air quality monitoring stations with reference gas analysers for SO2, NOx, NH3 and CO, calibration equipment, data platform, operation and reports.",
     "cardDescription": "Reference gas analysers for SO2, NOx, NH3, CO and ozone, with calibrators, zero air and a data platform, for rent, supply or operation.",
-    "lead": "A monitoring station built around reference gas analysers, calibration equipment and a data platform, for facilities, baseline studies and monitoring networks that need defensible ambient air data.",
+    "lead": "A monitoring station built around reference gas analysers, calibration equipment and a data platform, for facilities, baseline studies and monitoring networks that need ambient air data with documented calibration.",
     "offer": "Rent a station for a monitoring campaign, or have one supplied, installed and operated for you, with calibration, data validation and periodic reports included.",
     "definition": "An ambient air quality monitoring station (AQMS) is a shelter fitted with analysers that continuously measure gaseous pollutants such as sulphur dioxide, nitrogen oxides, carbon monoxide and ozone, together with particulate matter and weather, to compare air quality with national standards. Selorin rents, supplies and operates these stations with the calibration equipment, data platform and reports that keep the data valid.",
     "overview": [
@@ -114,7 +114,7 @@
       },
       {
         "q": "What is the difference between this station and a dust monitoring station?",
-        "a": "A dust monitoring station uses sensors for continuous site monitoring and early warning of dust and noise. An air quality station uses reference-principle gas analysers with calibration equipment, and is used where data must stand up to permit and study requirements."
+        "a": "A dust monitoring station uses sensors for continuous site monitoring and early warning of dust and noise. An air quality station uses reference-principle gas analysers with calibration equipment, and is used where data must meet permit and study requirements."
       },
       {
         "q": "Can we rent a station for an environmental impact assessment baseline?",
@@ -215,7 +215,7 @@
       },
       {
         "q": "ما الفرق بين هذه المحطة ومحطة رصد الغبار؟",
-        "a": "محطة رصد الغبار تعتمد على الحساسات للرصد المستمر في الموقع والإنذار المبكر للغبار والضوضاء. أما محطة جودة الهواء فتستخدم محللات غازات تعمل بمبادئ مرجعية مع أجهزة معايرة، وتُستخدم حيث يجب أن تصمد البيانات أمام اشتراطات التصاريح والدراسات."
+        "a": "محطة رصد الغبار تعتمد على الحساسات للرصد المستمر في الموقع والإنذار المبكر للغبار والضوضاء. أما محطة جودة الهواء فتستخدم محللات غازات تعمل بمبادئ مرجعية مع أجهزة معايرة، وتُستخدم حيث يجب أن تستوفي البيانات اشتراطات التصاريح والدراسات."
       },
       {
         "q": "هل يمكن استئجار محطة لدراسة مرجعية ضمن تقييم الأثر البيئي؟",

@@ -6,7 +6,7 @@ category: industry-guides
 date: 2026-10-18
 author: selorin-editorial
 heroImage: /images/renew-home-storage.jpg
-heroAlt: "Electrical distribution boards, an inverter and storage batteries mounted on a garage wall"
+heroAlt: "Solar inverter and home batteries on a wall"
 translationKey: ev-chargers-compounds-buildings-saudi-arabia
 relatedServices: [ev-charging-stations, solar-energy-systems, battery-energy-storage, renewable-energy-feasibility]
 relatedIndustries: [real-estate, hospitality, commercial-facilities]
@@ -61,7 +61,7 @@ Requirements depend on the type and size of the site, but they usually cover fou
 3. **Location and parking:** municipal and Civil Defense requirements may apply to charging areas, such as dedicated and marked bays, ventilation in enclosed and basement car parks, safety distances and user access.
 4. **Grid connection:** extra capacity or a separate meter goes through the electricity company's procedures.
 
-**Important:** these requirements are evolving as the EV market grows, and new guidance may be issued. Always confirm the current versions with the relevant authorities before final design, rather than relying on what applied to an earlier project.
+**Important:** these requirements are evolving as the EV market grows, and new guidance may be issued. Always confirm the current versions with the relevant authorities before final design. What applied to an earlier project may have changed.
 
 ## How can you avoid an expensive transformer upgrade?
 

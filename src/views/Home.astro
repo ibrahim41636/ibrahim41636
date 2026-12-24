@@ -2,21 +2,13 @@
 import Picture from "@/components/Picture.astro";
 import Base from "@/layouts/Base.astro";
 import Icon from "@/components/Icon.astro";
-import LiveReadings from "@/components/LiveReadings.astro";
-import Contours from "@/components/Contours.astro";
 import CtaBand from "@/components/CtaBand.astro";
 import InsightCard from "@/components/InsightCard.astro";
 import { href, site, t, type Lang } from "@/i18n/ui";
-import Differentiators from "@/components/Differentiators.astro";
-import { categories, lifecycle, regulators } from "@/data/taxonomy";
-// Spelled-out counts for the practice-area heading, so it stays right as areas are added.
-const AREAS_EN: Record<number, string> = { 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten" };
-const AREAS_AR: Record<number, string> = { 7: "سبعة", 8: "ثمانية", 9: "تسعة", 10: "عشرة" };
+import { categories, lifecycle } from "@/data/taxonomy";
 import { getServices, getIndustries, getInsights } from "@/lib/content";
-import { SERVICE_ICON, INDUSTRY_ICON } from "@/lib/icons";
 import { collectionSchema } from "@/lib/schema";
 import OrgMarquee from "@/components/OrgMarquee.astro";
-import { COMPANY } from "@/data/team";
 import KsaMap from "@/components/KsaMap.astro";
 import { IMAGES } from "@/data/imagery";
 
@@ -33,51 +25,24 @@ const copy = ar
   ? {
       title: "سيلورين | مكتب استشارات بيئية في السعودية ودول الخليج",
       description: "مكتب استشارات بيئية في السعودية يخدم الرياض وجدة والدمام: التصريح البيئي، وتقييم الأثر البيئي، والرصد البيئي، وإدارة النفايات، والطاقة الشمسية.",
-      eyebrow: "مكتب استشارات بيئية · المملكة العربية السعودية",
-      h1: "وضوح بيئي للمشاريع المعقّدة.",
-      lead: "تساعد سيلورين المنشآت في المملكة العربية السعودية ودول الخليج على استخراج التصاريح البيئية، والوفاء بالمتطلبات التنظيمية، وقياس الأداء البيئي، وبناء برامج استدامة موثوقة، مع الحرص على الدقة الفنية في كل مرحلة.",
-      example: "مثال توضيحي لبيانات الرصد",
+      h1: "مكتب استشارات بيئية في السعودية",
+      lead: "نجهّز طلبات التصاريح البيئية، ونعدّ دراسات تقييم الأثر البيئي، ونقيس الغبار والضوضاء وانبعاثات المداخن في موقعك، ونساعدك على إدارة نفاياتك. نعمل مع المصانع والمقاولين والمطوّرين والجهات الحكومية.",
     }
   : {
       title: "Selorin | Environmental Consultants in Saudi Arabia & the GCC",
       description: "Environmental consultants in Saudi Arabia serving Riyadh, Jeddah, Dammam and every region: environmental permits, EIA, monitoring, waste management and solar energy.",
-      eyebrow: "Environmental advisory & services · Saudi Arabia",
-      h1: "Environmental clarity for complex projects.",
-      lead: "Selorin helps organizations across Saudi Arabia secure permits, meet regulatory requirements, measure environmental performance and build credible sustainability programmes. We get the technical detail right at every stage.",
-      example: "Illustrative monitoring data",
+      h1: "Environmental consultants in Saudi Arabia",
+      lead: "We prepare environmental permit applications and impact assessments, measure dust, noise and stack emissions on your site, and help you manage your waste. We work with factories, contractors, developers and government entities.",
     };
 
-const pillars = ar
-  ? [
-      ["ما نقدّمه", "التصاريح والامتثال، والدراسات البيئية، والرصد الميداني، وإدارة النفايات، واستشارات الاستدامة، يقدّمها فريق واحد مسؤول عن النتيجة."],
-      ["من نخدم", "المنشآت الصناعية، والمقاولون، والمطوّرون العقاريون، ومشاريع البنية التحتية والطاقة، والجهات الحكومية، والمنشآت التجارية."],
-      ["أين نعمل", "في مختلف مناطق المملكة العربية السعودية، وفق المتطلبات التنظيمية الوطنية واشتراطات المدن الصناعية والهيئات المختصة."],
-      ["لماذا يختارنا العملاء", "فهم دقيق للمتطلبات المحلية، ومخرجات واضحة يمكن الدفاع عنها، وربط مباشر بين البيانات الميدانية والقرار."],
-    ]
-  : [
-      ["What we do", "Permitting and compliance, environmental studies, field monitoring, waste management and sustainability advisory, all delivered by one accountable team."],
-      ["Who we serve", "Industrial facilities, contractors, real estate developers, infrastructure and energy projects, government entities and commercial operators."],
-      ["Where we operate", "Across Saudi Arabia, working to national environmental requirements and the conditions of industrial cities and competent authorities."],
-      ["Why clients choose us", "Precise understanding of local requirements, clear and defensible deliverables, and a direct line from field data to decisions."],
-    ];
-
-const stats = [
-  [`${COMPANY.yearsExperience}`, ar ? "سنوات من الخبرة في الخدمات البيئية" : "years of environmental services experience"],
-  [`${categories.length}`, ar ? "مجالات خدمات مترابطة" : "connected practice areas"],
-  [`${services.length}`, ar ? "خدمة بيئية متخصصة" : "specialist environmental services"],
-  [`${industries.length}`, ar ? "قطاعاً نخدمه في المملكة" : "sectors served across Saudi Arabia"],
-];
 const sectors = [
-  { img: IMAGES.offshoreWind, to: "/services/net-zero-advisory/", kicker: ar ? "الاستدامة والمناخ" : "Sustainability & climate", title: ar ? "خرائط طريق عملية نحو الحياد الصفري" : "Practical roadmaps to net zero" },
+  { img: IMAGES.offshoreWind, to: "/services/net-zero-advisory/", kicker: ar ? "الاستدامة والمناخ" : "Sustainability & climate", title: ar ? "خطة للوصول إلى الحياد الصفري" : "Planning for net zero" },
   { img: IMAGES.powerPlant, to: "/industries/energy/", kicker: ar ? "الطاقة والمرافق" : "Energy & utilities", title: ar ? "امتثال بيئي لمحطات التوليد والمرافق" : "Environmental compliance for power and utilities" },
   { img: IMAGES.refinery, to: "/industries/oil-gas/", kicker: ar ? "النفط والغاز" : "Oil & gas", title: ar ? "امتثال الانبعاثات والمركبات العضوية المتطايرة" : "Emissions and VOC compliance" },
   { img: IMAGES.openPitMine, to: "/industries/mining-quarrying/", kicker: ar ? "التعدين والمحاجر" : "Mining & quarrying", title: ar ? "رصد الغبار وضبطه في المواقع المفتوحة" : "Dust monitoring and control on open sites" },
   { img: IMAGES.windAerial, to: "/services/environmental-impact-assessment/", kicker: ar ? "الطاقة المتجددة" : "Renewable energy", title: ar ? "دراسات بيئية لمشاريع الرياح والشمس" : "Environmental studies for wind and solar" },
 ];
 
-const how = ar
-  ? [["نفهم", "نراجع أنشطتك واشتراطات تصريحك والمخاطر الفعلية في موقعك."], ["نقيّم", "نحدد المتطلبات المنطبقة والفجوات والبيانات اللازمة."], ["ننفّذ", "نُعدّ الدراسات والخطط ونجري القياسات الميدانية."], ["نقدّم", "نجهّز المستندات ونتابع ملاحظات الجهات المختصة."], ["ندعم", "نتابع الامتثال والرصد والتقارير طوال عمر المشروع."]]
-  : [["Understand", "We review your activities, permit conditions and the real risks on site."], ["Assess", "We identify applicable requirements, gaps and the data needed."], ["Deliver", "We prepare studies and plans and carry out field measurements."], ["Submit", "We prepare documentation and follow up on authority comments."], ["Support", "We sustain compliance, monitoring and reporting over the project life."]];
 ---
 <Base lang={lang} path="/" title={copy.title} description={copy.description} image="/images/og-default.jpg"
   schema={[collectionSchema(lang, "/services/", ar ? "خدمات سيلورين" : "Selorin services", services.map((s) => ({ name: s.data[lang].name, path: `/services/${s.id}/` })))]}
@@ -85,72 +50,60 @@ const how = ar
 
   <section class="hero on-dark">
     <div class="hero-media"><Picture src="/images/hero-fields.jpg" alt="" width={1600} height={900} loading="eager" fetchpriority="high" style="opacity:.42" srcsetWebp="/images/hero-fields-960.webp 960w, /images/hero-fields.webp 1600w" sizes="100vw" /></div>
-    <Contours />
     <div class="container hero-inner">
       <div>
-        <p class="eyebrow">{copy.eyebrow}</p>
-        <h1 class="display">{copy.h1}</h1>
+        <h1>{copy.h1}</h1>
         <p class="lead">{copy.lead}</p>
         <div class="actions">
           <a class="btn btn--light" href={href(lang, "/request/")} data-cta="hero_consultation">{t(lang, "cta.consultation")} <Icon name="arrow" class="arrow" /></a>
           <a class="btn btn--ghost" href={href(lang, "/services/")} data-cta="hero_services">{t(lang, "cta.explore")}</a>
-          <a class="btn btn--ghost" href={site.profilePdf} download data-cta="hero_profile"><Icon name="download" /> {ar ? "الملف التعريفي" : "Company profile"}</a>
         </div>
-      </div>
-      <LiveReadings lang={lang} label={copy.example} />
-    </div>
-  </section>
-
-  <section class="section-tight bg-white">
-    <div class="container">
-      <div class="pillars">
-        {pillars.map(([h, p]) => <div class="pillar reveal"><h2 class="h3-like" style="font-size:var(--fs-14);text-transform:uppercase;letter-spacing:.1em;color:var(--c-forest-2);margin-bottom:12px">{h}</h2><p>{p}</p></div>)}
+        <p class="hero-note"><a href={site.profilePdf} download data-cta="hero_profile">{ar ? "الملف التعريفي للشركة (PDF)" : "Company profile (PDF)"}</a></p>
       </div>
     </div>
   </section>
 
-  <section class="section-tight" aria-labelledby="h-experience">
+  <section class="section bg-white" id="services">
     <div class="container">
-      <h2 id="h-experience" class="sr-only">{ar ? "سيلورين في أرقام" : "Selorin at a glance"}</h2>
-      <div class="stats">{stats.map(([n, l]) => <div class="stat reveal"><b>{n}</b><span>{l}</span></div>)}</div>
-    </div>
-  </section>
-
-  <section class="section" id="services">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">{t(lang, "nav.services")}</p>
-          <h2>{ar ? `${AREAS_AR[categories.length] ?? categories.length} مجالات تغطي البيئة في البر والبحر والطاقة النظيفة` : `${AREAS_EN[categories.length] ?? categories.length} practice areas covering the environment on land and at sea, and clean energy`}</h2>
-        </div>
-        <p class="lead">{ar ? "من أول تقييم للموقع إلى الامتثال المستمر. اختر المجال الأقرب لاحتياجك." : "From the first site assessment to ongoing compliance. Start with the area closest to your need."}</p>
-      </div>
-      <div class="grid grid-3">
-        {categories.map((c) => {
-          const items = services.filter((s) => s.data.category === c.id);
-          return (
-            <article class:list={["card reveal", c.id === "renewable-energy" && categories.length % 3 === 1 && "card--span"]}>
-              <span class="icon"><Icon name={c.icon} /></span>
-              <h3><a class="card-link" href={href(lang, `/services/${c.id}/`)} style="text-decoration:none" data-cta="home_practice_area">{c.name[lang]}</a></h3>
+      <h2>{ar ? "خدماتنا" : "What we do"}</h2>
+      <ul class="index-list">
+        {categories.map((c) => (
+          <li>
+            <h3><a href={href(lang, `/services/${c.id}/`)} data-cta="home_practice_area">{c.name[lang]}</a></h3>
+            <div>
               <p>{c.summary[lang]}</p>
-              <ul class="card-list">{items.slice(0, c.id === "renewable-energy" ? 6 : 4).map((s) => <li><a href={href(lang, `/services/${s.id}/`)} data-cta="home_service_link" data-service={s.id}>{s.data[lang].name}</a></li>)}</ul>
-              <p class="benefit"><Icon name="check" /><span>{c.benefit[lang]}</span></p>
-              <span class="link" aria-hidden="true">{t(lang, "cta.exploreService")} <Icon name="arrow" /></span>
-            </article>
-          );
-        })}
-      </div>
+              <p class="inline-links">{services.filter((s) => s.data.category === c.id).map((s) => <a href={href(lang, `/services/${s.id}/`)} data-cta="home_service_link" data-service={s.id}>{s.data[lang].name}</a>)}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 
-  <Differentiators lang={lang} tone="white" />
+  <section class="section">
+    <div class="container split">
+      <div>
+        <h2>{ar ? "الرصد الميداني" : "Field monitoring"}</h2>
+        <p class="lead">{ar ? "نضع برنامج الرصد المناسب لموقعك، وننفذ القياسات، ونسلّمك بيانات جاهزة لتقاريرك النظامية." : "We set up the monitoring your site needs, take the measurements and hand you data that is ready for your regulatory reports."}</p>
+        <a class="link" href={href(lang, "/services/monitoring-measurement/")} data-cta="home_monitoring">{ar ? "خدمات الرصد والقياس" : "Monitoring services"} <Icon name="arrow" /></a>
+      </div>
+      <ul class="index-list index-list--plain">
+        {monitoring.map((s) => (
+          <li>
+            <h3><a href={href(lang, `/services/${s.id}/`)} data-cta="home_monitoring_card" data-service={s.id}>{s.data[lang].name}</a></h3>
+            <p>{s.data[lang].cardDescription}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
 
   <section class="section-tight" aria-labelledby="h-sectors-visual">
     <div class="container">
       <h2 id="h-sectors-visual" class="sr-only">{ar ? "قطاعات رئيسية" : "Key sectors"}</h2>
       <div class="photo-band">
         {sectors.map((x) => (
-          <a class="photo-card reveal" href={href(lang, x.to)} data-cta="home_sector_photo">
+          <a class="photo-card" href={href(lang, x.to)} data-cta="home_sector_photo">
             <Picture src={x.img.src} alt={x.img.alt[lang]} width={x.img.width} height={x.img.height} sizes="(max-width: 900px) 100vw, 40vw" />
             <span class="cap"><small>{x.kicker}</small><b>{x.title}</b></span>
           </a>
@@ -162,11 +115,8 @@ const how = ar
   <section class="section bg-ink on-dark" id="lifecycle">
     <div class="container">
       <div class="section-head">
-        <div>
-          <p class="eyebrow">{ar ? "دليل دورة المشروع" : "Project lifecycle navigator"}</p>
-          <h2 style="color:#fff">{ar ? "أين يقف مشروعك اليوم؟" : "Where is your project today?"}</h2>
-        </div>
-        <p class="lead">{ar ? "اختر المرحلة لترى الخدمات التي تحتاجها المشاريع عادةً في هذه المرحلة." : "Choose a stage to see the support projects typically need at that point."}</p>
+        <h2 style="color:#fff">{ar ? "في أي مرحلة مشروعك؟" : "What stage is your project at?"}</h2>
+        <p class="lead">{ar ? "اختر المرحلة لترى الخدمات التي تُطلب فيها عادةً." : "Pick a stage to see the services usually needed then."}</p>
       </div>
       <div class="navigator" data-tabs>
         <div role="tablist" aria-label={ar ? "مراحل المشروع" : "Project stages"} aria-orientation="vertical">
@@ -178,11 +128,10 @@ const how = ar
         </div>
         {lifecycle.map((st, i) => (
           <div role="tabpanel" id={`panel-${st.id}`} aria-labelledby={`tab-${st.id}`} hidden={i !== 0} tabindex="0">
-            <p class="eyebrow">{st.name[lang]}</p>
             <h3 style="color:#fff">{st.question[lang]}</h3>
             <div class="rec">
               {st.services.map((id) => byId[id] && (
-                <a href={href(lang, `/services/${id}/`)} data-cta="lifecycle_service" data-service={id}><Icon name={SERVICE_ICON[id]} />{byId[id].data[lang].name}</a>
+                <a href={href(lang, `/services/${id}/`)} data-cta="lifecycle_service" data-service={id}>{byId[id].data[lang].name}</a>
               ))}
             </div>
             <a class="btn btn--light" href={href(lang, "/request/")} data-cta={`lifecycle_request_${st.id}`}>{t(lang, "cta.discuss")} <Icon name="arrow" class="arrow" /></a>
@@ -192,81 +141,23 @@ const how = ar
     </div>
   </section>
 
-  <section class="section">
-    <div class="container split split--even">
-      <div class="reveal">
-        <p class="eyebrow">{ar ? "الرصد والقياس" : "Monitoring & measurement"}</p>
-        <h2>{ar ? "أدلة مقاسة لما تشدّد عليه الجهات الرقابية" : "Measured evidence for what regulators focus on"}</h2>
-        <p class="lead">{ar ? "نصمم برامج رصد للغبار والمركبات العضوية المتطايرة وجودة الهواء والضوضاء، وننفذها ميدانياً، ونقدّم بيانات جاهزة للتقارير التنظيمية." : "We design and run monitoring for dust, VOCs, air quality and noise, and deliver data that is ready for regulatory reporting."}</p>
-        <a class="link" href={href(lang, "/services/monitoring-measurement/")} data-cta="home_monitoring">{ar ? "خدمات الرصد والقياس" : "Monitoring services"} <Icon name="arrow" /></a>
-      </div>
-      <div class="grid grid-2">
-        {monitoring.map((s) => (
-          <article class="card reveal">
-            <span class="icon"><Icon name={SERVICE_ICON[s.id]} /></span>
-            <h3><a class="card-link" href={href(lang, `/services/${s.id}/`)} style="text-decoration:none" data-cta="home_monitoring_card" data-service={s.id}>{s.data[lang].name}</a></h3>
-            <p>{s.data[lang].keyBenefit}</p>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section bg-white border-top" id="industries">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">{t(lang, "nav.industries")}</p>
-          <h2>{ar ? "متطلبات مختلفة لكل قطاع" : "Different requirements for every sector"}</h2>
-        </div>
+  <section class="section bg-white" id="industries">
+    <div class="container split">
+      <div>
+        <h2>{ar ? "القطاعات التي نعمل معها" : "Sectors we work with"}</h2>
         <a class="link" href={href(lang, "/industries/")}>{t(lang, "nav.allIndustries")} <Icon name="arrow" /></a>
       </div>
-      <div class="grid grid-4" style="gap:12px">
-        {industries.map((ind) => (
-          <a class="tile" href={href(lang, `/industries/${ind.id}/`)} data-cta="home_industry_tile"><Icon name={INDUSTRY_ICON[ind.id] ?? "factory"} />{ind.data[lang].name}<Icon name="arrow" class="arrow" /></a>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">{ar ? "كيف نعمل" : "How we work"}</p>
-          <h2>{ar ? "منهجية واضحة من أول اجتماع إلى آخر تقرير" : "A clear method from first meeting to final report"}</h2>
-        </div>
-        <a class="link" href={href(lang, "/about/#approach")}>{ar ? "منهجيتنا" : "Our approach"} <Icon name="arrow" /></a>
-      </div>
-      <ol class="steps" style="list-style:none;padding:0">
-        {how.map(([h, p]) => <li class="step reveal"><h3>{h}</h3><p>{p}</p></li>)}
-      </ol>
-    </div>
-  </section>
-
-  <section class="section bg-paper-2">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">{ar ? "المشهد التنظيمي في المملكة" : "Saudi regulatory landscape"}</p>
-          <h2>{ar ? "نعمل وفق المتطلبات الوطنية والجهات المختصة" : "Working to national requirements and competent authorities"}</h2>
-        </div>
-        <p class="lead">{ar ? "قائمة تعريفية بالجهات والأطر التي تحكم العمل البيئي عادةً، ولا تمثل شراكة أو اعتماداً." : "An informational overview of bodies and frameworks that typically govern environmental work. It is not a statement of partnership or accreditation."}</p>
-      </div>
-      <ul class="reg-list" style="padding:0">
-        {regulators.map((r) => <li><b>{r.name[lang]}</b><span>{r.role[lang]}</span></li>)}
-      </ul>
+      <p class="inline-links inline-links--lg">
+        {industries.map((ind) => <a href={href(lang, `/industries/${ind.id}/`)} data-cta="home_industry_tile">{ind.data[lang].name}</a>)}
+      </p>
     </div>
   </section>
 
   <section class="section-tight" aria-labelledby="h-coverage">
     <div class="container">
       <div class="section-head">
-        <div>
-          <p class="eyebrow">{ar ? "مناطق الخدمة" : "Service coverage"}</p>
-          <h2 id="h-coverage">{ar ? "مكتب استشارات بيئية يخدم جميع مناطق المملكة" : "Environmental consultants serving every region of Saudi Arabia"}</h2>
-        </div>
-        <p class="lead">{ar ? "ننفذ الزيارات الميدانية والرصد البيئي والدراسات في المدن الرئيسة والمدن الصناعية والمشاريع الكبرى في جميع مناطق المملكة." : "We carry out site visits, environmental monitoring and studies in major cities, industrial cities and giga-projects in every region of the Kingdom."}</p>
+        <h2 id="h-coverage">{ar ? "نعمل في جميع مناطق المملكة" : "We work across Saudi Arabia"}</h2>
+        <p class="lead">{ar ? "الزيارات الميدانية والرصد والدراسات في المدن الرئيسة والمدن الصناعية ومواقع المشاريع." : "Site visits, monitoring and studies in the main cities, industrial cities and project sites."}</p>
       </div>
       <KsaMap lang={lang} />
     </div>
@@ -276,11 +167,8 @@ const how = ar
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <div>
-            <p class="eyebrow">{t(lang, "nav.insights")}</p>
-            <h2>{ar ? "إرشادات عملية للمتطلبات البيئية" : "Practical guidance on environmental requirements"}</h2>
-          </div>
-          <a class="link" href={href(lang, "/insights/")}>{ar ? "جميع المقالات" : "All insights"} <Icon name="arrow" /></a>
+          <h2>{ar ? "آخر المقالات" : "Recent articles"}</h2>
+          <a class="link" href={href(lang, "/insights/")}>{ar ? "جميع المقالات" : "All articles"} <Icon name="arrow" /></a>
         </div>
         <div class="grid grid-3">{insights.map((p) => <InsightCard lang={lang} post={p} />)}</div>
       </div>
@@ -289,18 +177,13 @@ const how = ar
 
   <section class="section-tight bg-white border-top" aria-labelledby="h-orgs">
     <div class="container">
-      <div class="section-head" style="margin-bottom:var(--space-5)">
-        <div>
-          <p class="eyebrow">{ar ? "عملاؤنا" : "Our clients"}</p>
-          <h2 id="h-orgs">{ar ? "جهات نعتز بخدمتها" : "Organisations we support"}</h2>
-        </div>
-      </div>
+      <h2 id="h-orgs">{ar ? "جهات نعتز بخدمتها" : "Organisations we support"}</h2>
     </div>
     <OrgMarquee lang={lang} label={ar ? "شعارات عملائنا" : "Client logos"} />
   </section>
 
-  <CtaBand title={ar ? "ناقش متطلبات مشروعك مع مختص بيئي" : "Discuss your project with an environmental specialist"}
-    body={ar ? "أخبرنا عن موقعك وأنشطتك والمرحلة التي يمر بها مشروعك، وسنوضح لك المتطلبات المنطبقة والخطوات التالية." : "Tell us about your site, activities and project stage. We will clarify the applicable requirements and the next steps."}
+  <CtaBand title={ar ? "حدّثنا عن مشروعك" : "Tell us about your project"}
+    body={ar ? "اذكر لنا موقعك ونشاطك والمرحلة التي وصلت إليها، ونوضح لك المطلوب منك والخطوة التالية." : "Tell us your location, your activity and the stage you are at. We will explain what is required of you and what to do next."}
     label={t(lang, "cta.consultation")} to={href(lang, "/request/")} cta="home_final_cta"
     secondary={{ label: ar ? "اتصل بنا" : "Call us", to: "tel:+966550156887" }} />
 </Base>

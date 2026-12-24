@@ -5,7 +5,7 @@ category: industry-guides
 date: 2026-10-20
 author: selorin-editorial
 heroImage: /images/renew-factory.jpg
-heroAlt: "مجاري تهوية معدنية ومحركات كهربائية ووحدات مراوح زرقاء داخل غرفة معدات في مصنع"
+heroAlt: "مجاري هواء وضواغط في غرفة معدات صناعية"
 translationKey: commercial-solar-factories-saudi-arabia
 relatedServices: [solar-energy-systems, renewable-energy-feasibility, battery-energy-storage, renewable-operations-maintenance]
 relatedIndustries: [industrial-manufacturing, logistics-warehousing, commercial-facilities]

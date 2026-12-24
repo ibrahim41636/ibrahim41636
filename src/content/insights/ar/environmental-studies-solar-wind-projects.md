@@ -6,7 +6,7 @@ category: sustainability
 date: 2026-10-06
 author: selorin-editorial
 heroImage: /images/wind-farm.jpg
-heroAlt: "توربينات رياح فوق أراضٍ زراعية عند شروق الشمس"
+heroAlt: "توربينات رياح في حقول خضراء"
 translationKey: environmental-studies-solar-wind-projects
 relatedServices: [environmental-impact-assessment, environmental-permitting, environmental-management-plans, dust-monitoring, sustainability-advisory]
 relatedIndustries: [energy, infrastructure]

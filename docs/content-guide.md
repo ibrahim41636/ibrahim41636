@@ -104,7 +104,7 @@ description: "… (≤ 160 chars)"
 category: industry-guides
 date: 2026-10-05
 author: selorin-editorial
-heroImage: /images/fields.jpg
+heroImage: /images/refinery.jpg
 heroAlt: "…"
 translationKey: environmental-permit-guide   # same in EN and AR versions
 relatedServices: [environmental-permitting, environmental-compliance]
@@ -120,7 +120,11 @@ faqs:
 ```
 Body: Markdown, 900–1300 words, H2/H3 structure, starts with a 2–3 sentence answer-first summary, includes a short checklist or table where useful. No H1 in body (the title is the H1). The Arabic version uses the same slug filename and translationKey and is written natively.
 
-Available hero images: /images/fields.jpg, /images/water.jpg, /images/sky.jpg, /images/river.jpg, /images/construction.jpg, /images/station.jpg, /images/handheld.jpg, /images/team-event.jpg, /images/hq.jpg, /images/signage.jpg, /images/engineer.jpg, /images/landscape-logo.jpg
+Available hero images: /images/dust-station-front.jpg, /images/dust-station-hero.jpg, /images/dust-station-site.jpg, /images/hero-fields.jpg, /images/monitoring-station.jpg, /images/offshore-wind.jpg, /images/open-pit-mine.jpg, /images/power-plant.jpg, /images/refinery.jpg, /images/renew-factory.jpg, /images/renew-home-storage.jpg, /images/renew-villa-solar.jpg, /images/river.jpg, /images/wind-aerial.jpg, /images/wind-farm.jpg, /images/wind-hills.jpg.
+
+Images: never name a picture's source anywhere on the site or in a post: no captions, no credit lines, no credits page. So use only pictures that need no credit, such as the company's own, and never Creative Commons "BY" photos or satellite views. Never show invented people, offices, vehicles or equipment as Selorin's own. No licence is recorded for the generic pictures listed above.
+
+Logo: use only the company's own artwork (`src/data/logo.json`, `public/icons/`), taken from the company profile. Never redraw the symbol or set the name in a font.
 
 ### Legal page — `src/content/legal/{en|ar}/{privacy|terms|cookies}.md`
 Front matter: `title`, `description`, `updated: 2026-10-05`, `translationKey`. Body in Markdown. Use `[CONTENT REQUIRED: …]` for legal entity name, CR number, registered address, governing details, and DPO contact. Reference the Saudi Personal Data Protection Law (PDPL) generically. Must be marked as a draft pending legal review at the top.

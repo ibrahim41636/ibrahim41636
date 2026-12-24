@@ -6,7 +6,7 @@ category: industry-guides
 date: 2026-11-01
 author: selorin-editorial
 heroImage: /images/refinery.jpg
-heroAlt: "منشأة صناعية بأبراج معالجة وشبكة أنابيب تحت سماء غائمة"
+heroAlt: "أبراج المعالجة في منشأة صناعية عند الغروب"
 translationKey: factory-waste-management-mwan-saudi-arabia
 relatedServices: [waste-management, circular-economy, environmental-records, environmental-audits]
 relatedIndustries: [industrial-manufacturing, oil-gas, waste-recycling]
@@ -29,7 +29,7 @@ faqs:
 
 تنتج المصانع في المملكة أنواعًا كثيرة من النفايات: مخلفات إنتاج، وزيوت مستعملة، ومذيبات، وحمأة، وعبوات ملوثة، ومخلفات تغليف. **إدارة نفايات المصانع** اليوم ليست مسألة تنظيف فقط، بل التزام نظامي يشرف عليه المركز الوطني لإدارة النفايات (موان)، وله أثر مباشر على التكلفة وعلى سمعة المنشأة.
 
-يشرح هذا الدليل ما يُنتظر من المصنع بصفته منتجًا للنفايات، وكيف يبني نظامًا يصمد أمام التفتيش ويكشف فرص التوفير.
+يشرح هذا الدليل ما يُنتظر من المصنع بصفته منتجًا للنفايات، وكيف يبني نظامًا جاهزًا للتفتيش يكشف له فرص التوفير.
 
 ## ما دور موان في إدارة نفايات المصانع؟
 

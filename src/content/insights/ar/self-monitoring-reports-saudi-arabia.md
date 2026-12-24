@@ -5,7 +5,7 @@ category: environmental-compliance
 date: 2026-10-25
 author: selorin-editorial
 heroImage: /images/monitoring-station.jpg
-heroAlt: "محطة رصد بيئي ميدانية مزودة بأجهزة قياس في موقع مفتوح"
+heroAlt: "محطة رصد بيئي وأحوال جوية في أرض مفتوحة"
 translationKey: self-monitoring-reports-saudi-arabia
 relatedServices: [environmental-monitoring, air-quality-monitoring, water-quality-monitoring, environmental-compliance]
 relatedIndustries: [industrial-manufacturing, oil-gas, waste-recycling]
@@ -28,7 +28,7 @@ faqs:
 
 كثير من المنشآت الصناعية والخدمية في المملكة يحمل تصريحها البيئي التزامًا بإعداد **تقارير الرصد الذاتي** ورفعها دوريًا. ومع ذلك تبقى الأسئلة نفسها متكررة: ما الذي يجب قياسه؟ ومتى؟ ومن يجري القياس؟ وماذا نفعل إذا جاءت نتيجة فوق الحد؟
 
-يجيب هذا الدليل عن هذه الأسئلة بطريقة عملية، ويشرح كيف تبني برنامج رصد ذاتي يصمد أمام المراجعة والتفتيش.
+يجيب هذا الدليل عن هذه الأسئلة، ويشرح كيف تبني برنامج رصد ذاتي جاهزاً للمراجعة والتفتيش.
 
 ## ما المقصود بالرصد الذاتي؟
 

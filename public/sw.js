@@ -2,7 +2,7 @@
    Pages: network first (always fresh), cached copy when offline, then the offline page.
    Static assets: served from cache and refreshed in the background.
    API calls and other origins are never cached. */
-const VERSION = "selorin-v1";
+const VERSION = "selorin-v2";
 const OFFLINE = "/offline.html";
 const PRECACHE = [OFFLINE, "/icons/app/icon-192.png", "/favicon.svg"];
 

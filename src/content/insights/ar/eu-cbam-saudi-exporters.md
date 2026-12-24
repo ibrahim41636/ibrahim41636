@@ -6,7 +6,7 @@ category: regulatory-updates
 date: 2026-10-20
 author: selorin-editorial
 heroImage: /images/refinery.jpg
-heroAlt: "أبراج معالجة وشبكة أنابيب ومنصات مضاءة في منشأة صناعية تحت سماء غائمة عند الغروب"
+heroAlt: "أبراج المعالجة في منشأة صناعية عند الغروب"
 translationKey: eu-cbam-saudi-exporters
 relatedServices: [ghg-carbon-accounting, life-cycle-assessment, net-zero-advisory, esg-advisory]
 relatedIndustries: [industrial-manufacturing, mining-quarrying, energy]
@@ -74,7 +74,7 @@ faqs:
 
 ## كيف ترصد المنشأة السعودية انبعاثاتها لأغراض الآلية؟
 
-المطلوب رقم يمكن الدفاع عنه، يُعبَّر عنه بأطنان مكافئ ثاني أكسيد الكربون لكل طن من المنتج، وتجمع المنشآت عادةً بين الطرق التالية.
+المطلوب رقم يمكن التحقق منه، يُعبَّر عنه بأطنان مكافئ ثاني أكسيد الكربون لكل طن من المنتج، وتجمع المنشآت عادةً بين الطرق التالية.
 
 ### الرصد القائم على الحساب
 

@@ -5,8 +5,8 @@ description: "How to prepare a construction and demolition waste management plan
 category: environmental-compliance
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/construction.jpg
-heroAlt: "Construction site with scaffolding and bare concrete walls, a Selorin banner and yellow-and-black hazard tape in front, and timber stacked to one side"
+heroImage: /images/open-pit-mine.jpg
+heroAlt: "Open-pit mine with haul trucks and drilling rigs"
 translationKey: construction-demolition-waste-management-plan
 relatedServices: [waste-management, circular-economy, environmental-management-plans, environmental-compliance]
 relatedIndustries: [construction, real-estate, infrastructure]
@@ -20,7 +20,7 @@ faqs:
   - q: "Is a construction and demolition waste management plan mandatory in Saudi Arabia?"
     a: "Waste activities in the Kingdom are regulated by the National Center for Waste Management (MWAN) under the Waste Management Law and its regulations, and the conditions of a project's environmental approval or municipal building and demolition permits may also cover waste. What applies depends on the project, its location and its approvals, and guidance is updated from time to time, so confirm current requirements with MWAN and your permitting authorities. In every case, a written plan is the practical way to show that waste was handled lawfully."
   - q: "Who should prepare the plan: the developer or the contractor?"
-    a: "Usually both contribute. The developer sets the requirements and targets in the tender and contract, the main contractor prepares the detailed plan for its methods, site layout and subcontractors, and the supervision consultant reviews it before mobilisation and checks it during the works. Whoever writes it, the plan should name one accountable person on site and be updated whenever the programme or construction methods change."
+    a: "Usually both contribute. The developer sets the requirements and targets in the tender and contract, the main contractor prepares the detailed plan for its methods, site layout and subcontractors, and the supervision consultant reviews it before mobilisation and checks it during the works. Whoever writes it, the plan should name one person on site who is responsible for it, and be updated whenever the programme or construction methods change."
   - q: "How can we estimate C&D waste quantities before work starts?"
     a: "Use a different source for each phase: a pre-demolition survey of existing structures, cut-and-fill volumes from the earthworks design, and bill of quantities figures multiplied by wastage allowances, ideally taken from your own completed projects. Convert volumes to tonnes with a stated bulk density and record every assumption. Then compare the estimate with weighed quantities each month and update it."
   - q: "Can crushed concrete or excavated soil be reused on the same site?"
@@ -48,7 +48,7 @@ An operating facility produces broadly similar waste every month. A construction
 | Section | What it covers |
 |---|---|
 | Project scope | Location, phases, programme, demolition and excavation scope |
-| Roles | Accountable person on site; duties of contractor, subcontractors and consultant |
+| Roles | Person responsible on site; duties of contractor, subcontractors and consultant |
 | Waste estimate | Expected quantities by stream and by phase |
 | Hazardous materials | Pre-demolition survey and removal sequence |
 | Segregation and storage | Waste area on the site layout, containers, signage, storage rules |

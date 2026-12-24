@@ -25,7 +25,7 @@ export function organizationSchema() {
     identifier: { "@type": "PropertyValue", propertyID: "SA Unified National Number", value: "7054829457" },
     alternateName: [site.name.ar, "Selorin"],
     url: site.url,
-    logo: { "@type": "ImageObject", url: `${site.url}/icons/selorin-mark.svg` },
+    logo: { "@type": "ImageObject", url: `${site.url}/icons/app/icon-512.png` },
     image: `${site.url}/images/og-default.jpg`,
     description: "Environmental advisory and services firm in Saudi Arabia serving the GCC, providing environmental permitting and compliance, environmental impact assessment, environmental monitoring, waste management and sustainability advisory.",
     email: site.email,

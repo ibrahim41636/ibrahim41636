@@ -3,6 +3,9 @@
 // shared by the Worker (functions/api/portal.ts, functions/api/projects.ts) and unit tested.
 import { STAGES } from "./tracking";
 import { SIGN_AR, SIGN_EN, formatSar, mailHtml, type Lang, type Trigger } from "./payments";
+import logo from "../data/logo.json";
+
+const CONTRACT_LOGO = `<svg viewBox="0 0 ${logo.fullWidth} 100" width="${Math.round(logo.fullWidth * 0.44)}" height="44" fill="currentColor" role="img" aria-label="Selorin | سيلورين"><path d="${logo.mark}${logo.word}${logo.tag}"/></svg>`;
 
 export { STAGES };
 
@@ -247,7 +250,7 @@ export function contractDocument(c: ContractInput): string {
   .bar button { font: inherit; font-weight: 700; padding: 9px 16px; border: 0; border-radius: 8px; background: #cdefd3; color: #0b3b2a; cursor: pointer; }
   .sheet { position: relative; max-width: 820px; margin: 24px auto; background: #fff; padding: 44px 48px; box-shadow: 0 6px 28px rgba(0,0,0,.08); }
   header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #0b3b2a; padding-bottom: 12px; margin-bottom: 18px; }
-  header .brand { font-weight: 700; font-size: 22px; color: #0b3b2a; letter-spacing: .02em; }
+  header .brand svg { display: block; height: 44px; width: auto; max-width: 100%; color: #0b3b2a; }
   header .meta { font-size: 12.5px; color: #4a4f4c; text-align: end; }
   h1 { font-size: 21px; text-align: center; margin: 8px 0 18px; }
   h2 { font-size: 15px; margin: 18px 0 6px; color: #0b3b2a; }
@@ -271,7 +274,7 @@ export function contractDocument(c: ContractInput): string {
 </style></head><body>
 <div class="bar"><button type="button" onclick="window.print()">${ar ? "تحميل PDF أو طباعة" : "Download PDF or print"}</button><span>${ar ? "اختر «حفظ بصيغة PDF» من نافذة الطباعة لحفظ نسخة." : "Choose “Save as PDF” in the print window to keep a copy."}</span></div>
 <main class="sheet">
-<header><div class="brand">Selorin | سيلورين</div><div class="meta">${ar ? "رقم العقد" : "Contract no."}: ${L(c.contractNo)}<br>${ar ? "التاريخ" : "Date"}: ${L(c.date)}</div></header>
+<header><div class="brand">${CONTRACT_LOGO}</div><div class="meta">${ar ? "رقم العقد" : "Contract no."}: ${L(c.contractNo)}<br>${ar ? "التاريخ" : "Date"}: ${L(c.date)}</div></header>
 ${banner}
 <h1>${ar ? "عقد تقديم خدمات بيئية" : "Environmental Services Contract"}</h1>
 ${intro}

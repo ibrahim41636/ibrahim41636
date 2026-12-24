@@ -16,6 +16,6 @@ const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "nav.i
 <Base lang={lang} path={path} title={a.name} description={a.bio.replace(/\[CONTENT REQUIRED[^\]]*\]/g, "").slice(0, 160)} breadcrumbs={crumbs}
   schema={[{ "@type": author.data.type === "Person" ? "ProfilePage" : "AboutPage", mainEntity: { "@type": author.data.type, name: a.name, description: a.bio, ...(author.data.type === "Person" ? { jobTitle: a.role, worksFor: { "@id": "https://selorin.co/#organization" } } : { "@id": "https://selorin.co/#organization" }) } }]}
   analytics={{ page_type: "author" }}>
-  <PageHero lang={lang} crumbs={crumbs} eyebrow={a.role} title={a.name} leadHtml={markRequired(a.bio)} />
+  <PageHero lang={lang} crumbs={crumbs} title={a.name} leadHtml={markRequired(a.bio)} />
   <section class="section"><div class="container grid grid-3">{posts.map((p) => <InsightCard lang={lang} post={p} />)}</div></section>
 </Base>

@@ -21,9 +21,9 @@ const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "nav.s
   description={ar ? "خدمات سيلورين البيئية: التصاريح والامتثال، وتقييم الأثر البيئي، والرصد والقياس، والبيئة البحرية، والمواقع الملوثة، والنفايات، والاستدامة والمناخ، والطاقة المتجددة." : "Selorin's environmental services in Saudi Arabia: permitting, EIA, monitoring, marine and coastal studies, contaminated land, waste, ESG, climate and renewable energy."}
   schema={[collectionSchema(lang, "/services/", t(lang, "nav.services"), services.map((s) => ({ name: s.data[lang].name, path: `/services/${s.id}/` })))]}
   analytics={{ page_type: "services_hub" }}>
-  <PageHero lang={lang} crumbs={crumbs} photo={pageImage("services")} eyebrow={t(lang, "nav.services")}
-    title={ar ? "خدمات بيئية مترابطة، من الدراسة إلى الامتثال المستمر" : "Connected environmental services, from first study to ongoing compliance"}
-    lead={ar ? `${services.length} خدمة ضمن ${categories.length} مجالات، يربط بينها فريق واحد يفهم متطلباتك التنظيمية ويحوّلها إلى مخرجات واضحة.` : `${services.length} services across ${categories.length} practice areas, connected by one team that understands your regulatory requirements and turns them into clear deliverables.`} />
+  <PageHero lang={lang} crumbs={crumbs} photo={pageImage("services")}
+    title={ar ? "خدماتنا البيئية في السعودية" : "Our environmental services in Saudi Arabia"}
+    lead={ar ? `${services.length} خدمة في ${categories.length} مجالات. إن لم تعرف أيها تحتاج، صف لنا مشروعك ونقترح عليك.` : `${services.length} services in ${categories.length} areas. If you are not sure which one you need, describe your project and we will suggest one.`} />
   <nav class="section-tight bg-white border-top" aria-label={ar ? "المجالات" : "Practice areas"} style="padding-block:20px">
     <div class="container" style="display:flex;flex-wrap:wrap;gap:8px">
       {categories.map((c) => <a class="pill" href={`#${c.id}`} style="text-decoration:none;padding:8px 14px">{c.name[lang]}</a>)}
@@ -34,7 +34,6 @@ const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "nav.s
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">{String(i + 1).padStart(2, "0")} · {t(lang, "nav.services")}</p>
             <h2 id={`h-${c.id}`}>{c.name[lang]}</h2>
           </div>
           <div style="max-width:52ch">

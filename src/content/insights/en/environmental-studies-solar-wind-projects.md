@@ -6,7 +6,7 @@ category: sustainability
 date: 2026-10-06
 author: selorin-editorial
 heroImage: /images/wind-farm.jpg
-heroAlt: "Wind turbines across farmland at sunrise"
+heroAlt: "Wind turbines across green fields"
 translationKey: environmental-studies-solar-wind-projects
 relatedServices: [environmental-impact-assessment, environmental-permitting, environmental-management-plans, dust-monitoring, sustainability-advisory]
 relatedIndustries: [energy, infrastructure]

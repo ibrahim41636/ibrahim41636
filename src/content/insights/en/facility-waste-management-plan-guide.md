@@ -5,8 +5,8 @@ description: "What a facility waste management plan should cover: inventory, cla
 category: industry-guides
 date: 2026-10-06
 author: selorin-editorial
-heroImage: /images/landscape-logo.jpg
-heroAlt: "Open landscape at sunrise, representing the environment that responsible waste management protects"
+heroImage: /images/renew-factory.jpg
+heroAlt: "Ducts and compressors in an industrial plant room"
 translationKey: facility-waste-management-plan-guide
 relatedServices: [waste-management, circular-economy, environmental-compliance, environmental-records]
 relatedIndustries: [industrial-manufacturing, construction, healthcare, hospitality, waste-recycling]
@@ -15,7 +15,7 @@ keyTakeaways:
   - "Correct classification, especially separating hazardous from non-hazardous waste, drives every later decision on storage, transport and disposal."
   - "Segregation at source is the cheapest way to cut disposal costs and raise the share of waste that can be recycled or recovered."
   - "Transport and disposal should only use licensed contractors, with documentation that traces each load from your site to its final destination."
-  - "Records and simple KPIs turn the plan from a document into a managed system that stands up to inspection."
+  - "Records and simple KPIs turn the plan from a document into a managed system that is ready for inspection."
 faqs:
   - q: "Who needs a waste management plan?"
     a: "Any facility that generates significant or hazardous waste benefits from one, and many projects are required to have one as part of their environmental approvals or permit conditions. Construction projects, industrial plants, hospitals, hotels and large commercial facilities are typical examples. Check the conditions attached to your own approvals to confirm what is required."
@@ -106,7 +106,7 @@ A small set of KPIs is enough to show progress: total waste generated, share of 
 
 ## 8. Assign responsibilities and train
 
-Name the person accountable for the plan and the people responsible for each area. Train new staff and contractors on segregation and spill response, and repeat the training when procedures change.
+Name the person in charge of the plan and the people responsible for each area. Train new staff and contractors on segregation and spill response, and repeat the training when procedures change.
 
 ## How Selorin helps
 

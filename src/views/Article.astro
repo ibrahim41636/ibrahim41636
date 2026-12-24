@@ -13,6 +13,7 @@ import { getInsights, insightSlug, readingTime, type Insight } from "@/lib/conte
 import { SERVICE_ICON, INDUSTRY_ICON } from "@/lib/icons";
 import { articleSchema, faqSchema } from "@/lib/schema";
 import { socialAsset } from "@/lib/social-assets";
+import { photoBySrc } from "@/data/imagery";
 interface Props { lang: Lang; post: Insight }
 const { lang, post } = Astro.props;
 const d = post.data;
@@ -26,13 +27,14 @@ const path = `/insights/${slug}/`;
 const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "nav.insights"), path: "/insights/" }, { name: d.title, path }];
 const mins = readingTime(post.body, lang);
 const firstService = services[0]?.id;
+const photo = photoBySrc(d.heroImage);
 // Branded 1200×630 link-preview card when it has been rendered (scripts/social-images), else the hero photo.
 const ogImage = socialAsset(`/social/og/${lang}/${slug}.jpg`) ?? d.heroImage;
 ---
 <Base lang={lang} path={path} title={d.seoTitle ?? d.title} description={d.description} type="article" image={ogImage} imageAlt={d.heroAlt} breadcrumbs={crumbs}
   schema={[articleSchema(lang, { slug, title: d.title, description: d.description, date: d.date, updated: d.updated, image: d.heroImage, author: { name: author?.data[lang].name ?? "Selorin", type: author?.data.type ?? "Organization" }, about: services.map((s) => s.data[lang].name) }), ...(d.faqs.length ? [faqSchema(d.faqs)] : [])]}
   analytics={{ page_type: "article", insight_category: d.category, service_slug: firstService ?? "" }}>
-  <PageHero lang={lang} crumbs={crumbs} eyebrow={insightCategories[d.category][lang]} title={d.title} lead={d.description}>
+  <PageHero lang={lang} crumbs={crumbs} title={d.title} lead={d.description}>
     <p class="meta mt-5" style="color:#a9b2ad;font-size:var(--fs-14)">
       <span>{t(lang, "insights.by")} <a href={href(lang, `/insights/authors/${d.author.id}/`)} style="color:#fff">{author?.data[lang].name}</a></span>
       <time datetime={d.date.toISOString()}>{formatDate(lang, d.date)}</time>
@@ -40,7 +42,9 @@ const ogImage = socialAsset(`/social/og/${lang}/${slug}.jpg`) ?? d.heroImage;
     </p>
   </PageHero>
   <div class="container" style="margin-top:-1px">
-    <Picture src={d.heroImage} alt={d.heroAlt} width={1600} height={900} loading="eager" style="width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:0 0 16px 16px" />
+    <figure class="article-photo">
+      <Picture src={d.heroImage} alt={d.heroAlt} width={photo?.width ?? 1600} height={photo?.height ?? 900} loading="eager" />
+    </figure>
   </div>
   <article class="section">
     <div class="container with-toc">

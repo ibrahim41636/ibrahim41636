@@ -6,7 +6,7 @@ category: industry-guides
 date: 2026-10-18
 author: selorin-editorial
 heroImage: /images/renew-home-storage.jpg
-heroAlt: "لوحات توزيع كهربائية وعاكس وبطاريات تخزين مثبتة على جدار مرآب"
+heroAlt: "عاكس شمسي وبطاريات منزلية على جدار"
 translationKey: ev-chargers-compounds-buildings-saudi-arabia
 relatedServices: [ev-charging-stations, solar-energy-systems, battery-energy-storage, renewable-energy-feasibility]
 relatedIndustries: [real-estate, hospitality, commercial-facilities]

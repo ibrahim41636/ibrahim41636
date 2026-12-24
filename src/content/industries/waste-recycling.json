@@ -44,7 +44,7 @@
       },
       {
         "title": "Proving environmental benefit",
-        "description": "Clients and investors want measured recycling rates, avoided emissions and output quality rather than general statements."
+        "description": "Clients and investors ask for measured recycling rates, avoided emissions and output quality, not general statements."
       }
     ],
     "requirements": [
@@ -84,7 +84,7 @@
       },
       {
         "q": "Can you calculate the emissions avoided by our recycling operations?",
-        "a": "Yes. Using recognised methods, we compare the emissions of your recycling process with the disposal and virgin material production it replaces, and document assumptions clearly so the figures can be defended in tenders and reports."
+        "a": "Yes. Using recognised methods, we compare the emissions of your recycling process with the disposal and virgin material production it replaces, and document assumptions clearly so the figures can be checked in tenders and reports."
       }
     ]
   },
@@ -117,7 +117,7 @@
       },
       {
         "title": "إثبات الفائدة البيئية",
-        "description": "يطلب العملاء والمستثمرون معدلات تدوير مقيسة وانبعاثات متجنبة وجودة للمخرجات بدلًا من العبارات العامة."
+        "description": "يطلب العملاء والمستثمرون معدلات تدوير وانبعاثات متجنبة وجودة للمخرجات مقيسة بالأرقام."
       }
     ],
     "requirements": [
@@ -157,7 +157,7 @@
       },
       {
         "q": "هل يمكنكم حساب الانبعاثات التي تتجنبها عمليات التدوير لدينا؟",
-        "a": "نعم، نقارن باستخدام أساليب معتمدة انبعاثات عملية التدوير بانبعاثات التخلص وإنتاج المواد الخام التي تحل محلها، ونوثق الافتراضات بوضوح ليمكن الدفاع عن الأرقام في المنافسات والتقارير."
+        "a": "نعم، نقارن باستخدام أساليب معتمدة انبعاثات عملية التدوير بانبعاثات التخلص وإنتاج المواد الخام التي تحل محلها، ونوثق الافتراضات ليمكن مراجعة الأرقام في المنافسات والتقارير."
       }
     ]
   }

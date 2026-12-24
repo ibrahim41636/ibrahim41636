@@ -6,7 +6,7 @@ category: technical-articles
 date: 2026-11-22
 author: selorin-editorial
 heroImage: /images/monitoring-station.jpg
-heroAlt: "Solar-powered environmental monitoring station with weather and air sensors"
+heroAlt: "Weather and environmental monitoring station in open country"
 translationKey: noise-measurement-construction-sites-facilities
 relatedServices: [noise-monitoring, environmental-management-plans, environmental-impact-assessment, environmental-monitoring]
 relatedIndustries: [construction, industrial-manufacturing, infrastructure, energy]
@@ -15,7 +15,7 @@ keyTakeaways:
   - "Environmental noise measurement assesses a site's effect on its surroundings at the boundary and at sensitive receptors. It is different from occupational noise measurement, which assesses worker exposure."
   - "The main indicator is usually the equivalent continuous level (LAeq), together with maximum and background levels, because a single number never tells the whole story."
   - "A short attended survey suits baselines and complaint checks, while continuous monitoring suits long construction projects and facilities with repeated complaints."
-  - "A good report records locations, instruments and their calibration, weather and an activity log, so its results hold up in front of an inspector or a neighbour."
+  - "A good report records locations, instruments and their calibration, weather and an activity log, so an inspector or a neighbour can check its results."
 faqs:
   - q: "Is noisy work allowed on construction sites at night?"
     a: "The Executive Regulation for Noise allows noise standards to be exceeded at construction sites from 7 am to 6 pm. Outside those hours the usual standards apply, so a project that has to work at night needs advance planning, mitigation and measurement that shows compliance at nearby receptors."
@@ -29,7 +29,7 @@ faqs:
 
 Noise is invisible, so many projects pay it no attention until the first complaint arrives from a neighbour or an inspector asks for measurement records. At that point the question is simple: do we have numbers we can rely on?
 
-This guide explains how **noise measurement** works at construction sites and facilities, and what a report needs to contain to be useful and defensible.
+This guide explains how **noise measurement** works at construction sites and facilities, and what a report needs to contain to be useful and verifiable.
 
 ## What sets noise standards in Saudi Arabia?
 

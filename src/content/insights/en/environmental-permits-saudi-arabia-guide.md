@@ -5,8 +5,8 @@ description: "What environmental permits are, which activities need them, how co
 category: industry-guides
 date: 2026-10-05
 author: selorin-editorial
-heroImage: /images/fields.jpg
-heroAlt: "Open fields under a clear sky, representing land and activities regulated through environmental permits"
+heroImage: /images/hero-fields.jpg
+heroAlt: "Farm fields seen from above"
 translationKey: environmental-permits-saudi-arabia-guide
 relatedServices: [environmental-permitting, environmental-compliance, environmental-impact-assessment]
 relatedIndustries: [industrial-manufacturing, construction, energy, oil-gas, waste-recycling]
@@ -31,7 +31,7 @@ This guide explains which activities typically need a permit, how construction a
 
 ## What an environmental permit does
 
-A permit does three things. It confirms that the authority has reviewed the activity and accepts it in principle. It sets conditions the operator must meet, such as emission and discharge controls, monitoring, record keeping and reporting. And it creates an accountable record against which compliance can be inspected.
+A permit does three things. It confirms that the authority has reviewed the activity and accepts it in principle. It sets conditions the operator must meet, such as emission and discharge controls, monitoring, record keeping and reporting. It also creates a record against which compliance can be inspected.
 
 The conditions are the part that matters most day to day. A permit is not a certificate to frame and forget; it is a set of obligations that operations, maintenance and HSE teams need to understand and track.
 
@@ -47,7 +47,7 @@ Activities are generally classified according to their potential environmental i
 - Activities with air emissions, wastewater discharges or significant noise
 - Fuel stations, workshops and other commercial activities handling hazardous materials
 
-Classification depends on the nature, scale and location of the activity. Because the criteria are set and updated by the authorities, confirm the classification of your activity with the competent authority rather than relying on a general list.
+Classification depends on the nature, scale and location of the activity. The authorities set and update the criteria, so confirm the classification of your activity with the competent authority. A general list may be out of date.
 
 ## Construction versus operation
 

@@ -18,7 +18,7 @@ const title = name ? (ar ? `اطلب خدمة ${name}` : `Request ${name}`) : (a
     <div class="container split split--form">
       <div style="position:sticky;top:96px">
         {service && <p class="mb-5"><a class="muted" href={href(lang, `/services/${service}/`)} style="font-size:var(--fs-14)">{ar ? "→ العودة إلى" : "← Back to"} {name}</a></p>}
-        <p class="eyebrow">{ar ? "طلب خدمة" : "Service request"}</p>
+        
         <h1 style="font-size:var(--fs-h2)">{title}</h1>
         <p class="lead">{serviceDescription ?? (ar ? "ثلاث خطوات قصيرة. كلما شاركت تفاصيل أكثر، كان ردّنا أدق." : "Three short steps. The more detail you share, the more precise our response.")}</p>
         <ul class="checklist mt-6">

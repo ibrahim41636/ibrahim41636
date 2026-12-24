@@ -5,8 +5,8 @@ description: "A practical guide to Saudi Arabia's aquatic media pollution regula
 category: regulatory-updates
 date: 2026-12-13
 author: selorin-editorial
-heroImage: /images/water.jpg
-heroAlt: "Clear water surface with light reflections and a wave symbol in the centre"
+heroImage: /images/offshore-wind.jpg
+heroAlt: "Offshore wind turbines over turquoise sea"
 translationKey: aquatic-media-pollution-regulation-saudi-arabia
 relatedServices: [water-quality-monitoring, desalination-brine-discharge, marine-monitoring, environmental-permitting, environmental-records]
 relatedIndustries: [industrial-manufacturing, food-beverage, oil-gas, energy, infrastructure]

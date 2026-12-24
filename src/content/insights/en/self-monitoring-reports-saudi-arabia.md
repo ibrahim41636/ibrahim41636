@@ -6,7 +6,7 @@ category: environmental-compliance
 date: 2026-10-25
 author: selorin-editorial
 heroImage: /images/monitoring-station.jpg
-heroAlt: "A field environmental monitoring station fitted with measuring instruments on an open site"
+heroAlt: "Weather and environmental monitoring station in open country"
 translationKey: self-monitoring-reports-saudi-arabia
 relatedServices: [environmental-monitoring, air-quality-monitoring, water-quality-monitoring, environmental-compliance]
 relatedIndustries: [industrial-manufacturing, oil-gas, waste-recycling]
@@ -29,11 +29,11 @@ faqs:
 
 Many industrial and service facilities in Saudi Arabia have an environmental permit that requires them to prepare and submit **self-monitoring reports** on a regular basis. Yet the same questions keep coming up: what needs to be measured, when, by whom, and what happens when a result is above the limit?
 
-This guide answers those questions in practical terms and explains how to build a self-monitoring programme that stands up to review and inspection.
+This guide answers those questions and explains how to build a self-monitoring programme that is ready for review and inspection.
 
 ## What is self-monitoring?
 
-Self-monitoring means the facility itself, or a qualified provider it appoints, measures its environmental indicators, records them and reports them to the regulator. Rather than relying on inspections alone, the facility supplies regular data showing that it operates within the permitted limits.
+Self-monitoring means the facility itself, or a qualified provider it appoints, measures its environmental indicators, records them and reports them to the regulator. The authority does not rely on inspections alone: the facility also sends regular data showing that it operates within the permitted limits.
 
 Depending on the activity, monitoring usually covers one or more of:
 
@@ -103,6 +103,6 @@ The same mistakes usually surface during inspections, as our guide to [preparing
 
 ## How Selorin helps
 
-We review your environmental permit and its conditions and turn them into a clear monitoring programme: parameters, sampling points, frequency and responsibilities. We then carry out field measurements or coordinate them with qualified providers, prepare reports in a format that is easy to review, and follow up any result that needs corrective action as part of our [environmental compliance](/services/environmental-compliance/) services.
+We review your environmental permit and its conditions and write a monitoring programme from them: parameters, sampling points, frequency and responsibilities. We then carry out field measurements or coordinate them with qualified providers, prepare reports in a format that is easy to review, and follow up any result that needs corrective action as part of our [environmental compliance](/services/environmental-compliance/) services.
 
 If your facility must submit self-monitoring reports and you want to be sure they are complete, [request a review of your monitoring programme](/request/environmental-monitoring/). The quote is free, and we reply within one business day.

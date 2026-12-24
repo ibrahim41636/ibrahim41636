@@ -22,7 +22,7 @@
       "You want to compare materials, designs or suppliers on environmental performance.",
       "You plan to publish an environmental product declaration and need the underlying LCA.",
       "Design teams want to know which components or processes drive environmental impact.",
-      "You intend to make environmental claims about a product and need defensible evidence.",
+      "You intend to make environmental claims about a product and need evidence to support them.",
       "Green building projects request product life cycle data for credits or material selection."
     ],
     "deliver": [
@@ -62,7 +62,7 @@
       { "q": "Can you issue our environmental product declaration (EPD)?", "a": "EPDs are verified independently and published through a programme operator under the applicable product category rules. Our role is to prepare the underlying LCA and background report so they are ready for that process: correct scope, compliant calculation rules, documented data and clear results. We can also help you identify suitable product category rules and respond to the verifier's questions during review." },
       { "q": "What data do we need to provide?", "a": "Mainly production data for a representative period, usually a year: quantities of raw materials and their suppliers, energy and fuel use, water use, emissions, waste and packaging, and production output. Information on transport distances, product use and end of life may also be needed depending on the system boundary. Where data is not available, we use recognised background databases and report the effect on data quality." },
       { "q": "What do cradle-to-gate and cradle-to-grave mean?", "a": "These terms describe the system boundary of the study. Cradle-to-gate covers impacts from raw material extraction up to the point where the product leaves the factory gate. Cradle-to-grave adds distribution, use and end-of-life stages. The choice depends on the purpose of the study and on product category rules where an EPD is intended. Business-to-business products are often assessed cradle-to-gate, with optional stages added as needed." },
-      { "q": "Can we use LCA results in marketing claims?", "a": "LCA results can support environmental claims, but claims must be accurate, specific and consistent with the study's scope and limitations. Comparative claims made publicly require the study to meet ISO 14044 requirements for comparative assertions, including critical review by an independent panel. We help you understand what the results do and do not support, so that claims remain defensible and avoid overstatement." },
+      { "q": "Can we use LCA results in marketing claims?", "a": "LCA results can support environmental claims, but claims must be accurate, specific and consistent with the study's scope and limitations. Comparative claims made publicly require the study to meet ISO 14044 requirements for comparative assertions, including critical review by an independent panel. We help you understand what the results do and do not support, so your claims do not go further than the evidence." },
       { "q": "Do you carry out cradle-to-grave assessments in Riyadh and across Saudi Arabia?", "a": "Yes. The boundary is agreed at the start: cradle-to-gate covers raw materials to the factory gate, while cradle-to-grave also covers distribution, use and end of life. The choice depends on why the results are needed, and the study follows ISO 14040 and ISO 14044." }
     ]
   },
@@ -85,7 +85,7 @@
       "ترغبون في مقارنة المواد أو التصاميم أو الموردين من حيث الأداء البيئي.",
       "تخططون لنشر إقرار بيئي للمنتج (EPD) وتحتاجون إلى دراسة تقييم دورة الحياة التي يستند إليها.",
       "يريد فريق التصميم معرفة المكونات أو العمليات الأكثر تأثيرًا في البيئة.",
-      "تعتزمون تقديم ادعاءات بيئية عن منتج وتحتاجون إلى أدلة يمكن الدفاع عنها.",
+      "تعتزمون تقديم ادعاءات بيئية عن منتج وتحتاجون إلى أدلة تدعمها.",
       "تطلب مشاريع المباني الخضراء بيانات دورة حياة المنتجات لاحتساب النقاط أو اختيار المواد."
     ],
     "deliver": [
@@ -101,7 +101,7 @@
       { "title": "جمع البيانات", "description": "نرسل نماذج البيانات، ونجمع بيانات الإنتاج للفترة المرجعية، ونزور المرافق عند الحاجة لفهم العمليات ونقاط القياس." },
       { "title": "النمذجة", "description": "نبني نموذج دورة الحياة في برمجيات التقييم المتخصصة، ونربط البيانات الأولية بمجموعات البيانات المرجعية، ونطبق قواعد التوزيع والاستبعاد باتساق." },
       { "title": "تقييم الأثر", "description": "نحتسب النتائج لفئات الأثر المختارة، ومنها إمكانية الاحترار العالمي، ونفصّلها حسب مرحلة دورة الحياة والعملية." },
-      { "title": "التفسير", "description": "نحدد النقاط الساخنة، ونجري تحليلات الحساسية والسيناريوهات، ونتحقق من الاكتمال والاتساق، ونبيّن حدود الدراسة بوضوح." },
+      { "title": "التفسير", "description": "نحدد النقاط الساخنة، ونجري تحليلات الحساسية والسيناريوهات، ونتحقق من الاكتمال والاتساق، ونبيّن حدود الدراسة." },
       { "title": "إعداد التقرير", "description": "نُعد تقرير الدراسة وفق متطلبات ISO 14044، وندعم المراجعة النقدية أو التحقق من الإقرار البيئي متى تطلبت الدراسة ذلك." }
     ],
     "deliverables": [
@@ -125,7 +125,7 @@
       { "q": "هل يمكنكم إصدار الإقرار البيئي لمنتجنا (EPD)؟", "a": "يخضع الإقرار البيئي للمنتج لتحقق مستقل، ويُنشر عبر مشغّل برنامج وفق قواعد فئة المنتج المنطبقة. ودورنا إعداد دراسة تقييم دورة الحياة وتقريرها الداعم بحيث يكونان جاهزين لهذه العملية: نطاق صحيح، وقواعد احتساب مطابقة، وبيانات موثقة، ونتائج واضحة. ويمكننا أيضًا مساعدتكم في تحديد قواعد فئة المنتج المناسبة والرد على استفسارات جهة التحقق أثناء المراجعة." },
       { "q": "ما البيانات التي نحتاج إلى تقديمها؟", "a": "بيانات الإنتاج لفترة تمثيلية، عادةً سنة: كميات المواد الخام ومورّدوها، واستهلاك الطاقة والوقود والمياه، والانبعاثات، والنفايات، ومواد التعبئة، وكمية الإنتاج. وقد تلزم أيضًا معلومات عن مسافات النقل واستخدام المنتج ونهاية عمره بحسب حدود النظام. وعند عدم توافر البيانات نستخدم قواعد بيانات مرجعية معترف بها، ونبيّن أثر ذلك في جودة البيانات." },
       { "q": "ما المقصود بحدود «من المهد إلى البوابة» و«من المهد إلى اللحد»؟", "a": "يصف هذان المصطلحان حدود نظام الدراسة. فحدود «من المهد إلى البوابة» تغطي الآثار من استخراج المواد الخام حتى خروج المنتج من بوابة المصنع، بينما تضيف حدود «من المهد إلى اللحد» مراحل التوزيع والاستخدام ونهاية العمر. ويتوقف الاختيار على غرض الدراسة وعلى قواعد فئة المنتج إذا كان الإقرار البيئي مستهدفًا. وكثيرًا ما تُقيَّم المنتجات الموجهة إلى قطاع الأعمال من المهد إلى البوابة، مع إضافة مراحل اختيارية عند الحاجة." },
-      { "q": "هل يمكننا استخدام نتائج تقييم دورة الحياة في الادعاءات التسويقية؟", "a": "يمكن أن تدعم النتائج الادعاءات البيئية، بشرط أن تكون الادعاءات دقيقة ومحددة ومتسقة مع نطاق الدراسة وحدودها. أما الادعاءات المقارنة المعلنة للجمهور فتتطلب أن تستوفي الدراسة متطلبات ISO 14044 الخاصة بالتأكيدات المقارنة، ومنها المراجعة النقدية من لجنة مستقلة. ونساعدكم في فهم ما تدعمه النتائج وما لا تدعمه، لتبقى ادعاءاتكم قابلة للدفاع بعيدًا عن المبالغة." },
+      { "q": "هل يمكننا استخدام نتائج تقييم دورة الحياة في الادعاءات التسويقية؟", "a": "يمكن أن تدعم النتائج الادعاءات البيئية، بشرط أن تكون الادعاءات دقيقة ومحددة ومتسقة مع نطاق الدراسة وحدودها. أما الادعاءات المقارنة المعلنة للجمهور فتتطلب أن تستوفي الدراسة متطلبات ISO 14044 الخاصة بالتأكيدات المقارنة، ومنها المراجعة النقدية من لجنة مستقلة. ونساعدكم في فهم ما تدعمه النتائج وما لا تدعمه، حتى لا تتجاوز ادعاءاتكم ما تثبته الأدلة." },
       { "q": "متى تحتاج الشركة إلى تقييم دورة حياة منتجها؟", "a": "حين يطلب العميل أو المشتري بيانات بيئية للمنتج، أو عند إعداد إقرار بيئي للمنتج (EPD)، أو للمقارنة بين مواد وتصاميم بديلة، أو لدعم ادعاء بيئي بدليل. ويُظهر التقييم المراحل الأكثر أثرًا لتوجيه التحسين إليها." }
     ]
   }

@@ -5,8 +5,8 @@ description: "Mostadam vs LEED for Saudi projects: how each green building ratin
 category: sustainability
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/hq.jpg
-heroAlt: "Exposed-concrete building with deep overhangs, full-height glazing, a Selorin sign and drought-tolerant grasses in a planter, lit by low evening sun"
+heroImage: /images/renew-villa-solar.jpg
+heroAlt: "Villa with solar panels on its roof"
 translationKey: green-building-certification-mostadam-leed
 relatedServices: [green-building-advisory, sustainable-buildings, life-cycle-assessment, sustainability-advisory]
 relatedIndustries: [real-estate, construction, hospitality, commercial-facilities]
@@ -97,7 +97,7 @@ The details differ between the two systems, but the path runs through the same s
 4. **Tender: transfer the obligations.** Write construction-stage requirements into the contractor's scope: waste segregation and records, indoor air quality protection, material submittals and commissioning, each with the evidence format you expect.
 5. **Early review, where offered.** Check whether your chosen system allows design-stage credits to be reviewed before construction. Where it does, an early review exposes weak credits while they can still be fixed.
 6. **Construction: collect evidence as you go.** Track submittals, waste records, photographs and commissioning results every month, not at the end.
-7. **Completion: final submission and responses.** Submit the file, answer reviewer comments with evidence rather than explanation, and receive the rating.
+7. **Completion: final submission and responses.** Submit the file, answer reviewer comments with evidence, not just explanations, and receive the rating.
 8. **Operation: measure.** Compare actual energy and water use with the design targets. The same data answers buyers' questions about running costs and supports any later rating of the building in operation.
 
 ## What documentation will reviewers expect?

@@ -28,7 +28,7 @@
       "For plant managers and HSE teams, the practical challenge is keeping permits, monitoring data, waste manifests and registers aligned and inspection-ready while production continues. Customers and parent companies increasingly ask for carbon and ESG data as well, so the same environmental data must serve both regulatory and commercial purposes."
     ],
     "challenges": [
-      { "title": "Stack and process emissions", "description": "Boilers, furnaces, dryers and process vents need periodic emission measurements against permit conditions, with sampling ports, access and records that hold up during inspection." },
+      { "title": "Stack and process emissions", "description": "Boilers, furnaces, dryers and process vents need periodic emission measurements against permit conditions, with sampling ports, safe access and records an inspector can check." },
       { "title": "Industrial wastewater", "description": "Effluent quality must meet the conditions of the discharge route, whether to a shared industrial treatment plant, sewer or on-site treatment, with sampling records to prove it." },
       { "title": "Hazardous waste streams", "description": "Spent oils, solvents, contaminated packaging and sludges require segregation, labelled storage, licensed transporters and manifests that trace each consignment to its final destination." },
       { "title": "Permit changes during growth", "description": "New lines, capacity increases or raw material changes can alter the facility's environmental profile and require permit amendments or supporting studies before operation." },
@@ -67,7 +67,7 @@
       "والتحدي العملي أمام مديري المصانع وفرق الصحة والسلامة والبيئة هو إبقاء التصاريح وبيانات الرصد وبيانات نقل النفايات والسجلات متسقة وجاهزة للتفتيش دون تعطيل الإنتاج، في وقت يطلب فيه العملاء والشركات الأم بيانات الكربون والحوكمة البيئية والاجتماعية والمؤسسية (ESG)، فتصبح البيانات البيئية ذاتها مطلوبة للأغراض التنظيمية والتجارية معًا."
     ],
     "challenges": [
-      { "title": "انبعاثات المداخن والعمليات", "description": "تحتاج الغلايات والأفران والمجففات وفتحات التنفيس إلى قياسات دورية للانبعاثات وفق شروط التصريح، مع فتحات أخذ عينات ومنافذ وصول وسجلات تصمد أمام التفتيش." },
+      { "title": "انبعاثات المداخن والعمليات", "description": "تحتاج الغلايات والأفران والمجففات وفتحات التنفيس إلى قياسات دورية للانبعاثات وفق شروط التصريح، مع فتحات أخذ عينات ومنافذ وصول وسجلات يمكن للمفتش مراجعتها." },
       { "title": "مياه الصرف الصناعي", "description": "يجب أن تستوفي جودة المياه المصرّفة شروط مسار التصريف، سواء إلى محطة معالجة مشتركة أو شبكة صرف أو معالجة داخلية، مع سجلات عينات تثبت ذلك." },
       { "title": "النفايات الخطرة", "description": "تتطلب الزيوت والمذيبات المستهلكة والعبوات الملوثة والحمأة فرزًا وتخزينًا موسومًا وناقلين مرخصين وبيانات نقل تتتبع كل شحنة حتى وجهتها النهائية." },
       { "title": "تعديل التصاريح مع التوسع", "description": "قد تغيّر خطوط الإنتاج الجديدة أو زيادة الطاقة أو تغيير المواد الخام الملف البيئي للمنشأة، فتستلزم تعديل التصريح أو دراسات داعمة قبل التشغيل." },

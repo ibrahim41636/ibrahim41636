@@ -6,7 +6,7 @@ category: regulatory-updates
 date: 2026-12-20
 author: selorin-editorial
 heroImage: /images/open-pit-mine.jpg
-heroAlt: "Excavators and haul trucks working in an open excavation site"
+heroAlt: "Open-pit mine with haul trucks and drilling rigs"
 translationKey: soil-pollution-regulation-saudi-arabia
 relatedServices: [contaminated-site-assessment, environmental-remediation, environmental-due-diligence, environmental-audits, environmental-records]
 relatedIndustries: [oil-gas, industrial-manufacturing, logistics-warehousing, real-estate, waste-recycling]

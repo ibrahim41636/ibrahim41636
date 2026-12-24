@@ -1,13 +1,17 @@
 // Selorin social graphics: HTML templates rendered to JPEG by render.mjs (headless Chromium).
 // Brand system from src/styles/global.css — forest green, mint accent, paper neutrals,
-// IBM Plex Sans Arabic / Inter, the sun·water·land mark and the topographic contour lines.
+// IBM Plex Sans Arabic / Inter, the company logo and the topographic contour lines.
 // Every template is 1080×1350 (4:5, the feed format for Instagram, LinkedIn, Facebook and X)
 // except og() which is 1200×630 for link previews and search.
 
+import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
 
 const font = (p) => pathToFileURL(resolve("node_modules", p)).href;
+
+const NAVY = "#001F3E";
+const LIME = "#DBE64C";
 
 export const C = {
   paper: "#f7f6f2", paper2: "#efece5", sand: "#e6dfd3", ink: "#121614", ink2: "#2a302d", muted: "#5d625f",
@@ -29,7 +33,17 @@ const L = {
 
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-const MARK = (color, size) => `<svg width="${size}" height="${size}" viewBox="0 0 100 100" fill="none" stroke="${color}" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><defs><clipPath id="m${size}"><circle cx="50" cy="50" r="43.5"/></clipPath></defs><circle cx="50" cy="50" r="45.5"/><g clip-path="url(#m${size})"><path d="M50 30V2M36 33 22 6M64 33 78 6M25 39 0 18M75 39 100 18"/><path d="M6 46c12 0 20-4 28-11 9-8 23-8 32 0 8 7 16 11 28 11"/><path d="M4 59c9-6 17-6 25 0s16 6 22-1 15-8 23 0 14 6 22 0"/><path d="M50 98C46 82 30 72 2 71M50 98c4-16 20-26 48-27"/><path d="M36 98C32 88 20 83 2 83M64 98c4-10 16-15 34-15"/></g></svg>`;
+// The company's own logo artwork (from the company profile). Never redraw it or set the name in a font.
+const LOGO = JSON.parse(readFileSync(resolve("src/data/logo.json"), "utf8"));
+const svgLogo = (color, height, width, paths) => `<svg width="${Math.round((height * width) / 100)}" height="${height}" viewBox="0 0 ${width} 100" fill="${color}" style="flex:none;display:block">${paths.map((d) => `<path d="${d}"/>`).join("")}</svg>`;
+/** The symbol alone. */
+const MARK = (color, size) => svgLogo(color, size, LOGO.markWidth, [LOGO.mark]);
+/** Symbol and name. */
+const WORDMARK = (color, height) => svgLogo(color, height, LOGO.wordmarkWidth, [LOGO.mark, LOGO.word]);
+/** The name alone, to set under the symbol. */
+const NAME = (color, height) => svgLogo(color, height, LOGO.wordmarkWidth - LOGO.wordStart, [LOGO.word]).replace('viewBox="0 0', `viewBox="${LOGO.wordStart} 0`);
+/** The full logo with the "Environmental Consulting" line, for large sizes. */
+const FULL = (color, height) => svgLogo(color, height, LOGO.fullWidth, [LOGO.mark, LOGO.word, LOGO.tag]);
 
 /** The brand's topographic line texture (same construction as src/components/Contours.astro). */
 function contours(color, opacity, seed = 1, w = 1080, h = 1350) {
@@ -57,9 +71,8 @@ body{font-family:Inter,Plex,sans-serif;color:${C.ink};-webkit-font-smoothing:ant
 .card{position:relative;width:${w}px;height:${h}px;overflow:hidden}
 .contours{position:absolute;inset:0;width:100%;height:100%}
 .brandbar{position:absolute;inset-inline:64px;bottom:52px;display:flex;align-items:center;justify-content:space-between;gap:24px;z-index:3}
-.brand{display:flex;align-items:center;gap:18px}
-.brand b{font-family:Inter,sans-serif;font-size:40px;font-weight:600;letter-spacing:-.5px;line-height:1}
-.brand small{display:block;font-size:19px;font-weight:500;opacity:.8;margin-top:6px}
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.brand small{display:block;font-size:19px;font-weight:500;opacity:.8}
 .url{font-family:Inter,sans-serif;font-size:24px;font-weight:600;letter-spacing:.3px}
 .chip{display:inline-block;padding:10px 22px;border-radius:999px;font-size:24px;font-weight:600;line-height:1.2}
 [data-fit]{overflow:hidden}
@@ -76,7 +89,7 @@ window.__fit = () => document.querySelectorAll('[data-fit]').forEach((el) => {
 }
 
 const brandbar = (lang, fg, accent) => `<div class="brandbar" style="color:${fg}">
-  <div class="brand">${MARK(accent, 64)}<div><b>Selorin</b><small>${esc(L[lang].brand)}</small></div></div>
+  <div class="brand">${WORDMARK(accent, 62)}<small>${esc(L[lang].brand)}</small></div>
   <div class="url" style="color:${accent}">selorin.co</div></div>`;
 
 /** Article launch post: hero photo, category, title. */
@@ -214,7 +227,7 @@ export function og(lang, { title, category, photo }) {
   <div style="position:absolute;top:56px;bottom:56px;${ar ? "right" : "left"}:60px;width:650px;display:flex;flex-direction:column;gap:22px;z-index:2">
     <span class="chip" style="align-self:flex-start;background:${C.mint};color:${C.deep};font-size:20px;padding:8px 18px">${esc(category)}</span>
     <h1 data-fit="28" style="flex:1;color:#fff;font-size:52px;line-height:1.3;font-weight:700">${esc(title)}</h1>
-    <div style="display:flex;align-items:center;gap:14px;color:#fff">${MARK(C.mint, 48)}<b style="font:600 30px Inter">Selorin</b><span style="color:${C.mint};font:600 20px Inter;margin-inline-start:auto">selorin.co</span></div>
+    <div style="display:flex;align-items:center;gap:14px;color:#fff">${WORDMARK(C.mint, 46)}<span style="color:${C.mint};font:600 20px Inter;margin-inline-start:auto">selorin.co</span></div>
   </div>`);
 }
 
@@ -222,25 +235,22 @@ export function og(lang, { title, category, photo }) {
  *  from the profile photo that LinkedIn, X and Facebook overlay on the left. */
 export function banner(lang, { width, height, line, safeInset = 0, align = "end" }) {
   const s = Math.min(height / 500, width / 1500) * 1.0;
-  const mark = Math.round(150 * s);
   return page(lang, width, height, `
   <div style="position:absolute;inset:0;background:radial-gradient(120% 140% at 80% 0%,${C.forest2} 0%,${C.forest} 45%,${C.deep} 100%)"></div>
   ${contours(C.mint, 0.13, 3, width, height)}
-  <div style="position:absolute;inset:0;padding-inline:${Math.round(width * 0.06) + safeInset}px;display:flex;align-items:center;justify-content:${align === "center" ? "center" : "flex-end"};gap:${Math.round(40 * s)}px;color:#fff;z-index:2" dir="ltr">
-    ${MARK(C.mint, mark)}
+  <div style="position:absolute;inset:0;padding-inline:${Math.round(width * 0.06) + safeInset}px;display:flex;align-items:center;justify-content:${align === "center" ? "center" : "flex-end"};color:#fff;z-index:2" dir="ltr">
     <div>
-      <div style="font:600 ${Math.round(110 * s)}px Inter;letter-spacing:-2px;line-height:1">Selorin</div>
-      <div style="font:600 ${Math.round(24 * s)}px Inter;letter-spacing:3px;color:${C.mint};margin-top:${Math.round(14 * s)}px">ENVIRONMENTAL ADVISORY &amp; SERVICES</div>
-      <div dir="rtl" style="font:600 ${Math.round(34 * s)}px Plex;margin-top:${Math.round(18 * s)}px;opacity:.95;text-align:left">${esc(line || "سيلورين للاستشارات والخدمات البيئية")}</div>
+      ${FULL(C.mint, Math.round(150 * s))}
+      <div dir="rtl" style="font:600 ${Math.round(34 * s)}px Plex;margin-top:${Math.round(34 * s)}px;opacity:.95;text-align:left">${esc(line || "سيلورين للاستشارات والخدمات البيئية")}</div>
     </div>
   </div>`);
 }
 
-/** Square avatar: the mark on forest green, centred for circular crops. */
+/** Square avatar: the symbol in the company's lime on navy, centred for circular crops. */
 export function avatar(lang, { size = 800 }) {
   return page(lang, size, size, `
-  <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,${C.forest2},${C.deep})"></div>
-  <div style="position:absolute;inset:0;display:grid;place-items:center">${MARK(C.mint, Math.round(size * 0.58))}</div>`);
+  <div style="position:absolute;inset:0;background:${NAVY}"></div>
+  <div style="position:absolute;inset:0;display:grid;place-items:center">${MARK(LIME, Math.round(size * 0.58))}</div>`);
 }
 
 /** Vertical 1080×1920 video frame (TikTok, YouTube Shorts, Reels): a rendered 4:5 card between brand bands. */
@@ -249,7 +259,7 @@ export function story(lang, { card, step, steps }) {
   <div style="position:absolute;inset:0;background:${C.deep}"></div>
   ${contours(C.mint, 0.10, 4, 1080, 1920)}
   <div style="position:absolute;inset-inline:64px;top:150px;display:flex;align-items:center;gap:18px;color:#fff;z-index:2" dir="ltr">
-    ${MARK(C.mint, 72)}<b style="font:600 44px Inter;letter-spacing:-.5px">Selorin</b>
+    ${WORDMARK(C.mint, 72)}
     <span style="margin-inline-start:auto;color:${C.mint};font:600 26px Inter">selorin.co</span>
   </div>
   <img src="${card}" style="position:absolute;left:0;top:285px;width:1080px;height:1350px;z-index:2">
@@ -266,7 +276,7 @@ export function endcard(lang, { line }) {
   ${contours(C.mint, 0.13, 6, 1080, 1920)}
   <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;padding:0 90px;text-align:center;color:#fff;z-index:2">
     ${MARK(C.mint, 260)}
-    <div style="font:600 120px Inter;letter-spacing:-3px;line-height:1">Selorin</div>
+    ${NAME("#fff", 150)}
     <div style="font-size:40px;font-weight:600;color:${C.mint}">${esc(L[lang].brand)}</div>
     <div data-fit="36" style="max-height:260px;font-size:62px;font-weight:700;line-height:1.4">${esc(line || (ar ? "تحتاج دعمًا في مشروعك؟ اطلب استشارة" : "Need support on your project? Request a consultation"))}</div>
     <div style="background:${C.mint};color:${C.deep};border-radius:999px;padding:26px 60px;font:700 52px Inter">selorin.co</div>

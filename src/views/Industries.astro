@@ -19,15 +19,14 @@ const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "nav.i
   description={ar ? "كيف تدعم سيلورين القطاعات الصناعية والإنشائية والعقارية والطاقة والنفط والغاز والرعاية الصحية وغيرها في الامتثال البيئي والرصد والاستدامة." : "How Selorin supports industrial, construction, real estate, energy, oil and gas and healthcare sectors with compliance, monitoring and sustainability."}
   schema={[collectionSchema(lang, "/industries/", t(lang, "nav.industries"), industries.map((i) => ({ name: i.data[lang].name, path: `/industries/${i.id}/` })))]}
   analytics={{ page_type: "industries_hub" }}>
-  <PageHero lang={lang} crumbs={crumbs} photo={pageImage("industries")} eyebrow={t(lang, "nav.industries")}
+  <PageHero lang={lang} crumbs={crumbs} photo={pageImage("industries")}
     title={ar ? "المتطلبات البيئية تختلف من قطاع لآخر" : "Environmental requirements differ by sector"}
     lead={ar ? "لكل قطاع مصادر انبعاث ونفايات واشتراطات مختلفة. اختر قطاعك لترى التحديات المعتادة والخدمات الأكثر صلة." : "Each sector has its own emission sources, wastes and permit conditions. Choose your sector to see the typical challenges and the most relevant services."} />
   <section class="section">
     <div class="container grid grid-3">
       {industries.map((ind) => (
-        <article class="card reveal">
-          <span class="icon"><Icon name={INDUSTRY_ICON[ind.id] ?? "factory"} /></span>
-          <h2 style="font-size:var(--fs-h4);margin:0"><a class="card-link" href={href(lang, `/industries/${ind.id}/`)} style="text-decoration:none" data-cta="industry_card">{ind.data[lang].name}</a></h2>
+        <article class="card">
+          <h2 style="font-size:var(--fs-h4);margin:0"><a class="card-link" href={href(lang, `/industries/${ind.id}/`)} data-cta="industry_card">{ind.data[lang].name}</a></h2>
           <p>{ind.data[lang].cardDescription}</p>
           <span class="link" aria-hidden="true">{t(lang, "cta.viewIndustry")} <Icon name="arrow" /></span>
         </article>

@@ -32,7 +32,7 @@ const steps = ar
   title={ar ? "تسجيل الموردين | أجهزة واستشاريون ومختبرات وشواحن" : "Supplier registration | Equipment, consultants, labs, EV chargers"}
   description={ar ? "سجّل منشأتك موردا لدى سيلورين: موردو الأجهزة البيئية، والاستشاريون، والمختبرات، وموردو شواحن السيارات الكهربائية، في جميع مناطق المملكة." : "Register your establishment as a Selorin supplier: environmental equipment, consultants, laboratories and EV chargers, across all regions of Saudi Arabia."}
   analytics={{ page_type: "suppliers" }}>
-  <PageHero lang={lang} crumbs={crumbs} photo={IMAGES.monitoringStation} eyebrow={label}
+  <PageHero lang={lang} crumbs={crumbs} photo={IMAGES.monitoringStation}
     title={ar ? "سجّل منشأتك ضمن موردي سيلورين" : "Become a Selorin supplier"}
     lead={ar ? "نعمل مع موردي الأجهزة البيئية والاستشاريين والمختبرات وموردي شواحن السيارات الكهربائية في جميع مناطق المملكة. سجّل مرة واحدة، ويصل تسجيلك مباشرة إلى فريقنا." : "We work with environmental equipment suppliers, consultants, laboratories and EV charger suppliers across every region of Saudi Arabia. Register once and your details go straight to our team."}>
     <div class="actions"><a class="btn btn--light" href="#register" data-cta="suppliers_hero_register">{ar ? "سجّل الآن" : "Register now"} <Icon name="arrow" class="arrow" /></a></div>
@@ -40,21 +40,21 @@ const steps = ar
 
   <section class="section">
     <div class="container">
-      <div class="section-head"><div><p class="eyebrow">{ar ? "من يمكنه التسجيل" : "Who can register"}</p><h2>{ar ? "أربعة أنواع من الموردين" : "Four kinds of supplier"}</h2></div><p class="lead">{ar ? "يمكن للمنشأة الواحدة اختيار أكثر من نوع، ويمكن تسجيل خدمات أخرى ذات صلة بالبيئة والطاقة." : "One establishment can choose more than one kind, and other environmental or energy services can be registered too."}</p></div>
-      <div class="grid grid-4">{types.map((c) => <article class="card"><span class="icon"><Icon name={c.icon} /></span><h3>{c.h}</h3><p>{c.p}</p></article>)}</div>
+      <div class="section-head"><div><h2>{ar ? "أربعة أنواع من الموردين" : "Four kinds of supplier"}</h2></div><p class="lead">{ar ? "يمكن للمنشأة الواحدة اختيار أكثر من نوع، ويمكن تسجيل خدمات أخرى ذات صلة بالبيئة والطاقة." : "One establishment can choose more than one kind, and other environmental or energy services can be registered too."}</p></div>
+      <div class="grid grid-4">{types.map((c) => <article class="card"><h3>{c.h}</h3><p>{c.p}</p></article>)}</div>
     </div>
   </section>
 
   <section class="section bg-white border-top">
     <div class="container">
-      <div class="section-head"><div><p class="eyebrow">{ar ? "على مستوى المملكة" : "Across the Kingdom"}</p><h2>{ar ? "التسجيل مفتوح في جميع المناطق" : "Open in every region"}</h2></div><p class="lead">{ar ? "حدّد منطقة مقرك الرئيسي والمناطق التي تستطيع العمل فيها، أو اختر جميع مناطق المملكة." : "Choose the region of your head office and the regions you can work in, or choose all regions of the Kingdom."}</p></div>
+      <div class="section-head"><div><h2>{ar ? "التسجيل مفتوح في جميع المناطق" : "Open in every region"}</h2></div><p class="lead">{ar ? "حدّد منطقة مقرك الرئيسي والمناطق التي تستطيع العمل فيها، أو اختر جميع مناطق المملكة." : "Choose the region of your head office and the regions you can work in, or choose all regions of the Kingdom."}</p></div>
       <ul class="area-list">{SAUDI_REGIONS.map((r) => <li><Icon name="pin" /><span>{r[lang]}</span></li>)}</ul>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
-      <div class="section-head"><div><p class="eyebrow">{ar ? "آلية التسجيل" : "How it works"}</p><h2>{ar ? "من التسجيل إلى التعاون" : "From registration to working together"}</h2></div></div>
+      <div class="section-head"><div><h2>{ar ? "من التسجيل إلى التعاون" : "From registration to working together"}</h2></div></div>
       <ol class="steps" style="list-style:none;padding:0">{steps.map(([h, p]) => <li class="step"><h3>{h}</h3><p>{p}</p></li>)}</ol>
     </div>
   </section>
@@ -62,7 +62,6 @@ const steps = ar
   <section class="section bg-paper-2" id="register">
     <div class="container split">
       <div>
-        <p class="eyebrow">{ar ? "نموذج التسجيل" : "Registration form"}</p>
         <h2>{ar ? "سجّل منشأتك" : "Register your establishment"}</h2>
         <p class="lead">{ar ? "يستغرق التسجيل بضع دقائق. جهّز رقم السجل التجاري أو الرقم الوطني الموحد، وملفك التعريفي إن وجد." : "Registration takes a few minutes. Have your CR or unified number ready, and your company profile if you have one."}</p>
         <ul class="area-list mt-5" style="grid-template-columns:1fr">

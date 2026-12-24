@@ -7,7 +7,7 @@ interface Props { lang: Lang; post: Insight }
 const { lang, post } = Astro.props;
 const d = post.data;
 ---
-<article class="media-card reveal" data-cat={d.category}>
+<article class="media-card" data-cat={d.category}>
   <Picture src={d.heroImage} alt={d.heroAlt} width={800} height={450} />
   <div class="body">
     <div class="meta"><span class="tag">{insightCategories[d.category][lang]}</span><time datetime={d.date.toISOString()}>{formatDate(lang, d.date)}</time><span>{readingTime(post.body, lang)} {t(lang, "insights.minRead")}</span></div>

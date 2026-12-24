@@ -140,13 +140,18 @@
       {
         "q": "Can solar be combined with batteries or EV chargers?",
         "a": "Yes. Batteries allow solar energy to be used in the evening or during peaks, and solar carports can supply EV chargers. We design these combinations as one integrated system."
+      },
+      {
+        "q": "What are the steps to install solar at a home or facility?",
+        "a": "A site visit and review of electricity bills to size the system, design around roof space, shading, heat and dust, meeting grid connection requirements of the regulator and the electricity company, then supply, installation, testing and commissioning, with a cleaning and maintenance plan."
       }
     ]
   },
   "ar": {
     "name": "أنظمة الطاقة الشمسية",
+    "h1": "تركيب أنظمة الطاقة الشمسية للمنازل والمصانع",
     "seoTitle": "تركيب الطاقة الشمسية للمنازل والمصانع في السعودية | سيلورين",
-    "metaDescription": "أنظمة طاقة شمسية على الأسطح والأرض ومظلات المواقف في السعودية للفلل والكمباوندات والمصانع: دراسة وتصميم وتركيب وربط بالشبكة.",
+    "metaDescription": "تركيب أنظمة طاقة شمسية للمنازل والكمباوندات والمصانع في السعودية: أسطح وأرض ومظلات مواقف، من الدراسة والتصميم إلى التركيب والربط بالشبكة.",
     "valueProp": "أنظمة طاقة شمسية بحجم استهلاكك الفعلي، مصممة لحرارة المملكة وغبارها، ومنفّذة من الزيارة الميدانية حتى الربط بالشبكة.",
     "cardDescription": "أنظمة كهروضوئية على الأسطح والأرض ومظلات المواقف للفلل والكمباوندات والمصانع والمباني التجارية، من دراسة الموقع والتصميم إلى التركيب والربط بالشبكة.",
     "keyBenefit": "خفض فاتورة الكهرباء بنظام مصمم على أحمالك الفعلية",
@@ -265,6 +270,10 @@
       {
         "q": "هل يمكن دمج الطاقة الشمسية مع البطاريات أو شواحن السيارات؟",
         "a": "نعم. تتيح البطاريات استخدام الطاقة الشمسية مساءً أو وقت الذروة، ويمكن لمظلات المواقف الشمسية تغذية شواحن السيارات الكهربائية. نصمم هذه الحلول كنظام واحد متكامل."
+      },
+      {
+        "q": "ما خطوات تركيب الطاقة الشمسية للمنزل أو المنشأة؟",
+        "a": "زيارة ميدانية ومراجعة فواتير الكهرباء لتحديد الحجم المناسب، ثم تصميم النظام وفق مساحة السطح والظلال والحرارة والغبار، واستيفاء متطلبات الربط لدى الجهة المنظمة وشركة الكهرباء، ثم التوريد والتركيب والاختبار والتشغيل، مع خطة تنظيف وصيانة."
       }
     ]
   }

@@ -61,11 +61,13 @@
       { "q": "Can restoration generate carbon credits?", "a": "Possibly, but it requires more than planting. Credits under voluntary carbon standards need suitable land rights, a baseline, an approved method, long term monitoring and independent verification. Many programmes are better reported as ecological and sustainability outcomes, with carbon estimated transparently rather than sold. We help you understand which route fits your objectives before you commit." },
       { "q": "How long should monitoring continue?", "a": "Young mangroves are most vulnerable in their first years, so monitoring is usually frequent at the start and less frequent once survival stabilises. Ecological and carbon outcomes take longer to show. We agree a monitoring schedule that matches your reporting needs and the commitments in your approval or sustainability plan." },
       { "q": "Do you restore seagrass as well as mangroves?", "a": "Yes, although seagrass restoration is more demanding and often starts with protecting existing meadows and improving water quality. We assess whether conditions such as water clarity and sediment stability allow restoration, test methods on small areas and monitor the results before recommending larger efforts." },
-      { "q": "Who carries out the planting?", "a": "Planting can be carried out by specialised contractors, your own teams or community volunteers. Our role is to plan the work, set methods and quality checks, supervise in the field and keep records, so whoever plants follows the same standard and results can be traced to locations and batches." }
+      { "q": "Who carries out the planting?", "a": "Planting can be carried out by specialised contractors, your own teams or community volunteers. Our role is to plan the work, set methods and quality checks, supervise in the field and keep records, so whoever plants follows the same standard and results can be traced to locations and batches." },
+      { "q": "What is blue carbon and how does it relate to mangrove planting?", "a": "Blue carbon is the carbon stored by coastal ecosystems such as mangroves and seagrass meadows in their plants and sediments. Planting mangroves on suitable sites and monitoring survival and growth makes that storage possible to estimate, alongside coastal protection and biodiversity benefits." }
     ]
   },
   "ar": {
     "name": "استزراع المانجروف والأعشاب البحرية والكربون الأزرق",
+    "h1": "استزراع المانجروف واستعادة الأعشاب البحرية والكربون الأزرق",
     "seoTitle": "استزراع المانجروف والكربون الأزرق في السعودية | سيلورين",
     "metaDescription": "برامج استزراع المانجروف واستعادة الأعشاب البحرية في المملكة: ملاءمة المواقع، وخطط المشاتل والزراعة، ورصد البقاء والنمو، وتقدير الكربون الأزرق.",
     "valueProp": "نخطط استعادة المانجروف والأعشاب البحرية ونرصدها لتنجح ويمكن قياسها، فتتحول الالتزامات الساحلية إلى نتائج بيئية وكربونية موثقة.",
@@ -121,7 +123,8 @@
       { "q": "هل يمكن أن تولّد الاستعادة أرصدة كربون؟", "a": "ربما، لكن ذلك يتطلب أكثر من الزراعة. فالأرصدة وفق معايير الكربون الطوعية تحتاج إلى حقوق مناسبة في الأرض، وخط أساس، ومنهجية معتمدة، ورصد طويل المدى، وتحقق مستقل. وكثير من البرامج يناسبها الإفصاح عن نتائجها البيئية ونتائج الاستدامة مع تقدير الكربون بشفافية بدلاً من بيعه. ونساعدك على معرفة المسار الأنسب لأهدافك قبل الالتزام." },
       { "q": "إلى متى يستمر الرصد؟", "a": "تكون أشجار المانجروف الصغيرة في أضعف حالاتها خلال سنواتها الأولى، لذا يكون الرصد متكرراً في البداية ثم يقل بعد استقرار نسب البقاء، أما النتائج البيئية والكربونية فتحتاج وقتاً أطول لتظهر. ونتفق على جدول رصد يناسب متطلبات الإفصاح لديك والتزامات الموافقة أو خطة الاستدامة." },
       { "q": "هل تستعيدون الأعشاب البحرية إلى جانب المانجروف؟", "a": "نعم، مع أن استعادة الأعشاب البحرية أصعب، وكثيراً ما تبدأ بحماية المروج القائمة وتحسين جودة المياه. ونقيّم هل تسمح ظروف مثل صفاء المياه واستقرار الرواسب بالاستعادة، ونختبر الطرق على مساحات صغيرة، ونرصد النتائج قبل التوصية بجهود أوسع." },
-      { "q": "من ينفذ الزراعة؟", "a": "يمكن أن ينفذها مقاولون متخصصون أو فرقكم أو متطوعون من المجتمع. ودورنا تخطيط العمل، وتحديد الطرق وفحوص الجودة، والإشراف الميداني، وحفظ السجلات، ليتبع كل من يزرع المعيار نفسه وتُربط النتائج بالمواقع والدفعات." }
+      { "q": "من ينفذ الزراعة؟", "a": "يمكن أن ينفذها مقاولون متخصصون أو فرقكم أو متطوعون من المجتمع. ودورنا تخطيط العمل، وتحديد الطرق وفحوص الجودة، والإشراف الميداني، وحفظ السجلات، ليتبع كل من يزرع المعيار نفسه وتُربط النتائج بالمواقع والدفعات." },
+      { "q": "ما الكربون الأزرق وما علاقته باستزراع المانجروف؟", "a": "الكربون الأزرق هو الكربون الذي تخزنه النظم الساحلية مثل المانجروف ومروج الأعشاب البحرية في نباتاتها ورواسبها. واستزراع المانجروف في مواقع ملائمة ورصد بقائه ونموه يتيح تقدير هذا التخزين، إلى جانب حماية السواحل ودعم التنوع الأحيائي." }
     ]
   }
 }

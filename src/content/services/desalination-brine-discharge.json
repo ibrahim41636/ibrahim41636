@@ -60,11 +60,13 @@
       { "q": "What is a mixing zone?", "a": "A mixing zone is the area around an outfall where the discharge is allowed to mix with the receiving water before it must meet ambient conditions or agreed limits. Its size and location are defined in the study and accepted through the approval process. Monitoring at and beyond its edge then shows whether the discharge performs as predicted." },
       { "q": "Do you also cover cooling water and industrial effluent?", "a": "Yes. The same approach applies to warm cooling water from power and industrial plants and to treated effluent discharged to the sea. Each behaves differently: warm water rises and spreads at the surface, while brine sinks. We model the specific discharge, including combined outfalls where brine and cooling water are released together." },
       { "q": "When should the study start?", "a": "During site selection or concept design, before the outfall route and diffuser are fixed. At that stage modelling can still influence location, length and depth, which costs far less than changing a built outfall. For existing plants, a study is useful before an expansion, a change in operating mode or a permit renewal." },
-      { "q": "Can you help after the plant is operating?", "a": "Yes. We design and run discharge monitoring around intakes and outfalls, compare results with model predictions and permit conditions, and investigate unexpected readings. Where results show the plume behaves differently from the predictions, we can update the model and advise on operational adjustments." }
+      { "q": "Can you help after the plant is operating?", "a": "Yes. We design and run discharge monitoring around intakes and outfalls, compare results with model predictions and permit conditions, and investigate unexpected readings. Where results show the plume behaves differently from the predictions, we can update the model and advise on operational adjustments." },
+      { "q": "What is a brine discharge study and why is it needed?", "a": "It estimates how brine and cooling water spread in the sea after discharge and where salinity and temperature return to acceptable levels. It is used to select and design the outfall, to support the environmental impact assessment and permits, and to design monitoring that protects nearby habitats." }
     ]
   },
   "ar": {
     "name": "دراسات تصريف المحلول الملحي والمصبات البحرية",
+    "h1": "دراسات تصريف المحلول الملحي من محطات التحلية",
     "seoTitle": "دراسات تصريف المحلول الملحي لمحطات التحلية | سيلورين",
     "metaDescription": "دراسات المصبات وتصريف المحلول الملحي لمحطات التحلية والتوليد والصناعة في المملكة: نمذجة الانتشار، واختيار موقع المصب، ومنطقة الخلط، وبرامج الرصد.",
     "valueProp": "ندرس كيف ينتشر المحلول الملحي ومياه التبريد في البحر، ليُختار موقع المصب ويُصمَّم ويُرصد بما يحمي الموائل البحرية.",
@@ -119,7 +121,8 @@
       { "q": "ما منطقة الخلط؟", "a": "منطقة الخلط هي المساحة المحيطة بالمصب التي يُسمح فيها للتصريف بالاختلاط بالمياه المستقبِلة قبل أن يلزمه الوفاء بالظروف المحيطة أو الحدود المتفق عليها. ويُحدَّد حجمها وموقعها في الدراسة ويُعتمدان عبر إجراءات الموافقة، ثم يبين الرصد عند حافتها وما بعدها هل يعمل التصريف كما تنبأت الدراسة." },
       { "q": "هل تشمل الدراسة مياه التبريد والتصريفات الصناعية؟", "a": "نعم. ينطبق النهج نفسه على مياه التبريد الدافئة من محطات التوليد والمنشآت الصناعية وعلى المياه المعالجة المصرّفة إلى البحر. ولكل منها سلوك مختلف، فالمياه الدافئة ترتفع وتنتشر على السطح والمحلول الملحي يهبط. وننمذج التصريف المحدد، بما في ذلك المصبات المشتركة التي يُصرَّف فيها المحلول الملحي ومياه التبريد معاً." },
       { "q": "متى يجب أن تبدأ الدراسة؟", "a": "أثناء اختيار الموقع أو التصميم المبدئي، قبل تثبيت مسار المصب والناشر. ففي هذه المرحلة ما زالت النمذجة قادرة على التأثير في الموقع والطول والعمق، وهذا أقل تكلفة بكثير من تعديل مصب منفّذ. وللمحطات القائمة تفيد الدراسة قبل التوسعة أو تغيير نمط التشغيل أو تجديد التصريح." },
-      { "q": "هل تساعدوننا بعد تشغيل المحطة؟", "a": "نعم. نصمم وننفذ رصد التصريف حول المآخذ والمصبات، ونقارن النتائج بتنبؤات النموذج واشتراطات التصريح، ونتحرى أي قراءات غير متوقعة. وحين تُظهر النتائج سلوكاً مختلفاً عن التنبؤات يمكننا تحديث النموذج وتقديم توصيات لتعديل التشغيل." }
+      { "q": "هل تساعدوننا بعد تشغيل المحطة؟", "a": "نعم. نصمم وننفذ رصد التصريف حول المآخذ والمصبات، ونقارن النتائج بتنبؤات النموذج واشتراطات التصريح، ونتحرى أي قراءات غير متوقعة. وحين تُظهر النتائج سلوكاً مختلفاً عن التنبؤات يمكننا تحديث النموذج وتقديم توصيات لتعديل التشغيل." },
+      { "q": "ما دراسة تصريف المحلول الملحي ولماذا تُطلب؟", "a": "هي دراسة تقدّر كيف ينتشر المحلول الملحي ومياه التبريد في البحر بعد تصريفها، وأين تعود الملوحة والحرارة إلى مستويات مقبولة. وتُستخدم لاختيار موقع المصب وتصميمه، ولدعم تقييم الأثر البيئي والتصاريح، ولتصميم برنامج رصد يحمي الموائل القريبة." }
     ]
   }
 }

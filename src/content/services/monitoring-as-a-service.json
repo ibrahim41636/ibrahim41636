@@ -60,13 +60,15 @@
       { "q": "Do we own the data?", "a": "Yes. The data collected at your sites is yours. You can view and download it at any time through the dashboard, and we provide a full validated data export at the end of the contract so your records remain complete." },
       { "q": "Which parameters can be monitored?", "a": "Common parameters include particulate matter such as PM10 and PM2.5, noise levels, gases such as volatile organic compounds and hydrogen sulphide, weather, and water quality parameters such as turbidity, pH and conductivity. The selection follows your permit, your plan and the site risks rather than a fixed package." },
       { "q": "What happens if a station stops working?", "a": "Stations report their status continuously, so failures are detected quickly and our team repairs or replaces the unit. The outage and its cause are recorded in the maintenance log and the monthly report, which keeps the data record transparent for audits." },
-      { "q": "Can the service move with our project?", "a": "Yes. On construction and mining projects the work front moves and monitoring needs change. Stations can be relocated, added or removed under the same agreement, and the dashboard keeps a continuous record across all locations." }
+      { "q": "Can the service move with our project?", "a": "Yes. On construction and mining projects the work front moves and monitoring needs change. Stations can be relocated, added or removed under the same agreement, and the dashboard keeps a continuous record across all locations." },
+      { "q": "What is the difference between buying a monitoring station and managed monitoring?", "a": "When you buy, you carry the cost of equipment, installation, calibration, maintenance and data review. With managed monitoring the provider does all of this for a recurring fee and you receive validated data, alerts and reports. It suits temporary projects and teams without monitoring specialists." }
     ]
   },
   "ar": {
     "name": "الرصد المُدار والبيانات الحية",
-    "seoTitle": "الرصد البيئي كخدمة في السعودية | سيلورين",
-    "metaDescription": "الرصد البيئي كخدمة في المملكة: محطات تركّبها سيلورين وتعايرها وتصونها، مع لوحة بيانات حية وتنبيهات وتقارير امتثال شهرية دون شراء أجهزة.",
+    "h1": "محطة رصد بيئي مُدارة ببيانات حية",
+    "seoTitle": "محطة رصد بيئي مُدارة برسوم شهرية | سيلورين",
+    "metaDescription": "محطة رصد بيئي مُدارة في السعودية: تركيب ومعايرة وصيانة، ولوحة بيانات حية وتنبيهات وتقارير امتثال شهرية دون شراء أجهزة.",
     "valueProp": "نورّد محطات الرصد ونركّبها ونعايرها ونشغّلها مقابل رسوم شهرية، فتحصلون على بيانات حية وتنبيهات وتقارير دون شراء أجهزة.",
     "cardDescription": "رصد الغبار والضوضاء والهواء والغازات والمياه والطقس كخدمة: الأجهزة والتركيب والمعايرة والصيانة ولوحة البيانات الحية والتنبيهات وتقارير الامتثال في عقد واحد.",
     "keyBenefit": "نتائج رصد دون شراء الأجهزة أو صيانتها",
@@ -119,7 +121,8 @@
       { "q": "هل نملك البيانات؟", "a": "نعم. البيانات المجمّعة في مواقعكم ملك لكم، ويمكنكم عرضها وتنزيلها في أي وقت عبر لوحة البيانات، ونسلّمكم في نهاية العقد تصديراً كاملاً للبيانات المدققة ليبقى سجلكم مكتملاً." },
       { "q": "ما المعايير التي يمكن رصدها؟", "a": "من المعايير الشائعة الجسيمات مثل PM10 وPM2.5، ومستويات الضوضاء، والغازات مثل المركبات العضوية المتطايرة وكبريتيد الهيدروجين، والطقس، ومعايير جودة المياه مثل العكارة والأس الهيدروجيني والموصلية. ويتبع الاختيار تصريحكم وخطتكم ومخاطر الموقع لا باقة ثابتة." },
       { "q": "ماذا يحدث إذا توقفت محطة عن العمل؟", "a": "ترسل المحطات حالتها باستمرار، فيُكتشف التعطل بسرعة ويصلح فريقنا الوحدة أو يستبدلها. ويُسجَّل الانقطاع وسببه في سجل الصيانة والتقرير الشهري، ليبقى سجل البيانات شفافاً عند التدقيق." },
-      { "q": "هل تنتقل الخدمة مع مشروعنا؟", "a": "نعم. ففي مشاريع الإنشاء والتعدين تتحرك جبهة العمل وتتغير احتياجات الرصد، ويمكن نقل المحطات أو إضافتها أو إزالتها ضمن الاتفاقية نفسها، وتحتفظ لوحة البيانات بسجل متصل لجميع المواقع." }
+      { "q": "هل تنتقل الخدمة مع مشروعنا؟", "a": "نعم. ففي مشاريع الإنشاء والتعدين تتحرك جبهة العمل وتتغير احتياجات الرصد، ويمكن نقل المحطات أو إضافتها أو إزالتها ضمن الاتفاقية نفسها، وتحتفظ لوحة البيانات بسجل متصل لجميع المواقع." },
+      { "q": "ما الفرق بين شراء محطة رصد بيئي والرصد المُدار؟", "a": "في الشراء تتحمل المنشأة ثمن الأجهزة وتركيبها ومعايرتها وصيانتها ومراجعة بياناتها. أما الرصد المُدار فيتولى مقدم الخدمة ذلك كله مقابل رسوم دورية، وتحصلون على بيانات مدققة وتنبيهات وتقارير. ويناسب المشاريع المؤقتة ومن لا يملك فريقًا متخصصًا." }
     ]
   }
 }

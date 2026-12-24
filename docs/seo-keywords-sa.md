@@ -246,3 +246,10 @@ month's focus, re-order this list to match it.
 - 2026-11-22: at the owner's request the home coverage section lists only the 12 Saudi cities again; the regional
   group (UAE, Qatar, Oman, Iraq, Cairo) and the Iraq and Egypt entries added to schema `areaServed` on 15 Nov are
   removed. `areaServed` is back to Saudi Arabia and the GCC states, as before.
+- 2026-12-24: at the owner's request every service page (all 38, Arabic and English) got one more question-form FAQ
+  that answers the page's main search query. In Arabic, pages also gained an H1 with the mapped primary phrase (the
+  permitting page already had one), and several titles, descriptions and leads now open with that phrase. A few English
+  titles and descriptions follow the wording people search (noise survey, carbon accounting, LCA consultant,
+  sustainability advisory). Service pages now link to the equipment pages that name them ("أجهزة ذات صلة"). The dust
+  service keeps «رصد الغبار»/«قياس الغبار»; station and rental queries stay with the equipment page. No fees,
+  timelines, limits, licences or client claims were added.

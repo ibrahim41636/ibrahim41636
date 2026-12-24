@@ -10,7 +10,7 @@ import CtaBand from "@/components/CtaBand.astro";
 import { getEntries } from "astro:content";
 import { href, t, type Lang } from "@/i18n/ui";
 import { categoryById } from "@/data/taxonomy";
-import { getInsights, markRequired, type Service } from "@/lib/content";
+import { getEquipment, getInsights, markRequired, type Service } from "@/lib/content";
 import { INDUSTRY_ICON } from "@/lib/icons";
 import { serviceSchema, faqSchema } from "@/lib/schema";
 
@@ -21,6 +21,12 @@ const cat = categoryById(service.data.category);
 const industries = await getEntries(service.data.industries);
 const related = await getEntries(service.data.related);
 const insights = (await getInsights(lang)).filter((p) => p.data.relatedServices.some((r) => r.id === service.id)).slice(0, 3);
+// Equipment pages that name this service, the primary matches first.
+const equipment = (await getEquipment())
+  .filter((e) => e.data.service.id === service.id || e.data.services.some((r) => r.id === service.id))
+  .sort((a, b) => Number(b.data.service.id === service.id) - Number(a.data.service.id === service.id))
+  .slice(0, 4);
+const equipmentTitle = lang === "ar" ? "أجهزة ذات صلة" : "Related equipment";
 const path = `/services/${service.id}/`;
 const requestHref = href(lang, `/request/${service.id}/`);
 const crumbs = [
@@ -32,7 +38,9 @@ const crumbs = [
 const toc = [
   ["overview", t(lang, "service.overview")], ["when", t(lang, "service.when")], ["deliver", t(lang, "service.deliver")],
   ["approach", t(lang, "service.approach")], ["deliverables", t(lang, "service.deliverables")], ["regulatory", t(lang, "service.regulatory")],
-  ["industries", t(lang, "service.industries")], ["faq", t(lang, "service.faq")],
+  ["industries", t(lang, "service.industries")],
+  ...(equipment.length ? [["equipment", equipmentTitle]] : []),
+  ["faq", t(lang, "service.faq")],
 ];
 ---
 <Base lang={lang} path={path} title={d.seoTitle} description={d.metaDescription} breadcrumbs={crumbs}
@@ -106,6 +114,15 @@ const toc = [
             {industries.map((ind) => <a class="tile" href={href(lang, `/industries/${ind.id}/`)}><Icon name={INDUSTRY_ICON[ind.id] ?? "factory"} />{ind.data[lang].name}<Icon name="arrow" class="arrow" /></a>)}
           </div>
         </section>
+
+        {equipment.length > 0 && (
+          <section class="block" id="equipment" aria-labelledby="h-equipment">
+            <h2 id="h-equipment">{equipmentTitle}</h2>
+            <div class="grid grid-2" style="gap:12px">
+              {equipment.map((e) => <a class="tile" href={href(lang, `/equipment/${e.id}/`)} data-cta="service_equipment_link" data-service={service.id} data-equipment={e.id}><Icon name="check" />{e.data[lang].name}<Icon name="arrow" class="arrow" /></a>)}
+            </div>
+          </section>
+        )}
 
         <section class="block" id="faq" aria-labelledby="h-faq">
           <h2 id="h-faq">{t(lang, "service.faq")}</h2>

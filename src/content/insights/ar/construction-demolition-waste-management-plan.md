@@ -4,8 +4,8 @@ description: "دليل إعداد خطة إدارة مخلفات البناء و
 category: environmental-compliance
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/construction.jpg
-heroAlt: "موقع إنشاء فيه سقالات وجدران خرسانية مكشوفة، تتقدمه لافتة سيلورين وشريط تحذير أصفر وأسود، مع أخشاب مكدّسة على أحد جانبيه"
+heroImage: /images/open-pit-mine.jpg
+heroAlt: "حفارات وشاحنات تعمل في موقع حفر مكشوف"
 translationKey: construction-demolition-waste-management-plan
 relatedServices: [waste-management, circular-economy, environmental-management-plans, environmental-compliance]
 relatedIndustries: [construction, real-estate, infrastructure]

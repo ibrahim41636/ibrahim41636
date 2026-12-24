@@ -8,8 +8,6 @@ export interface Img { src: string; width: number; height: number; alt: Record<L
 const img = (src: string, width: number, height: number, en: string, ar: string): Img => ({ src: `/images/${src}`, width, height, alt: { en, ar } });
 
 export const IMAGES = {
-  windFarm: img("wind-farm.jpg", 735, 490, "Wind turbines across farmland at sunrise", "توربينات رياح فوق أراضٍ زراعية عند شروق الشمس"),
-  windHills: img("wind-hills.jpg", 736, 414, "Wind turbines on green hills beside a road", "توربينات رياح على تلال خضراء بجانب طريق"),
   dustStationHero: img("dust-station-hero.jpg", 960, 1200, "Selorin dust, noise and weather monitoring station at a construction site in Riyadh (illustrative image)", "محطة سيلورين لرصد الغبار والضوضاء والطقس في موقع إنشاء بالرياض (صورة توضيحية)"),
   dustStationSite: img("dust-station-site.jpg", 1600, 900, "The Selorin station with its solar panel at a construction site boundary (illustrative image)", "محطة سيلورين مع لوحها الشمسي عند حدود موقع إنشاء (صورة توضيحية)"),
   dustStationFront: img("dust-station-front.jpg", 1200, 900, "Front of the Selorin station with the particulate inlet and noise microphone (illustrative image)", "واجهة محطة سيلورين مع مدخل الجسيمات وميكروفون الضوضاء (صورة توضيحية)"),
@@ -18,104 +16,93 @@ export const IMAGES = {
   refinery: img("refinery.jpg", 720, 1100, "Process columns of an industrial plant at dusk", "أبراج المعالجة في منشأة صناعية عند الغروب"),
   powerPlant: img("power-plant.jpg", 736, 1308, "Power plant exhaust stacks and access stairways under a clear sky", "مداخن محطة توليد طاقة وسلالمها تحت سماء صافية"),
   windAerial: img("wind-aerial.jpg", 236, 419, "Aerial view of a single wind turbine above the clouds", "منظر جوي لتوربين رياح فوق السحب"),
-  renewHomeStorage: img("renew-home-storage.jpg", 736, 736, "Home solar inverter and battery storage units in a garage", "عاكس طاقة شمسية ووحدات تخزين بطاريات في مرآب منزلي"),
-  renewVillaSolar: img("renew-villa-solar.jpg", 736, 1308, "Modern residential villa with rooftop solar panels", "فيلا سكنية حديثة بألواح طاقة شمسية على السطح"),
-  renewFactory: img("renew-factory.jpg", 736, 1104, "Industrial plant room with motors, fans and ducting", "غرفة معدات صناعية بمحركات ومراوح ومجاري هواء"),
   offshoreWind: img("offshore-wind.jpg", 728, 408, "Offshore wind turbines over turquoise sea", "توربينات رياح بحرية فوق مياه فيروزية"),
-  construction: img("construction.jpg", 1600, 900, "Construction site hoarding with Selorin branding", "سياج موقع إنشائي يحمل هوية سيلورين"),
-  engineer: img("engineer.jpg", 800, 900, "Environmental engineer in a hard hat and safety glasses", "مهندسة بيئية بخوذة ونظارات سلامة"),
-  fieldTeam: img("field-team.jpg", 612, 390, "Selorin field team on site", "فريق سيلورين الميداني في الموقع"),
-  fields: img("fields.jpg", 1600, 900, "Aerial view of farmland", "منظر جوي لأراضٍ زراعية"),
-  handheld: img("handheld.jpg", 800, 900, "Handheld gas analyser showing compliant readings", "جهاز تحليل غازات محمول يعرض قراءات ضمن الحدود"),
-  hq: img("hq.jpg", 800, 900, "Selorin office building at sunset", "مبنى مكتب سيلورين عند الغروب"),
-  landscape: img("landscape-logo.jpg", 1600, 900, "Aerial landscape at sunrise", "منظر جوي لطبيعة خضراء عند الشروق"),
-  office: img("office.jpg", 800, 900, "Selorin reception area", "منطقة الاستقبال في مكتب سيلورين"),
+  fields: img("hero-fields.jpg", 1600, 900, "Aerial view of farm fields", "منظر جوي لحقول زراعية"),
   river: img("river.jpg", 444, 524, "River winding through farmland", "نهر يتعرج بين الأراضي الزراعية"),
-  signage: img("signage.jpg", 1600, 900, "Selorin sign on a building facade", "لوحة سيلورين على واجهة مبنى"),
   sky: img("sky.jpg", 1600, 900, "Sun in a clear sky seen through trees", "الشمس في سماء صافية بين الأشجار"),
-  station: img("station.jpg", 800, 900, "Fixed gas detector installed outdoors", "كاشف غاز ثابت مركّب في موقع خارجي"),
   water: img("water.jpg", 1600, 900, "Clear water surface", "سطح ماء صافٍ"),
 } satisfies Record<string, Img>;
 
 type Key = keyof typeof IMAGES;
 
-const CATEGORY: Record<string, Key> = {
-  "permitting-compliance": "signage",
+// Only photographs that show a real kind of place. A page with no suitable photo gets none:
+// the hero reads better as text than with a staged or generated scene.
+const CATEGORY: Record<string, Key | null> = {
+  "permitting-compliance": "refinery",
   "environmental-studies": "fields",
-  "monitoring-measurement": "monitoringStation",
-  "waste-circular-economy": "landscape",
+  "monitoring-measurement": "powerPlant",
+  "waste-circular-economy": null,
   "sustainability-climate": "offshoreWind",
-  "sustainable-buildings": "hq",
-  "renewable-energy": "windFarm",
-  "marine-coastal": "offshoreWind",
-  "contaminated-land": "fieldTeam",
+  "sustainable-buildings": null,
+  "renewable-energy": "offshoreWind",
+  "marine-coastal": "water",
+  "contaminated-land": "openPitMine",
 };
 
-const SERVICE: Record<string, Key> = {
+const SERVICE: Record<string, Key | null> = {
   "marine-monitoring": "water",
   "desalination-brine-discharge": "water",
   "coastal-habitat-restoration": "river",
   "contaminated-site-assessment": "fields",
-  "environmental-remediation": "fieldTeam",
+  "environmental-remediation": "openPitMine",
   "stack-emission-monitoring": "powerPlant",
-  "indoor-air-quality": "office",
+  "indoor-air-quality": null,
   "monitoring-as-a-service": "dustStationSite",
   "climate-risk": "sky",
-  "biodiversity-nature": "windHills",
-  "solar-pv-recycling": "renewVillaSolar",
+  "biodiversity-nature": "river",
+  "solar-pv-recycling": null,
   "dust-monitoring": "openPitMine",
-  "fuel-station-voc-monitoring": "station",
-  "air-quality-monitoring": "monitoringStation",
-  "noise-monitoring": "monitoringStation",
-  "environmental-monitoring": "handheld",
+  "fuel-station-voc-monitoring": null,
+  "air-quality-monitoring": "powerPlant",
+  "noise-monitoring": null,
+  "environmental-monitoring": "refinery",
   "water-quality-monitoring": "water",
-  "environmental-permitting": "signage",
-  "environmental-compliance": "engineer",
-  "environmental-audits": "engineer",
-  "environmental-records": "office",
+  "environmental-permitting": "refinery",
+  "environmental-compliance": "powerPlant",
+  "environmental-audits": "refinery",
+  "environmental-records": null,
   "environmental-impact-assessment": "fields",
   "environmental-due-diligence": "river",
-  "environmental-management-plans": "fieldTeam",
-  "waste-management": "construction",
-  "circular-economy": "landscape",
+  "environmental-management-plans": "openPitMine",
+  "waste-management": null,
+  "circular-economy": null,
   "net-zero-advisory": "offshoreWind",
   "ghg-carbon-accounting": "sky",
-  "life-cycle-assessment": "sky",
-  "esg-advisory": "windFarm",
-  "sustainability-advisory": "windFarm",
-  "green-building-advisory": "hq",
-  "sustainable-buildings": "hq",
-  "solar-energy-systems": "renewVillaSolar",
-  "ev-charging-stations": "windHills",
-  "battery-energy-storage": "renewHomeStorage",
-  "renewable-operations-maintenance": "fieldTeam",
+  "life-cycle-assessment": null,
+  "esg-advisory": null,
+  "sustainability-advisory": null,
+  "green-building-advisory": null,
+  "sustainable-buildings": null,
+  "solar-energy-systems": "sky",
+  "ev-charging-stations": null,
+  "battery-energy-storage": null,
+  "renewable-operations-maintenance": null,
   "renewable-energy-feasibility": "offshoreWind",
 };
 
-const INDUSTRY: Record<string, Key> = {
+const INDUSTRY: Record<string, Key | null> = {
   "oil-gas": "refinery",
   "mining-quarrying": "openPitMine",
   energy: "powerPlant",
-  construction: "construction",
-  infrastructure: "windHills",
-  "logistics-warehousing": "windHills",
+  construction: null,
+  infrastructure: null,
+  "logistics-warehousing": null,
   "industrial-manufacturing": "refinery",
-  "waste-recycling": "landscape",
-  "real-estate": "hq",
-  "commercial-facilities": "office",
-  hospitality: "office",
-  healthcare: "engineer",
-  "government-public-sector": "signage",
+  "waste-recycling": null,
+  "real-estate": null,
+  "commercial-facilities": null,
+  hospitality: null,
+  healthcare: null,
+  "government-public-sector": null,
   "food-beverage": "fields",
 };
 
-const PAGE: Record<string, Key> = {
-  services: "windFarm",
+const PAGE: Record<string, Key | null> = {
+  services: "offshoreWind",
   industries: "refinery",
-  insights: "monitoringStation",
-  projects: "windFarm",
-  contact: "windHills",
-  request: "handheld",
+  insights: null,
+  projects: null,
+  contact: null,
   equipment: "monitoringStation",
 };
 
@@ -127,10 +114,12 @@ const EQUIPMENT: Record<string, Key> = {
   "voc-sampling-analysis": "refinery",
   "soil-sampling-equipment": "fields",
   "water-sediment-sampling-equipment": "river",
-  "vapour-recovery-unit": "station",
+  "vapour-recovery-unit": "refinery",
   "dust-collection-systems": "openPitMine",
-  "scrubbers-ventilation": "renewFactory",
+  "scrubbers-ventilation": "powerPlant",
 };
+
+const pick = (k: Key | null | undefined) => (k ? IMAGES[k] : undefined);
 
 export const equipmentImage = (id: string) => IMAGES[EQUIPMENT[id] ?? "monitoringStation"];
 // Extra views shown in the overview of an equipment page.
@@ -138,7 +127,7 @@ const EQUIPMENT_GALLERY: Record<string, Key[]> = {
   "dust-monitoring-station": ["dustStationSite", "dustStationFront"],
 };
 export const equipmentGallery = (id: string) => (EQUIPMENT_GALLERY[id] ?? []).map((k) => IMAGES[k]);
-export const categoryImage = (id: string) => IMAGES[CATEGORY[id] ?? "landscape"];
-export const serviceImage = (id: string, category: string) => IMAGES[SERVICE[id] ?? CATEGORY[category] ?? "landscape"];
-export const industryImage = (id: string) => IMAGES[INDUSTRY[id] ?? "landscape"];
-export const pageImage = (page: keyof typeof PAGE) => IMAGES[PAGE[page]];
+export const categoryImage = (id: string) => pick(CATEGORY[id]);
+export const serviceImage = (id: string, category: string) => pick(id in SERVICE ? SERVICE[id] : CATEGORY[category]);
+export const industryImage = (id: string) => pick(INDUSTRY[id]);
+export const pageImage = (page: keyof typeof PAGE) => pick(PAGE[page]);

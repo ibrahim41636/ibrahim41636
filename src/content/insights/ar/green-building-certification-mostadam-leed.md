@@ -5,8 +5,8 @@ description: "شهادة مستدام للمباني الخضراء أم LEED؟ 
 category: sustainability
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/hq.jpg
-heroAlt: "مبنى من الخرسانة المكشوفة ببروزات عميقة وواجهات زجاجية ممتدة ولوحة تحمل اسم سيلورين، تتقدمه أحواض نباتات تتحمل الجفاف تحت ضوء شمس الغروب"
+heroImage: /images/water.jpg
+heroAlt: "سطح ماء صافٍ تتخلله انعكاسات الضوء"
 translationKey: green-building-certification-mostadam-leed
 relatedServices: [green-building-advisory, sustainable-buildings, life-cycle-assessment, sustainability-advisory]
 relatedIndustries: [real-estate, construction, hospitality, commercial-facilities]

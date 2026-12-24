@@ -5,8 +5,8 @@ description: "كيف تبني الشركة خطة الحياد الصفري في
 category: sustainability
 date: 2026-11-08
 author: selorin-editorial
-heroImage: /images/wind-farm.jpg
-heroAlt: "توربينات رياح في حقل مفتوح عند الغروب"
+heroImage: /images/offshore-wind.jpg
+heroAlt: "توربينات رياح بحرية فوق مياه فيروزية"
 translationKey: net-zero-roadmap-saudi-companies
 relatedServices: [net-zero-advisory, ghg-carbon-accounting, esg-advisory, renewable-energy-feasibility]
 relatedIndustries: [industrial-manufacturing, energy, real-estate, logistics-warehousing]
@@ -80,7 +80,7 @@ faqs:
 
 1. الخفض أولًا، والتعويض للمتبقي فقط.
 2. تفضيل أرصدة **إزالة الكربون** عالية الجودة والقابلة للتحقق.
-3. الإفصاح بوضوح عن حجم الخفض وحجم التعويض، كلٌّ على حدة.
+3. الإفصاح عن حجم الخفض وحجم التعويض، كلٌّ على حدة.
 
 ## الخطوة 5: الحوكمة والإفصاح والمتابعة
 
@@ -103,4 +103,4 @@ faqs:
 
 نبدأ بجرد انبعاثاتك وتحديد سنة الأساس، ثم نبني معك أهدافًا واقعية ومسارات خفض مرتبة بالتكلفة والأثر، ونجهّز الحوكمة والمؤشرات والإفصاح، ضمن [استشارات الحياد الصفري وإزالة الكربون](/ar/services/net-zero-advisory/).
 
-إذا كانت شركتك تريد خطة حياد صفري تصمد أمام أسئلة المستثمرين والعملاء، [اطلب استشارة](/ar/request/net-zero-advisory/). عرض السعر مجاني، ونرد عليك خلال يوم عمل.
+إذا كانت شركتك تريد خطة حياد صفري تجيب عن أسئلة المستثمرين والعملاء، [اطلب استشارة](/ar/request/net-zero-advisory/). عرض السعر مجاني، ونرد عليك خلال يوم عمل.

@@ -5,7 +5,6 @@ import PageHero from "@/components/PageHero.astro";
 import ServiceCard from "@/components/ServiceCard.astro";
 import CtaBand from "@/components/CtaBand.astro";
 import Icon from "@/components/Icon.astro";
-import Logo from "@/components/Logo.astro";
 import BrandedPhoto from "@/components/BrandedPhoto.astro";
 import { href, t, type Lang } from "@/i18n/ui";
 import { categoryById } from "@/data/taxonomy";
@@ -27,7 +26,7 @@ const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "nav.s
   description={cat.summary[lang]}
   schema={[collectionSchema(lang, path, cat.name[lang], services.map((s) => ({ name: s.data[lang].name, path: `/services/${s.id}/` })))]}
   analytics={{ page_type: "service_category", service_category: id }}>
-  <PageHero lang={lang} crumbs={crumbs} photo={categoryImage(cat.id)} eyebrow={t(lang, "nav.services")} title={cat.name[lang]} lead={cat.intro[lang]}>
+  <PageHero lang={lang} crumbs={crumbs} photo={categoryImage(cat.id)} title={cat.name[lang]} lead={cat.intro[lang]}>
     <div class="actions mt-6"><a class="btn btn--light" href={href(lang, "/request/")} data-cta="category_hero_request">{t(lang, "cta.consultation")} <Icon name="arrow" class="arrow" /></a></div>
   </PageHero>
   {cat.sectors && (
@@ -37,22 +36,21 @@ const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "nav.s
   )}
   {cat.sectors?.map((sc, i) => (
     <section class:list={["section sector", i % 2 === 1 && "bg-white border-top", i > 0 && i % 2 === 0 && "border-top"]} id={sc.id}>
-      <div class:list={["container split split--even sector-grid", i % 2 === 1 && "sector-grid--flip"]}>
-        <div class="sector-media">
-          {sc.image ? <BrandedPhoto img={IMAGES[sc.image as keyof typeof IMAGES]} lang={lang} /> : (
-            <div class="sector-panel">
-              <span class="sector-panel-icon"><Icon name={sc.icon} /></span>
-              {sc.extra && <ul>{sc.extra.items.map((it) => <li><b>{it.name[lang]}</b><span>{it.note[lang]}</span></li>)}</ul>}
-              <span class="photo-badge" aria-hidden="true"><Logo /><b>Selorin</b></span>
-            </div>
-          )}
-        </div>
+      <div class:list={["container", sc.image || sc.extra ? ["split split--even sector-grid", i % 2 === 1 && "sector-grid--flip"] : "sector-plain"]}>
+        {(sc.image || sc.extra) && (
+          <div class="sector-media">
+            {sc.image ? <BrandedPhoto img={IMAGES[sc.image as keyof typeof IMAGES]} lang={lang} /> : (
+              <div class="sector-panel">
+                <ul>{sc.extra!.items.map((it) => <li><b>{it.name[lang]}</b><span>{it.note[lang]}</span></li>)}</ul>
+              </div>
+            )}
+          </div>
+        )}
         <div>
-          <p class="eyebrow">{String(i + 1).padStart(2, "0")} · {cat.name[lang]}</p>
           <h2>{sc.title[lang]}</h2>
           <p class="lead">{sc.lead[lang]}</p>
           <ul class="check-list">{sc.points.map((pt) => <li><Icon name="check" /><span>{pt[lang]}</span></li>)}</ul>
-          {sc.extra && sc.image && <p><b>{sc.extra.title[lang]}</b></p>}
+          {sc.extra && <p><b>{sc.extra.title[lang]}</b></p>}
           <div class="sector-links">{sc.services.map((slug) => {
             const sv = services.find((x) => x.id === slug);
             return sv && <a class="pill" href={href(lang, `/services/${slug}/`)}>{sv.data[lang].name}</a>;
@@ -69,14 +67,14 @@ const crumbs = [{ name: t(lang, "nav.home"), path: "/" }, { name: t(lang, "nav.s
   )}
   <section class:list={["section", cat.sectors && "border-top"]}>
     <div class="container">
-      <div class="section-head"><h2>{ar ? "الخدمات في هذا المجال" : "Services in this practice area"}</h2><p class="lead">{cat.benefit[lang]}</p></div>
+      <div class="section-head"><h2>{ar ? "الخدمات في هذا المجال" : "Services in this practice area"}</h2></div>
       <div class="grid grid-3">{services.map((s) => <ServiceCard lang={lang} service={s} />)}</div>
     </div>
   </section>
   {cat.process && (
     <section class="section bg-white border-top">
       <div class="container">
-        <div class="section-head"><p class="eyebrow">{ar ? "كيف ننفذ" : "How we deliver"}</p><h2>{ar ? "من الدراسة حتى التشغيل والصيانة" : "From study to operation and maintenance"}</h2></div>
+        <div class="section-head"><h2>{ar ? "من الدراسة حتى التشغيل والصيانة" : "From study to operation and maintenance"}</h2></div>
         <ol class="steps" style="list-style:none;padding:0">{cat.process.map((st) => <li class="step"><h3>{st.title[lang]}</h3><p>{st.body[lang]}</p></li>)}</ol>
       </div>
     </section>

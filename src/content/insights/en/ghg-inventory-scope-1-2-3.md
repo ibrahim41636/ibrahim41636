@@ -22,7 +22,7 @@ faqs:
   - q: "Do we need to report Scope 3 in our first inventory?"
     a: "Many organisations start with Scope 1 and 2 and screen Scope 3 categories to identify the most significant ones, then expand coverage in later years. Expectations depend on the reporting framework, investor and customer requests and sector. Even if Scope 3 is not fully quantified, documenting which categories are relevant and why is good practice."
   - q: "Is GHG reporting mandatory for companies in Saudi Arabia?"
-    a: "Requirements depend on the organisation, its sector and its listing status, and the landscape is evolving. The Saudi Exchange has published ESG Disclosure Guidelines for listed companies, and international frameworks such as IFRS S2 are increasingly referenced by investors. Confirm current obligations with the relevant regulator and your advisers rather than assuming either way."
+    a: "Requirements depend on the organisation, its sector and its listing status, and the landscape is evolving. The Saudi Exchange has published ESG Disclosure Guidelines for listed companies, and international frameworks such as IFRS S2 are increasingly referenced by investors. Confirm current obligations with the relevant regulator and your advisers; do not assume either way."
 ---
 
 A corporate greenhouse gas (GHG) inventory is a structured account of the greenhouse gases an organisation emits over a defined period, usually a calendar or financial year, organised into Scope 1, Scope 2 and Scope 3. It is built using recognised standards, mainly the GHG Protocol Corporate Standard and ISO 14064-1, so that results are consistent, comparable and verifiable. A first inventory sets the baseline for reduction targets, ESG disclosure and climate strategy.
@@ -93,7 +93,7 @@ Calculate emissions by scope, source and facility. Then review: compare with any
 
 ## Verification readiness
 
-Third-party verification under ISO 14064-3 or equivalent assurance standards gives stakeholders confidence in reported figures. Even if verification is planned for a later year, build readiness in from the start:
+Third-party verification under ISO 14064-3 or an equivalent assurance standard lets stakeholders rely on the reported figures. Even if verification is planned for a later year, build readiness in from the start:
 
 - [ ] Every figure traces back to a source document
 - [ ] Calculations are transparent and reproducible

@@ -100,7 +100,7 @@ Beyond the violations listed in the regulation, compliance reviews often find:
 
 - **A forgotten source:** a standby generator or small boiler that never made the source list and was never tested.
 - **A test under unrepresentative conditions:** measuring while the source runs at half load, so the result does not reflect normal operation.
-- **Monitors without documented calibration:** continuous data that cannot be defended because calibration records are incomplete.
+- **Monitors without documented calibration:** continuous data that cannot be relied on because calibration records are incomplete.
 - **Unsafe or unsuitable sampling ports:** these delay the test or weaken its results.
 - **Late or incomplete reports:** see [self-monitoring reports: what is required and when](/insights/self-monitoring-reports-saudi-arabia/).
 

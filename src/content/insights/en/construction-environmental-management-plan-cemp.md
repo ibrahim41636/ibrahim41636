@@ -5,8 +5,8 @@ description: "A practical guide to the construction environmental management pla
 category: environmental-compliance
 date: 2026-11-15
 author: selorin-editorial
-heroImage: /images/construction.jpg
-heroAlt: "A construction site with scaffolding and exposed concrete walls, behind a Selorin sign and yellow and black warning tape, with timber stacked to one side"
+heroImage: /images/river.jpg
+heroAlt: "A river winding through farmland"
 translationKey: construction-environmental-management-plan-cemp
 relatedServices: [environmental-management-plans, dust-monitoring, noise-monitoring, environmental-audits]
 relatedIndustries: [construction, real-estate, infrastructure]
@@ -15,7 +15,7 @@ keyTakeaways:
   - "It is usually needed before site works start, and the requirement can come from the environmental approval, from the owner in the construction contract, from the operator of an industrial city or special zone, or from lenders."
   - "A good CEMP covers dust, noise, water, soil, spills and waste, and sets out monitoring, inspections, and how complaints and incidents are handled."
   - "The main contractor usually writes and runs it with its subcontractors, while the owner or an environmental consultant reviews it and checks it is followed."
-  - "A plan copied from another project will not hold up at inspection. Its value lies in fitting the actual site and being updated as the works move from one phase to the next."
+  - "An inspector will quickly spot a plan copied from another project. Its value lies in fitting the actual site and being updated as the works move from one phase to the next."
 faqs:
   - q: "What is the difference between a CEMP and an OEMP?"
     a: "A CEMP covers the construction period: excavation, backfilling, concrete works, material deliveries and labour camps, and the contractor runs it. An operational EMP (OEMP) covers the facility once it is running, such as emissions, discharges and operational waste, and the operator runs it. Many projects need both, one after the other."
@@ -29,7 +29,7 @@ faqs:
 
 Developers and investors meet in Riyadh this week for Cityscape Global, and many of the projects on show will move from drawings to site soon after. At that point a familiar question comes up in project kick-off meetings: do we have a **construction environmental management plan (CEMP)**, and who is going to write it?
 
-This guide explains what the plan is, when it is required, and what it needs to contain to be a working site tool rather than a file that sits in a drawer.
+This guide explains what the plan is, when it is required, and what it needs to contain so that people on site actually use it.
 
 ## What is a construction environmental management plan?
 

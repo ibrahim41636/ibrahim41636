@@ -1,13 +1,11 @@
 ---
-import Contours from "./Contours.astro";
 import Icon from "./Icon.astro";
 interface Props { title: string; body: string; label: string; to: string; cta: string; secondary?: { label: string; to: string } }
 const { title, body, label, to, cta, secondary } = Astro.props;
 ---
 <section class="section-tight">
   <div class="container">
-    <div class="cta-band on-dark reveal">
-      <Contours seed={3} />
+    <div class="cta-band on-dark">
       <div>
         <h2>{title}</h2>
         <p>{body}</p>

@@ -5,8 +5,8 @@ description: "How to prepare a facility for an environmental inspection in Saudi
 category: environmental-compliance
 date: 2026-09-22
 author: selorin-editorial
-heroImage: /images/engineer.jpg
-heroAlt: "Engineer reviewing equipment on site during an environmental compliance check"
+heroImage: /images/refinery.jpg
+heroAlt: "Process columns and pipework at an industrial plant at dusk"
 translationKey: preparing-for-an-environmental-inspection
 relatedServices: [environmental-compliance, environmental-records, environmental-audits]
 relatedIndustries: [industrial-manufacturing, oil-gas, energy, food-beverage, healthcare, logistics-warehousing]
@@ -20,7 +20,7 @@ faqs:
   - q: "Who carries out environmental inspections in Saudi Arabia?"
     a: "The National Center for Environmental Compliance (NCEC) carries out compliance monitoring and inspections under the Environmental Law and its Implementing Regulations. Other authorities may inspect matters within their remit, for example the National Center for Waste Management for waste-related requirements, or industrial city and Royal Commission authorities within their areas. Confirm which bodies have jurisdiction over your site."
   - q: "Are inspections always announced in advance?"
-    a: "Not necessarily. Some inspections are scheduled or linked to permit applications and renewals, while others may be unannounced or follow a complaint. That is why the practical goal is continuous readiness rather than preparing only when a visit is expected."
+    a: "Not necessarily. Some inspections are scheduled or linked to permit applications and renewals, while others may be unannounced or follow a complaint. So aim to be ready all the time, not only when a visit is expected."
   - q: "What should we do if the inspector finds a problem?"
     a: "Stay factual and cooperative, note exactly what was observed, and ask for clarification if a finding is unclear. After the visit, read any notice carefully, confirm the response requirements and deadline with the authority, investigate the root cause, implement corrective action and keep documented evidence that the issue has been closed."
 ---

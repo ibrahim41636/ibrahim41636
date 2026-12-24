@@ -22,7 +22,7 @@
     "cardDescription": "Permits, storage compliance, packaging waste and fleet carbon data for warehouses, distribution centres, logistics parks and transport operators.",
     "overview": [
       "Warehouses, distribution centres and logistics parks may look low-impact, but their environmental aspects are real: storage of chemicals and dangerous goods, fuel for forklifts and fleets, workshop wastes, large volumes of packaging, stormwater from yards, and noise from 24-hour truck movements near residential areas. Operators that store client goods also inherit the environmental requirements attached to those goods.",
-      "Facilities in special economic zones, ports or MODON logistics areas must align with the requirements of the zone operator as well as national environmental regulations under the Environmental Law and its Implementing Regulations. Third-party logistics (3PL) providers handling hazardous materials need storage arrangements, spill controls and records that hold up during inspections and client audits.",
+      "Facilities in special economic zones, ports or MODON logistics areas must align with the requirements of the zone operator as well as national environmental regulations under the Environmental Law and its Implementing Regulations. Third-party logistics (3PL) providers handling hazardous materials need storage arrangements, spill controls and records ready for inspections and client audits.",
       "Transport and warehousing are also a significant part of customers' Scope 3 emissions. Retailers, manufacturers and e-commerce businesses increasingly ask logistics partners for emissions data per shipment or per client, and for plans to reduce fleet and building energy use."
     ],
     "challenges": [
@@ -84,7 +84,7 @@
       },
       {
         "q": "How can we reduce packaging waste costs?",
-        "a": "Start by measuring what you generate by type. Clean, segregated cardboard, film and pallets often have recovery value. We set up segregation points, identify recovery routes and track volumes so you can see the change."
+        "a": "Start by measuring what you generate by type. Clean, segregated cardboard, film and pallets often have recovery value. We set up segregation points, identify recovery routes and track volumes to show what changes."
       }
     ]
   },
@@ -95,7 +95,7 @@
     "cardDescription": "تصاريح وامتثال للتخزين وإدارة لنفايات التغليف وبيانات كربون للأساطيل لصالح المستودعات ومراكز التوزيع والمجمعات اللوجستية وشركات النقل.",
     "overview": [
       "قد تبدو المستودعات ومراكز التوزيع والمجمعات اللوجستية منخفضة الأثر، غير أن جوانبها البيئية حقيقية: تخزين المواد الكيميائية والبضائع الخطرة، ووقود الرافعات الشوكية والأساطيل، ونفايات الورش، والكميات الكبيرة من مواد التغليف، ومياه الأمطار من الساحات، والضوضاء الناتجة عن حركة الشاحنات على مدار الساعة قرب الأحياء السكنية. كما يرث المشغل الذي يخزن بضائع عملائه المتطلبات البيئية المرتبطة بتلك البضائع.",
-      "وعلى المنشآت الواقعة في المناطق الاقتصادية الخاصة والموانئ والمناطق اللوجستية التابعة لـ«مدن» (MODON) أن تتوافق مع متطلبات مشغل المنطقة إلى جانب الأنظمة البيئية الوطنية وفق نظام البيئة ولوائحه التنفيذية. ويحتاج مقدمو الخدمات اللوجستية (3PL) الذين يتعاملون مع مواد خطرة إلى ترتيبات تخزين وضوابط انسكاب وسجلات تصمد أمام التفتيش وتدقيق العملاء.",
+      "وعلى المنشآت الواقعة في المناطق الاقتصادية الخاصة والموانئ والمناطق اللوجستية التابعة لـ«مدن» (MODON) أن تتوافق مع متطلبات مشغل المنطقة إلى جانب الأنظمة البيئية الوطنية وفق نظام البيئة ولوائحه التنفيذية. ويحتاج مقدمو الخدمات اللوجستية (3PL) الذين يتعاملون مع مواد خطرة إلى ترتيبات تخزين وضوابط انسكاب وسجلات جاهزة للتفتيش وتدقيق العملاء.",
       "ويمثل النقل والتخزين جزءًا مهمًا من انبعاثات النطاق 3 لدى العملاء؛ إذ يطلب تجار التجزئة والمصنعون وشركات التجارة الإلكترونية من شركائهم اللوجستيين بيانات الانبعاثات لكل شحنة أو لكل عميل، وخططًا لخفض استهلاك الطاقة في الأساطيل والمباني."
     ],
     "challenges": [

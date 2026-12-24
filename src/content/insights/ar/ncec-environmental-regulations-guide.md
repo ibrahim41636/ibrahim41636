@@ -5,8 +5,8 @@ description: "دليل اللوائح التنفيذية لنظام البيئة
 category: regulatory-updates
 date: 2026-10-28
 author: selorin-editorial
-heroImage: /images/signage.jpg
-heroAlt: "لوحة على واجهة مبنى ترمز إلى الجهات التنظيمية والالتزام البيئي"
+heroImage: /images/hero-fields.jpg
+heroAlt: "منظر جوي لحقول زراعية"
 translationKey: ncec-environmental-regulations-guide
 relatedServices: [environmental-permitting, environmental-compliance, environmental-audits, air-quality-monitoring, noise-monitoring, water-quality-monitoring]
 relatedIndustries: [industrial-manufacturing, construction, oil-gas, energy]

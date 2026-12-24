@@ -5,8 +5,8 @@ description: "How to assess solar for factories in Saudi Arabia, warehouses and 
 category: industry-guides
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/renew-factory.jpg
-heroAlt: "Metal ventilation ducts, electric motors and blue fan units inside a factory plant room"
+heroImage: /images/sky.jpg
+heroAlt: "The sun in a clear blue sky"
 translationKey: commercial-solar-factories-saudi-arabia
 relatedServices: [solar-energy-systems, renewable-energy-feasibility, battery-energy-storage, renewable-operations-maintenance]
 relatedIndustries: [industrial-manufacturing, logistics-warehousing, commercial-facilities]
@@ -26,7 +26,7 @@ faqs:
   - q: "How often should solar panels be cleaned at factories and warehouses?"
     a: "No single schedule suits every site. Frequency depends on nearby dust sources, the facility's own emissions from stacks and extract vents, the season and the panel tilt. The practical approach is to measure the output lost to soiling from monitoring data and clean when the value of the lost energy exceeds the cost of cleaning."
   - q: "How long does a commercial solar system take to pay back?"
-    a: "Payback depends on the system cost, actual output at your site, the electricity tariff the facility pays, the share of output used directly on site and O&M costs. It is therefore calculated for each facility in a feasibility study, using scenarios with clearly stated assumptions, rather than taken from a generic figure."
+    a: "Payback depends on the system cost, actual output at your site, the electricity tariff the facility pays, the share of output used directly on site and O&M costs. So it is calculated for each facility in a feasibility study, using scenarios with stated assumptions. A generic figure will not do."
 ---
 
 **Solar for factories** in Saudi Arabia, and for warehouses and commercial buildings, usually makes sense when a large share of the site's consumption happens in daylight hours, there is unshaded space on the roof or within the site, and the system is sized so the facility uses most of its output directly. What settles the question is not how many panels will fit, but an analysis of the load profile, followed by a site survey, a clear view of the grid-connection requirements and an operation and maintenance plan built for heat and dust.
@@ -68,7 +68,7 @@ A load profile is the curve of a facility's consumption across the day, the week
 
 1. **What is the daytime base load?** The lowest demand between morning and mid-afternoon on operating days; the site will use this much solar output in full.
 2. **What happens on shutdown days?** Panels produce at weekends and on holidays just as on working days, so lower demand on those days creates a surplus, and you need to know in advance where it goes.
-3. **How does consumption change between summer and winter?** Cooling loads push summer demand up, and solar output also varies by season, so compare the two curves month by month rather than as annual averages.
+3. **How does consumption change between summer and winter?** Cooling loads push summer demand up, and solar output also varies by season, so compare the two curves month by month, not as annual averages.
 4. **Are there short peaks?** Compressors and large motors can create peaks that panels alone will not address; this is where storage may enter the discussion.
 
 Two ratios come out of this analysis and drive feasibility. The **self-consumption ratio** is the share of solar output the site uses directly; the **coverage ratio** is the share of the site's consumption that solar supplies. A larger system raises coverage but usually lowers self-consumption, so a good study compares two or three sizes and selects the one that balances the facility's financial and environmental goals.
@@ -131,7 +131,7 @@ Heat and dust do not prevent good performance, but they have to be planned for f
 
 ### Dust
 
-- Set cleaning frequency from measured output loss rather than a fixed calendar, by comparing a regularly cleaned reference row with the other rows, or by analysing how far output deviates from the expected value.
+- Set cleaning frequency from measured output loss, not a fixed calendar, by comparing a regularly cleaned reference row with the other rows, or by analysing how far output deviates from the expected value.
 - Watch for soiling sources specific to the facility: process stacks, extract outlets and truck movements on unpaved yards.
 - Choose a cleaning method that does not scratch the anti-reflective coating, and define the water source and quality if cleaning is wet, because water high in dissolved salts leaves deposits on the glass.
 

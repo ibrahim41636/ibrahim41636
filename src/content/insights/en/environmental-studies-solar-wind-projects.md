@@ -5,8 +5,8 @@ description: "What solar and wind projects must plan for environmentally: site s
 category: sustainability
 date: 2026-10-06
 author: selorin-editorial
-heroImage: /images/wind-farm.jpg
-heroAlt: "Wind turbines across farmland at sunrise"
+heroImage: /images/offshore-wind.jpg
+heroAlt: "Offshore wind turbines over turquoise sea"
 translationKey: environmental-studies-solar-wind-projects
 relatedServices: [environmental-impact-assessment, environmental-permitting, environmental-management-plans, dust-monitoring, sustainability-advisory]
 relatedIndustries: [energy, infrastructure]

@@ -49,8 +49,8 @@
         "description": "Fuel retail operators must monitor VOC emissions, vapour recovery and spill controls at many stations with consistent methods and records."
       },
       {
-        "title": "Carbon accountability",
-        "description": "Energy companies hold a large share of national emissions and need robust GHG data and credible reduction pathways for regulators and investors."
+        "title": "Carbon data",
+        "description": "Energy companies account for a large share of national emissions, and regulators and investors ask them for solid GHG data and realistic reduction plans."
       }
     ],
     "requirements": [
@@ -122,7 +122,7 @@
         "description": "على مشغلي محطات الوقود رصد انبعاثات المركبات العضوية المتطايرة واسترجاع الأبخرة وضوابط الانسكاب في محطات كثيرة بأساليب وسجلات موحدة."
       },
       {
-        "title": "المساءلة الكربونية",
+        "title": "بيانات الكربون",
         "description": "تتحمل شركات الطاقة حصة كبيرة من الانبعاثات الوطنية، وتحتاج إلى بيانات موثوقة عن غازات الاحتباس الحراري ومسارات خفض ذات مصداقية."
       }
     ],

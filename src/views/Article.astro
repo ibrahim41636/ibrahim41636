@@ -32,7 +32,7 @@ const ogImage = socialAsset(`/social/og/${lang}/${slug}.jpg`) ?? d.heroImage;
 <Base lang={lang} path={path} title={d.seoTitle ?? d.title} description={d.description} type="article" image={ogImage} imageAlt={d.heroAlt} breadcrumbs={crumbs}
   schema={[articleSchema(lang, { slug, title: d.title, description: d.description, date: d.date, updated: d.updated, image: d.heroImage, author: { name: author?.data[lang].name ?? "Selorin", type: author?.data.type ?? "Organization" }, about: services.map((s) => s.data[lang].name) }), ...(d.faqs.length ? [faqSchema(d.faqs)] : [])]}
   analytics={{ page_type: "article", insight_category: d.category, service_slug: firstService ?? "" }}>
-  <PageHero lang={lang} crumbs={crumbs} eyebrow={insightCategories[d.category][lang]} title={d.title} lead={d.description}>
+  <PageHero lang={lang} crumbs={crumbs} title={d.title} lead={d.description}>
     <p class="meta mt-5" style="color:#a9b2ad;font-size:var(--fs-14)">
       <span>{t(lang, "insights.by")} <a href={href(lang, `/insights/authors/${d.author.id}/`)} style="color:#fff">{author?.data[lang].name}</a></span>
       <time datetime={d.date.toISOString()}>{formatDate(lang, d.date)}</time>

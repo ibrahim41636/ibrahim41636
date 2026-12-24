@@ -25,7 +25,7 @@ export const categories: Category[] = [
       en: "Environmental permits, compliance management, records, audits and due diligence for facilities and projects.",
       ar: "التصاريح البيئية وإدارة الامتثال والسجلات والتدقيق والفحص النافي للجهالة للمنشآت والمشاريع.",
     },
-    benefit: { en: "Operate with permits and records that stand up to inspection.", ar: "تشغيل بتصاريح وسجلات جاهزة للتفتيش." },
+    benefit: { en: "Keep your permits and records ready for inspection.", ar: "تشغيل بتصاريح وسجلات جاهزة للتفتيش." },
     intro: {
       en: "Environmental permits and day-to-day compliance determine whether a facility can build, operate and expand without disruption. We help you understand what applies to your activities, prepare the documentation authorities expect, and keep evidence of compliance current.",
       ar: "تحدد التصاريح البيئية والامتثال اليومي قدرة المنشأة على البناء والتشغيل والتوسع دون انقطاع. نساعدك على فهم ما ينطبق على أنشطتك، وإعداد المستندات التي تتوقعها الجهات المختصة، والمحافظة على أدلة امتثال محدّثة.",
@@ -41,7 +41,7 @@ export const categories: Category[] = [
     },
     benefit: { en: "Approval-ready studies planned into your project schedule.", ar: "دراسات جاهزة للاعتماد ضمن الجدول الزمني لمشروعك." },
     intro: {
-      en: "Environmental studies set the conditions a project will be built and operated under. We plan them early, base them on credible baseline data, and turn the findings into commitments your teams can implement.",
+      en: "Environmental studies set the conditions a project will be built and operated under. We plan them early, base them on measured baseline data, and turn the findings into actions your teams can carry out.",
       ar: "تحدد الدراسات البيئية الاشتراطات التي سيُنشأ المشروع ويُشغَّل وفقها. نخطط لها مبكراً، ونبنيها على بيانات خط أساس موثوقة، ونحوّل نتائجها إلى التزامات قابلة للتنفيذ من فرقك.",
     },
   },
@@ -53,7 +53,7 @@ export const categories: Category[] = [
       en: "Air, stack, dust, VOC, noise, indoor air and water measurement, delivered as projects or as a managed service with live data and compliance reports.",
       ar: "قياس الهواء والمداخن والغبار والمركبات العضوية المتطايرة والضوضاء والهواء الداخلي والمياه، كمشاريع أو كخدمة مُدارة ببيانات حية وتقارير امتثال.",
     },
-    benefit: { en: "Measured evidence instead of assumptions.", ar: "أدلة مقاسة بدلاً من التقديرات." },
+    benefit: { en: "Measured evidence instead of assumptions.", ar: "أدلة مقاسة لا تقديرات." },
     intro: {
       en: "Monitoring turns environmental obligations into data you can act on. We design monitoring that answers the regulatory question, run it in the field, check data quality, and report results in a form decision makers and authorities can use.",
       ar: "يحوّل الرصد الالتزامات البيئية إلى بيانات يمكن العمل بها. نصمم برامج رصد تجيب عن السؤال التنظيمي، وننفذها ميدانياً، ونتحقق من جودة البيانات، ونقدّم النتائج بصيغة يستفيد منها صناع القرار والجهات المختصة.",
@@ -109,10 +109,10 @@ export const categories: Category[] = [
       en: "ESG advisory, GHG accounting, net-zero pathways, climate risk, biodiversity, sustainability strategy and life cycle assessment.",
       ar: "استشارات الحوكمة البيئية والاجتماعية والمؤسسية، وحصر انبعاثات غازات الاحتباس الحراري، ومسارات الحياد الصفري، والمخاطر المناخية، والتنوع الأحيائي، واستراتيجيات الاستدامة، وتقييم دورة الحياة.",
     },
-    benefit: { en: "Credible data behind every sustainability commitment.", ar: "بيانات موثوقة خلف كل التزام بالاستدامة." },
+    benefit: { en: "Measured data behind every sustainability commitment.", ar: "بيانات موثوقة خلف كل التزام بالاستدامة." },
     intro: {
-      en: "Investors, lenders, customers and regulators increasingly ask for evidence behind sustainability claims. We build the data, methods and strategy that let you report with confidence and set targets you can deliver.",
-      ar: "يطلب المستثمرون والممولون والعملاء والجهات التنظيمية بشكل متزايد أدلة تدعم ادعاءات الاستدامة. نبني البيانات والمنهجيات والاستراتيجية التي تمكّنك من الإفصاح بثقة ووضع مستهدفات قابلة للتحقيق.",
+      en: "Investors, lenders, customers and regulators increasingly ask for evidence behind sustainability claims. We build the data, methods and strategy for your reporting, and set targets you can meet.",
+      ar: "يطلب المستثمرون والممولون والعملاء والجهات التنظيمية بشكل متزايد أدلة تدعم ادعاءات الاستدامة. نبني البيانات والمنهجيات والاستراتيجية التي تحتاجها للإفصاح ولوضع مستهدفات قابلة للتحقيق.",
     },
   },
   {
@@ -144,7 +144,7 @@ export const categories: Category[] = [
     },
     sectors: [
       {
-        id: "residential", icon: "home", image: "renewHomeStorage",
+        id: "residential", icon: "home",
         title: { en: "Residential units & villas", ar: "الوحدات السكنية والفلل" },
         lead: { en: "Generate your own electricity on your roof, store it for the evening and charge your car at home, with a system sized to your household's real consumption.", ar: "أنتج كهرباءك على سطح منزلك، وخزّنها للمساء، واشحن سيارتك في المنزل، بنظام مصمم على استهلاك أسرتك الفعلي." },
         points: [
@@ -156,7 +156,7 @@ export const categories: Category[] = [
         services: ["solar-energy-systems", "battery-energy-storage", "ev-charging-stations"],
       },
       {
-        id: "compounds", icon: "compound", image: "renewVillaSolar",
+        id: "compounds", icon: "compound",
         title: { en: "Residential compounds", ar: "الكمباوندات والمجمعات السكنية" },
         lead: { en: "One integrated energy plan for the whole compound: shared solar, solar carports, resident EV charging and a single team responsible for maintenance.", ar: "خطة طاقة متكاملة للكمباوند بالكامل: طاقة شمسية مشتركة، ومظلات مواقف شمسية، وشحن سيارات للسكان، وفريق واحد مسؤول عن الصيانة." },
         points: [
@@ -168,9 +168,9 @@ export const categories: Category[] = [
         services: ["solar-energy-systems", "ev-charging-stations", "renewable-operations-maintenance"],
       },
       {
-        id: "factories", icon: "factory", image: "renewFactory",
+        id: "factories", icon: "factory",
         title: { en: "Factories & industrial facilities", ar: "المصانع والمنشآت الصناعية" },
-        lead: { en: "Cut energy costs and emissions with large solar systems matched to daytime production loads, storage that protects critical equipment and studies that stand up to lenders.", ar: "خفّض تكاليف الطاقة والانبعاثات بأنظمة شمسية كبيرة تتوافق مع أحمال الإنتاج النهارية، وتخزين يحمي المعدات الحرجة، ودراسات يعتمد عليها الممولون." },
+        lead: { en: "Cut energy costs and emissions with large solar systems matched to daytime production loads, storage that protects critical equipment and studies prepared for lenders' review.", ar: "خفّض تكاليف الطاقة والانبعاثات بأنظمة شمسية كبيرة تتوافق مع أحمال الإنتاج النهارية، وتخزين يحمي المعدات الحرجة، ودراسات يعتمد عليها الممولون." },
         points: [
           { en: "Rooftop and ground-mounted solar on factory roofs and land", ar: "طاقة شمسية على أسطح المصانع وأراضيها" },
           { en: "Battery storage for peak reduction and critical loads", ar: "تخزين بالبطاريات لخفض الذروة وحماية الأحمال الحرجة" },
@@ -203,7 +203,7 @@ export const categories: Category[] = [
     facts: [
       { value: "2030", label: { en: "Vision 2030 makes renewables a central part of the Kingdom's electricity mix", ar: "تجعل رؤية 2030 الطاقة المتجددة جزءاً رئيساً من مزيج الكهرباء في المملكة" } },
       { value: "2060", label: { en: "The Kingdom's target year for net-zero emissions", ar: "العام المستهدف لوصول المملكة إلى الحياد الصفري" } },
-      { value: "1", label: { en: "One accountable partner from study and design to operation and maintenance", ar: "شريك واحد مسؤول من الدراسة والتصميم حتى التشغيل والصيانة" } },
+      { value: "1", label: { en: "One team from study and design to operation and maintenance", ar: "شريك واحد مسؤول من الدراسة والتصميم حتى التشغيل والصيانة" } },
     ],
     process: [
       { title: { en: "Study", ar: "الدراسة" }, body: { en: "Bills, load profile and site survey define the right solution and size.", ar: "الفواتير ونمط الأحمال والمعاينة الميدانية تحدد الحل والحجم المناسبين." } },

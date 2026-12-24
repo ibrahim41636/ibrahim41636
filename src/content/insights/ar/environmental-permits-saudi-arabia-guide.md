@@ -4,8 +4,8 @@ description: "ما التصريح البيئي، وما الأنشطة التي 
 category: industry-guides
 date: 2026-10-05
 author: selorin-editorial
-heroImage: /images/fields.jpg
-heroAlt: "حقول مفتوحة تحت سماء صافية، في إشارة إلى الأراضي والأنشطة الخاضعة للتصاريح البيئية"
+heroImage: /images/hero-fields.jpg
+heroAlt: "منظر جوي لحقول زراعية"
 translationKey: environmental-permits-saudi-arabia-guide
 relatedServices: [environmental-permitting, environmental-compliance, environmental-impact-assessment]
 relatedIndustries: [industrial-manufacturing, construction, energy, oil-gas, waste-recycling]
@@ -46,7 +46,7 @@ faqs:
 - الأنشطة المصحوبة بانبعاثات هوائية أو تصريف مياه صرف أو ضوضاء ملحوظة
 - محطات الوقود والورش وغيرها من الأنشطة التجارية التي تتعامل مع مواد خطرة
 
-ويعتمد التصنيف على طبيعة النشاط وحجمه وموقعه. ولأن معايير التصنيف تضعها الجهات المختصة وتحدّثها، فالأولى التحقق من تصنيف نشاطك لديها بدلًا من الاعتماد على قوائم عامة.
+ويعتمد التصنيف على طبيعة النشاط وحجمه وموقعه. ولأن معايير التصنيف تضعها الجهات المختصة وتحدّثها، فالأولى التحقق من تصنيف نشاطك لديها، لا من قوائم عامة.
 
 ## الفرق بين مرحلة الإنشاء ومرحلة التشغيل
 

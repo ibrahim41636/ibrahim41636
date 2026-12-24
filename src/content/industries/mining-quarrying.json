@@ -30,7 +30,7 @@
       { "title": "Blasting noise and vibration", "description": "Blasts and heavy plant create noise and vibration that affect neighbours and structures, and need measurement and blast management practices." },
       { "title": "Overburden, waste rock and tailings", "description": "Large mineral waste volumes need stable storage, drainage control and, for tailings, careful management of seepage and chemistry." },
       { "title": "Water and wadis", "description": "Dewatering, process water and stormwater can affect groundwater and wadi systems and require monitoring and drainage controls." },
-      { "title": "Rehabilitation and closure", "description": "Disturbed land must be progressively rehabilitated and a credible closure plan maintained throughout the life of the operation." }
+      { "title": "Rehabilitation and closure", "description": "Disturbed land must be rehabilitated in stages, with a closure plan kept up to date for the life of the operation." }
     ],
     "requirements": [
       "Environmental impact assessment and environmental permit, aligned with mining licence conditions",

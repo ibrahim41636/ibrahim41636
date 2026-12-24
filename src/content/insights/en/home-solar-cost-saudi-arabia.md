@@ -5,8 +5,8 @@ description: "What drives the cost of home solar in Saudi Arabia: system size, r
 category: industry-guides
 date: 2026-10-11
 author: selorin-editorial
-heroImage: /images/renew-villa-solar.jpg
-heroAlt: "Solar panels mounted on the roof of a residential villa under clear sun"
+heroImage: /images/sky.jpg
+heroAlt: "The sun in a clear blue sky"
 translationKey: home-solar-cost-saudi-arabia
 relatedServices: [solar-energy-systems, battery-energy-storage, renewable-energy-feasibility, renewable-operations-maintenance]
 relatedIndustries: [real-estate, energy]
@@ -24,10 +24,10 @@ faqs:
   - q: "Does connecting solar panels to the grid need approval?"
     a: "Yes. Connecting a small solar system to the grid in the Kingdom falls under the Water and Electricity Regulatory Authority's regulations and the electricity company's procedures, including a suitable meter and requirements for the installing contractor. These procedures are updated from time to time, so check current requirements before signing."
   - q: "How long does a home solar system take to pay back?"
-    a: "Payback depends on the system cost, its output, the electricity tariff you pay and how much of the solar output you use directly. We calculate it per home in a feasibility study rather than relying on a generic figure."
+    a: "Payback depends on the system cost, its output, the electricity tariff you pay and how much of the solar output you use directly. We calculate it for each home in a feasibility study. A generic figure is not enough."
 ---
 
-Homeowners across the Kingdom usually ask about the **cost of installing solar for homes** before anything else, and that is a fair question. The honest answer, though, is not a single number that fits every house. The price is the result of several technical decisions, and understanding them lets you read and compare quotes with confidence.
+Homeowners across the Kingdom usually ask about the **cost of installing solar for homes** before anything else, and that is a fair question. The honest answer, though, is not a single number that fits every house. The price is the result of several technical decisions, and once you understand them you can read and compare quotes.
 
 This guide explains what determines the cost, what pushes it up or down, and how to compare two quotes fairly.
 
@@ -57,7 +57,7 @@ Not every home needs them. A **grid-connected system** without batteries is usua
 - most of your consumption is at night and you want to use daytime production later;
 - the site is remote or its grid connection is unreliable.
 
-Batteries are a financial and a technical decision, and they deserve their own assessment rather than being added to a quote by default.
+Batteries are both a financial and a technical decision. Assess them separately before they are added to a quote.
 
 ## Roof and site: factors found during the survey
 

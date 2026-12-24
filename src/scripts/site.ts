@@ -1,7 +1,5 @@
 import { initClickTracking, initConsent, track } from "./analytics";
 
-const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
 /* Header: hide on scroll down, show on scroll up */
 const header = document.querySelector<HTMLElement>("[data-header]");
 let lastY = scrollY;
@@ -49,16 +47,6 @@ document.addEventListener("keydown", (e) => {
   openMega?.focus();
   if (nav?.classList.contains("is-open")) { setMenu(false); toggle?.focus(); }
 });
-
-/* Reveal on scroll */
-if (!reduced && "IntersectionObserver" in window) {
-  const io = new IntersectionObserver((entries) => entries.forEach((en) => {
-    if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
-  }), { rootMargin: "0px 0px -8% 0px" });
-  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-} else {
-  document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-in"));
-}
 
 /* Tabs (lifecycle navigator) — WAI-ARIA tabs pattern with arrow-key support */
 document.querySelectorAll<HTMLElement>("[data-tabs]").forEach((root) => {

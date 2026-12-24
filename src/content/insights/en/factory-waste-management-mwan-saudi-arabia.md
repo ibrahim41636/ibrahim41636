@@ -29,7 +29,7 @@ faqs:
 
 Factories in Saudi Arabia produce many kinds of waste: production residues, used oils, solvents, sludge, contaminated containers and packaging. **Factory waste management** is no longer just housekeeping; it is a regulatory obligation overseen by the National Center for Waste Management (MWAN), with a direct effect on costs and on the facility's reputation.
 
-This guide explains what is expected of a factory as a waste producer, and how to build a system that stands up to inspection and reveals savings.
+This guide explains what is expected of a factory as a waste producer, and how to build a system that is ready for inspection and shows where money can be saved.
 
 ## What is MWAN's role in factory waste management?
 

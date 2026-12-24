@@ -52,7 +52,7 @@ const cta = leaseOut ? L("Request a rental quote", "اطلب عرض تأجير")
   schema={[equipmentSchema(lang, { slug: item.id, name: d.name, description: d.definition, image: photo.src, leaseOut, specs: [...d.measures.map((m) => ({ label: m.parameter, value: `${m.range} (${m.accuracy})` })), ...d.specs] }), faqSchema(d.faqs)]}
   analytics={{ page_type: "equipment", equipment_slug: item.id, service_slug: service!.id }}>
 
-  <PageHero lang={lang} crumbs={crumbs} photo={photo} eyebrow={group.name[lang]} title={d.name} lead={d.lead}>
+  <PageHero lang={lang} crumbs={crumbs} photo={photo} title={d.name} lead={d.lead}>
     <ul class="equip-modes" aria-label={L("Available as", "متاح عبر")}>
       {item.data.modes.map((m) => <li class="pill">{MODES[m][lang]}</li>)}
     </ul>
@@ -97,7 +97,6 @@ const cta = leaseOut ? L("Request a rental quote", "اطلب عرض تأجير")
         <section class="block" id="includes" aria-labelledby="h-includes">
           <h2 id="h-includes">{leaseOut ? L("What the rental includes", "ماذا يشمل التأجير") : L("What we provide", "ماذا نقدّم")}</h2>
           <div class="card equip-offer">
-            <span class="icon"><Icon name={group.icon} /></span>
             <p><b>{d.offer}</b></p>
           </div>
           <ul class="checklist checklist--2 mt-6">{d.includes.map((x) => <li>{x}</li>)}</ul>
@@ -135,7 +134,7 @@ const cta = leaseOut ? L("Request a rental quote", "اطلب عرض تأجير")
             <h2 id="h-types">{L("Equipment in this range", "الأجهزة ضمن هذه الفئة")}</h2>
             <div class="grid grid-2">
               {d.types.map((x, i) => (
-                <div class="card"><span class="card-num">{String(i + 1).padStart(2, "0")}</span><h3>{x.title}</h3><p>{x.description}</p><p class="muted" style="font-size:var(--fs-14)"><b>{L("Sectors", "القطاعات")}:</b> {x.sectors}</p></div>
+                <div class="card"><h3>{x.title}</h3><p>{x.description}</p><p class="muted" style="font-size:var(--fs-14)"><b>{L("Sectors", "القطاعات")}:</b> {x.sectors}</p></div>
               ))}
             </div>
           </section>
@@ -155,7 +154,7 @@ const cta = leaseOut ? L("Request a rental quote", "اطلب عرض تأجير")
           <section class="block" id="install" aria-labelledby="h-install">
             <h2 id="h-install">{L("Installation controls", "ضوابط التركيب")}</h2>
             <div class="grid grid-2">
-              {d.install.map((x, i) => <div class="card"><span class="card-num">{String(i + 1).padStart(2, "0")}</span><h3>{x.title}</h3><p>{x.text}</p></div>)}
+              {d.install.map((x, i) => <div class="card"><h3>{x.title}</h3><p>{x.text}</p></div>)}
             </div>
           </section>
         )}
@@ -184,9 +183,8 @@ const cta = leaseOut ? L("Request a rental quote", "اطلب عرض تأجير")
           <div class="section-head"><h2>{L("Related equipment", "أجهزة ذات صلة")}</h2></div>
           <div class="grid grid-3">
             {related.map((e) => (
-              <article class="card reveal">
-                <span class="icon"><Icon name={GROUPS[e.data.group].icon} /></span>
-                <h3><a class="card-link" href={href(lang, `/equipment/${e.id}/`)} data-cta="equipment_card" data-equipment={e.id} style="text-decoration:none">{e.data[lang].name}</a></h3>
+              <article class="card">
+                <h3><a class="card-link" href={href(lang, `/equipment/${e.id}/`)} data-cta="equipment_card" data-equipment={e.id}>{e.data[lang].name}</a></h3>
                 <p>{e.data[lang].cardDescription}</p>
                 <span class="link" aria-hidden="true">{L("View equipment", "عرض الجهاز")} <Icon name="arrow" /></span>
               </article>

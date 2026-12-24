@@ -70,11 +70,11 @@ Expect a structured data request from each EU buyer, often in its own template, 
 | Specific embedded emissions | Tonnes of CO2 equivalent (CO2e) per tonne of good | Your calculation model |
 | Method and evidence | Monitoring approach, factors, assumptions and the verification report | Monitoring documentation and verifier output |
 
-Two working rules help: answer every buyer from one controlled dataset rather than separate spreadsheets that drift apart, and record electricity use per process for all covered products, because indirect emissions from electricity count for some CBAM goods under the Commission's sector guidance.
+Two working rules help: answer every buyer from one controlled dataset, not from separate spreadsheets that drift apart, and record electricity use per process for all covered products, because indirect emissions from electricity count for some CBAM goods under the Commission's sector guidance.
 
 ## How should a Saudi installation monitor emissions for CBAM?
 
-The aim is a defensible figure in tonnes of CO2e per tonne of product, and most installations combine the approaches below.
+The aim is a figure that can be verified, in tonnes of CO2e per tonne of product, and most installations combine the approaches below.
 
 ### Calculation-based monitoring
 
@@ -144,7 +144,7 @@ Appoint one owner for the whole file: CBAM data crosses production, maintenance,
 
 ## How does CBAM data relate to your GHG inventory, LCA and net-zero plan?
 
-CBAM data complements your wider climate work rather than replacing it:
+CBAM data adds to your wider climate work; it does not replace it:
 
 - **Corporate GHG inventory:** a Scope 1 and 2 inventory under the GHG Protocol or ISO 14064-1 covers the whole organisation; see our guide to [building your first GHG inventory](/insights/ghg-inventory-scope-1-2-3/). CBAM uses much of the same source data, organised by installation, process and product. Build both from one data system so the totals reconcile.
 - **Life cycle assessment (LCA):** a product carbon footprint under ISO 14040/14044 uses system boundaries that differ from CBAM rules, so an existing study is a useful input, not a ready CBAM number. [Life cycle assessment](/services/life-cycle-assessment/) remains valuable for product claims and for finding emission hotspots across the value chain.

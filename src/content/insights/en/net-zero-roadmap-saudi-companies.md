@@ -5,8 +5,8 @@ description: "How a company builds a net zero roadmap in Saudi Arabia: emissions
 category: sustainability
 date: 2026-11-08
 author: selorin-editorial
-heroImage: /images/wind-farm.jpg
-heroAlt: "Wind turbines in an open field at sunset"
+heroImage: /images/offshore-wind.jpg
+heroAlt: "Offshore wind turbines over turquoise sea"
 translationKey: net-zero-roadmap-saudi-companies
 relatedServices: [net-zero-advisory, ghg-carbon-accounting, esg-advisory, renewable-energy-feasibility]
 relatedIndustries: [industrial-manufacturing, energy, real-estate, logistics-warehousing]
@@ -24,12 +24,12 @@ faqs:
   - q: "Is net zero mandatory for companies in Saudi Arabia?"
     a: "The 2060 target is a national target and does not in itself place a direct deadline on every company. But companies face growing requests for emissions data and reduction plans from investors, banks, customers and buyers in export markets, and from sustainability disclosure expectations. It is better to start a realistic plan before you are asked for one."
   - q: "Is buying carbon credits enough to reach net zero?"
-    a: "No. Credible international frameworks put real reduction first and limit credits to residual emissions that are hard to abate, preferring high-quality carbon removal credits. Relying on credits alone exposes a company to accusations of greenwashing."
+    a: "No. Recognised international frameworks put real reduction first and limit credits to residual emissions that are hard to abate, preferring high-quality carbon removal credits. Relying on credits alone exposes a company to accusations of greenwashing."
 ---
 
 With the COP31 climate conference taking place this month, net zero is back on board agendas across Saudi Arabia: do we have a plan, and where do we start? A **net zero roadmap** is not a slogan or a target year in the annual report. It is a documented plan of work that starts from actual emissions data and ends with targets that can be measured and tracked.
 
-This guide sets out the practical steps to build one, and the mistakes that undermine its credibility.
+This guide sets out the steps to build one, and the mistakes that weaken it.
 
 ## Why does your company need a plan now?
 
@@ -103,4 +103,4 @@ A plan nobody owns does not get delivered. It needs:
 
 We start with your emissions inventory and base year, then build realistic targets and reduction pathways ranked by cost and impact, and set up the governance, indicators and disclosure, as part of our [net zero and decarbonisation advisory](/services/net-zero-advisory/).
 
-If your company wants a net zero roadmap that stands up to investor and customer questions, [request a consultation](/request/net-zero-advisory/). The quote is free, and we reply within one business day.
+If your company wants a net zero roadmap that can answer investor and customer questions, [request a consultation](/request/net-zero-advisory/). The quote is free, and we reply within one business day.

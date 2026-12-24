@@ -4,8 +4,8 @@ description: "Why VOC monitoring at fuel stations matters, how PID sensors work,
 category: technical-articles
 date: 2026-09-15
 author: selorin-editorial
-heroImage: /images/station.jpg
-heroAlt: "Fixed monitoring station installed outdoors for continuous air measurements"
+heroImage: /images/refinery.jpg
+heroAlt: "Process columns and pipework at an industrial plant at dusk"
 translationKey: fuel-station-voc-monitoring-explained
 relatedServices: [fuel-station-voc-monitoring, air-quality-monitoring]
 relatedIndustries: [oil-gas, energy, commercial-facilities, logistics-warehousing]
@@ -41,7 +41,7 @@ VOCs contribute to ground-level ozone formation, some are harmful to health with
 
 ## The regulatory context
 
-Fuel stations fall within the scope of environmental compliance monitoring carried out by the National Center for Environmental Compliance (NCEC) under the Environmental Law and its Implementing Regulations, and vapour emissions are an area of growing regulatory attention. Specific requirements for monitoring, vapour recovery and reporting depend on the station and its permit, and they may change. Station owners should review their permit conditions and confirm current requirements with NCEC before specifying a system, rather than relying on general guidance.
+Fuel stations fall within the scope of environmental compliance monitoring carried out by the National Center for Environmental Compliance (NCEC) under the Environmental Law and its Implementing Regulations, and vapour emissions are an area of growing regulatory attention. Specific requirements for monitoring, vapour recovery and reporting depend on the station and its permit, and they may change. Before specifying a system, station owners should review their permit conditions and confirm current requirements with NCEC. General guidance is not enough.
 
 ## How PID technology works
 
@@ -74,7 +74,7 @@ Alarm set points should be based on the monitoring objective, the station's risk
 
 ## Calibration with traceable gas
 
-Calibration establishes the link between sensor signal and concentration. For defensible data:
+Calibration establishes the link between sensor signal and concentration. For reliable data:
 
 - Use calibration gas with a certificate of analysis traceable to recognised standards
 - Calibrate zero and span according to the manufacturer's procedure

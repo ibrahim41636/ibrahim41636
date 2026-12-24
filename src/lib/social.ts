@@ -52,6 +52,8 @@ export interface FeedArticle {
   images?: Partial<Record<"launch" | "takeaway" | "faq" | "checklist", string>>;
   /** Short vertical video for TikTok / YouTube Shorts (absolute URL), when rendered. */
   video?: string;
+  /** Source of the article photo. The licences require it wherever the photo is shared. */
+  photoCredit?: string;
 }
 
 /** A campaign post from src/content/social/, as published in the feed (links and images absolute). */
@@ -126,9 +128,11 @@ const clip = (s: string, max: number) => {
 };
 
 /** Write the text of one post for one channel. Links are added by the caller (already UTM-tagged). */
-export function composeText(channel: Channel, a: FeedArticle, variant: Variant, link: string): string {
+export function composeText(channel: Channel, a: FeedArticle, variant: Variant, link: string, withPhoto = false): string {
   const t = CTA[a.lang];
-  const tags = hashtags(a.category, a.lang);
+  // The picture carries no text, so its source goes in the caption, above the hashtags.
+  const credit = withPhoto ? a.photoCredit ?? "" : "";
+  const tags = [credit, hashtags(a.category, a.lang)].filter(Boolean).join("\n");
   let lead: string;
   let cta = t.read;
   if (variant === "takeaway" && a.takeaways[0]) lead = `${a.takeaways[0]}\n\n${a.title}`;
@@ -149,7 +153,7 @@ export function composeText(channel: Channel, a: FeedArticle, variant: Variant, 
       return clip(`${lead}\n\n${t.bio} — ${link}\n\n${tags}`, 2200);
     case "google_business":
       // The link goes in the "Learn more" button; Google rejects posts with phone numbers in text.
-      return clip(lead, 1450);
+      return clip([lead, credit].filter(Boolean).join("\n\n"), 1450);
     case "tiktok":
       // Captions are not clickable either; people search TikTok, so keywords and hashtags matter.
       return clip(`${lead}\n\n${t.bio} — selorin.co\n\n${tags}`, 2100);
@@ -218,7 +222,7 @@ export function articleSeries(a: FeedArticle, channels: Channel[], now: Date, va
       out.push({
         sourceKey: `${a.lang}/${a.slug}:${key}:${channel}`,
         channel, lang: a.lang, variant, title: a.title,
-        text: composeText(channel, a, variant, link), link, image, ...(video ? { video } : {}),
+        text: composeText(channel, a, variant, link, image === a.image || image === a.images?.launch), link, image, ...(video ? { video } : {}),
         scheduledAt: toDbTime(at),
       });
     });

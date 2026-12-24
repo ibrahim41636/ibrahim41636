@@ -497,24 +497,6 @@
    "changed": true
   }
  },
- "air-monitoring-trailer": {
-  "src": "/images/air-monitoring-trailer.jpg",
-  "width": 1024,
-  "height": 681,
-  "alt": {
-   "en": "Air quality monitoring trailer of the Texas Commission on Environmental Quality",
-   "ar": "مقطورة رصد جودة الهواء التابعة للجنة تكساس لجودة البيئة"
-  },
-  "credit": {
-   "kind": "ccby",
-   "author": "Jeremy Buckingham",
-   "title": "Air quality monitoring Dish Texas",
-   "source": "https://www.flickr.com/photos/62459458@N08/7580687196",
-   "licence": "CC BY 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-   "changed": true
-  }
- },
  "water-samples": {
   "src": "/images/water-samples.jpg",
   "width": 733,
@@ -549,25 +531,6 @@
    "licence": "CC BY 2.0",
    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
    "changed": true
-  }
- },
- "home-coast": {
-  "src": "/images/home-coast.jpg",
-  "width": 1600,
-  "height": 900,
-  "alt": {
-   "en": "Satellite view of the Red Sea coast and reefs near Al Wajh",
-   "ar": "صورة فضائية لساحل البحر الأحمر وشعابه المرجانية قرب الوجه"
-  },
-  "credit": {
-   "kind": "sentinel",
-   "year": 2025,
-   "date": "2025-03-12",
-   "scene": "S2B_37RBJ_20250312_0_L2A",
-   "dateText": {
-    "en": "12 March 2025",
-    "ar": "12 مارس 2025"
-   }
   }
  }
 }

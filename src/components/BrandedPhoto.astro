@@ -2,7 +2,6 @@
 // Photo with a credit line. The Selorin badge appears only on Selorin's own images.
 import Picture from "@/components/Picture.astro";
 import Logo from "@/components/Logo.astro";
-import PhotoCredit from "@/components/PhotoCredit.astro";
 import type { Img } from "@/data/imagery";
 import type { Lang } from "@/i18n/ui";
 interface Props { img: Img; lang: Lang; sizes?: string }
@@ -11,5 +10,4 @@ const { img, lang, sizes = "(max-width: 960px) 100vw, 560px" } = Astro.props;
 <figure class="branded-photo">
   <Picture src={img.src} alt={img.alt[lang]} width={img.width} height={img.height} loading="lazy" sizes={sizes} />
   {img.own && <span class="photo-badge" aria-hidden="true"><Logo variant="wordmark" /></span>}
-  <PhotoCredit img={img} lang={lang} />
 </figure>

@@ -13,7 +13,7 @@ import { getInsights, insightSlug, readingTime, type Insight } from "@/lib/conte
 import { SERVICE_ICON, INDUSTRY_ICON } from "@/lib/icons";
 import { articleSchema, faqSchema } from "@/lib/schema";
 import { socialAsset } from "@/lib/social-assets";
-import { creditText, photoBySrc } from "@/data/imagery";
+import { photoBySrc } from "@/data/imagery";
 interface Props { lang: Lang; post: Insight }
 const { lang, post } = Astro.props;
 const d = post.data;
@@ -44,9 +44,6 @@ const ogImage = socialAsset(`/social/og/${lang}/${slug}.jpg`) ?? d.heroImage;
   <div class="container" style="margin-top:-1px">
     <figure class="article-photo">
       <Picture src={d.heroImage} alt={d.heroAlt} width={photo?.width ?? 1600} height={photo?.height ?? 900} loading="eager" />
-      {photo?.credit && (
-        <figcaption>{d.heroAlt}{photo.credit.kind === "sentinel" && `${lang === "ar" ? "، " : ", "}${photo.credit.dateText[lang]}`}. {creditText(photo.credit, lang)}</figcaption>
-      )}
     </figure>
   </div>
   <article class="section">

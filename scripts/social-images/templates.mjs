@@ -74,7 +74,6 @@ body{font-family:Inter,Plex,sans-serif;color:${C.ink};-webkit-font-smoothing:ant
 .brand{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .brand small{display:block;font-size:19px;font-weight:500;opacity:.8}
 .url{font-family:Inter,sans-serif;font-size:24px;font-weight:600;letter-spacing:.3px}
-.credit{position:absolute;z-index:3;font-size:17px;line-height:1.4;color:#fff;background:rgba(10,14,12,.6);padding:4px 10px;border-radius:6px}
 .chip{display:inline-block;padding:10px 22px;border-radius:999px;font-size:24px;font-weight:600;line-height:1.2}
 [data-fit]{overflow:hidden}
 .num{font-family:Inter,sans-serif;font-variant-numeric:tabular-nums}
@@ -94,12 +93,11 @@ const brandbar = (lang, fg, accent) => `<div class="brandbar" style="color:${fg}
   <div class="url" style="color:${accent}">selorin.co</div></div>`;
 
 /** Article launch post: hero photo, category, title. */
-export function cover(lang, { title, category, photo, credit }) {
+export function cover(lang, { title, category, photo }) {
   return page(lang, 1080, 1350, `
   <div style="position:absolute;inset:0 0 auto 0;height:820px;background:url('${photo}') center/cover"></div>
   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,42,30,.05) 0%,rgba(5,42,30,.25) 35%,${C.deep} 62%)"></div>
   ${contours(C.mint, 0.10, 3)}
-  ${credit ? `<span class="credit" style="top:24px;inset-inline-end:24px">${esc(credit)}</span>` : ""}
   <div style="position:absolute;inset-inline:64px;top:64px;z-index:2">${MARK(C.mint, 84)}</div>
   <div style="position:absolute;inset-inline:64px;top:520px;bottom:200px;display:flex;flex-direction:column;justify-content:flex-end;gap:30px;z-index:2">
     <span class="chip" style="align-self:flex-start;background:${C.mint};color:${C.deep}">${esc(category)}</span>
@@ -219,14 +217,13 @@ export function tip(lang, { title, text }) {
 }
 
 /** Link preview / Open Graph image (1200×630). */
-export function og(lang, { title, category, photo, credit }) {
+export function og(lang, { title, category, photo }) {
   const ar = lang === "ar";
   return page(lang, 1200, 630, `
   <div style="position:absolute;inset:0;background:${C.deep}"></div>
   <div style="position:absolute;top:0;bottom:0;${ar ? "left" : "right"}:0;width:470px;background:url('${photo}') center/cover"></div>
   <div style="position:absolute;top:0;bottom:0;${ar ? "left" : "right"}:0;width:470px;background:linear-gradient(${ar ? "270deg" : "90deg"},${C.deep} 0%,rgba(5,42,30,0) 45%)"></div>
   ${contours(C.mint, 0.08, 3, 1200, 630)}
-  ${credit ? `<span class="credit" style="bottom:12px;${ar ? "left" : "right"}:12px;font-size:13px;max-width:446px">${esc(credit)}</span>` : ""}
   <div style="position:absolute;top:56px;bottom:56px;${ar ? "right" : "left"}:60px;width:650px;display:flex;flex-direction:column;gap:22px;z-index:2">
     <span class="chip" style="align-self:flex-start;background:${C.mint};color:${C.deep};font-size:20px;padding:8px 18px">${esc(category)}</span>
     <h1 data-fit="28" style="flex:1;color:#fff;font-size:52px;line-height:1.3;font-weight:700">${esc(title)}</h1>

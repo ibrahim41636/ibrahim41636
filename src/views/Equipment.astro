@@ -78,7 +78,7 @@ const cta = leaseOut ? L("Request a rental quote", "اطلب عرض تأجير")
           <div class="prose">{d.overview.map((p) => <p>{p}</p>)}</div>
           {gallery.length > 0 && (
             <div class="equip-gallery mt-6">
-              {gallery.map((g) => <figure><Picture src={g.src} alt={g.alt[lang]} width={g.width} height={g.height} sizes="(max-width: 900px) 100vw, 420px" /><figcaption>{g.alt[lang]}</figcaption></figure>)}
+              {gallery.map((g) => <figure><Picture src={g.src} alt={g.alt[lang]} width={g.width} height={g.height} sizes="(max-width: 900px) 100vw, 420px" /></figure>)}
             </div>
           )}
         </section>

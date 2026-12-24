@@ -1,8 +1,0 @@
----
-// Credit line shown with a photograph. Full details are on the photo credits page.
-import { creditText, type Img } from "@/data/imagery";
-import type { Lang } from "@/i18n/ui";
-interface Props { img: Img; lang: Lang }
-const { img, lang } = Astro.props;
----
-{img.credit && <span class="photo-credit">{creditText(img.credit, lang)}</span>}

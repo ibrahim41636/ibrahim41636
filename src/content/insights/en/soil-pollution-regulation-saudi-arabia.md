@@ -5,8 +5,8 @@ description: "A practical guide to Saudi Arabia's soil pollution regulation: soi
 category: regulatory-updates
 date: 2026-12-20
 author: selorin-editorial
-heroImage: /images/open-pit-mine.jpg
-heroAlt: "Excavators and haul trucks working in an open excavation site"
+heroImage: /images/soil-samples.jpg
+heroAlt: "Jars of certified soil reference samples for metals testing"
 translationKey: soil-pollution-regulation-saudi-arabia
 relatedServices: [contaminated-site-assessment, environmental-remediation, environmental-due-diligence, environmental-audits, environmental-records]
 relatedIndustries: [oil-gas, industrial-manufacturing, logistics-warehousing, real-estate, waste-recycling]

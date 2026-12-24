@@ -5,8 +5,8 @@ description: "ما يجب أن تخطط له مشاريع الطاقة الشم�
 category: sustainability
 date: 2026-10-06
 author: selorin-editorial
-heroImage: /images/offshore-wind.jpg
-heroAlt: "توربينات رياح بحرية فوق مياه فيروزية"
+heroImage: /images/sat-sudair-solar.jpg
+heroAlt: "صورة فضائية لمحطة طاقة شمسية في سدير بمنطقة الرياض"
 translationKey: environmental-studies-solar-wind-projects
 relatedServices: [environmental-impact-assessment, environmental-permitting, environmental-management-plans, dust-monitoring, sustainability-advisory]
 relatedIndustries: [energy, infrastructure]

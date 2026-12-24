@@ -5,8 +5,8 @@ description: "EV charger requirements for Saudi compounds and buildings: electri
 category: industry-guides
 date: 2026-10-18
 author: selorin-editorial
-heroImage: /images/offshore-wind.jpg
-heroAlt: "Offshore wind turbines over turquoise sea"
+heroImage: /images/ev-charging.jpg
+heroAlt: "Electric car plugged into a charging cable"
 translationKey: ev-chargers-compounds-buildings-saudi-arabia
 relatedServices: [ev-charging-stations, solar-energy-systems, battery-energy-storage, renewable-energy-feasibility]
 relatedIndustries: [real-estate, hospitality, commercial-facilities]

@@ -4,8 +4,8 @@ description: "دليل قياس الضوضاء في مواقع الإنشاء و
 category: technical-articles
 date: 2026-11-22
 author: selorin-editorial
-heroImage: /images/open-pit-mine.jpg
-heroAlt: "حفارات وشاحنات تعمل في موقع حفر مكشوف"
+heroImage: /images/demolition.jpg
+heroAlt: "مبنى مهدوم جزئياً وركام من مخلفات الهدم"
 translationKey: noise-measurement-construction-sites-facilities
 relatedServices: [noise-monitoring, environmental-management-plans, environmental-impact-assessment, environmental-monitoring]
 relatedIndustries: [construction, industrial-manufacturing, infrastructure, energy]

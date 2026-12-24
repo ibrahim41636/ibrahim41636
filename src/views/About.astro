@@ -34,7 +34,7 @@ const how = ar
   : [["You describe the project", "Your site, your activity and what you have been asked for."], ["We work out what applies", "An environmental specialist checks which requirements apply to your activity and location before we propose anything."], ["You get a proposal", "A written scope, named deliverables and a schedule."], ["We do the work", "You have one point of contact, and we record how measurements are taken and instruments calibrated."], ["We hand over and follow up", "You receive the documents and we help you answer the authority's comments. We report results as they are, including the unwelcome ones."]];
 ---
 <Base lang={lang} path="/about/" title={c.title} description={c.desc} breadcrumbs={crumbs} schema={[{ "@type": "AboutPage", mainEntity: { "@id": "https://selorin.co/#organization" } }, ...TEAM.map((m) => ({ "@type": "Person", "@id": `https://selorin.co/about/#${m.id}`, name: m.name[lang], jobTitle: m.focus[lang], description: m.bio[lang], worksFor: { "@id": "https://selorin.co/#organization" } }))]} analytics={{ page_type: "about" }}>
-  <PageHero lang={lang} crumbs={crumbs} title={c.h1} lead={c.lead} image="/images/hero-fields.jpg" />
+  <PageHero lang={lang} crumbs={crumbs} title={c.h1} lead={c.lead} image="/images/sat-wadi-hanifah.jpg" />
   <section class="section" id="who"><div class="container-narrow prose">
     {c.who.map((p) => <p>{p}</p>)}
     <p><a href={href(lang, "/services/")}>{ar ? "اطّلع على خدماتنا" : "See what we do"}</a></p>

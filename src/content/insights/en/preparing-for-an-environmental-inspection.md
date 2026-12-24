@@ -5,8 +5,8 @@ description: "How to prepare a facility for an environmental inspection in Saudi
 category: environmental-compliance
 date: 2026-09-22
 author: selorin-editorial
-heroImage: /images/refinery.jpg
-heroAlt: "Process columns and pipework at an industrial plant at dusk"
+heroImage: /images/refinery-columns.jpg
+heroAlt: "Refinery columns at dusk"
 translationKey: preparing-for-an-environmental-inspection
 relatedServices: [environmental-compliance, environmental-records, environmental-audits]
 relatedIndustries: [industrial-manufacturing, oil-gas, energy, food-beverage, healthcare, logistics-warehousing]

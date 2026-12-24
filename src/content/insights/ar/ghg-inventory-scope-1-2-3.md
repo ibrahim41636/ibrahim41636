@@ -5,8 +5,8 @@ description: "دليل عملي لإعداد أول حصر مؤسسي للانب
 category: esg
 date: 2026-09-01
 author: selorin-editorial
-heroImage: /images/sky.jpg
-heroAlt: "سماء مفتوحة فوق الأفق، في إشارة إلى الغلاف الجوي المتأثر بانبعاثات غازات الاحتباس الحراري"
+heroImage: /images/mill-stacks.jpg
+heroAlt: "منشأة صناعية يتصاعد البخار والانبعاثات من مداخنها"
 translationKey: ghg-inventory-scope-1-2-3
 relatedServices: [ghg-carbon-accounting, esg-advisory, net-zero-advisory]
 relatedIndustries: [industrial-manufacturing, energy, oil-gas, real-estate, logistics-warehousing, food-beverage]

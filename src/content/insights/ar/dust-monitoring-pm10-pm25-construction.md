@@ -4,8 +4,8 @@ description: "كيف تصمم برنامج رصد الغبار في مواقع �
 category: technical-articles
 date: 2026-09-29
 author: selorin-editorial
-heroImage: /images/open-pit-mine.jpg
-heroAlt: "حفارات وشاحنات تعمل في موقع حفر مكشوف"
+heroImage: /images/quarry.jpg
+heroAlt: "حفّارة تحمّل الصخور في شاحنات داخل محجر"
 translationKey: dust-monitoring-pm10-pm25-construction
 relatedServices: [dust-monitoring, air-quality-monitoring, environmental-management-plans]
 relatedIndustries: [construction, infrastructure, real-estate, mining-quarrying]

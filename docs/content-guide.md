@@ -104,7 +104,7 @@ description: "… (≤ 160 chars)"
 category: industry-guides
 date: 2026-10-05
 author: selorin-editorial
-heroImage: /images/fields.jpg
+heroImage: /images/sat-jubail.jpg
 heroAlt: "…"
 translationKey: environmental-permit-guide   # same in EN and AR versions
 relatedServices: [environmental-permitting, environmental-compliance]
@@ -120,9 +120,11 @@ faqs:
 ```
 Body: Markdown, 900–1300 words, H2/H3 structure, starts with a 2–3 sentence answer-first summary, includes a short checklist or table where useful. No H1 in body (the title is the H1). The Arabic version uses the same slug filename and translationKey and is written natively.
 
-Available hero images: /images/hero-fields.jpg, /images/water.jpg, /images/sky.jpg, /images/river.jpg, /images/refinery.jpg, /images/power-plant.jpg, /images/open-pit-mine.jpg, /images/offshore-wind.jpg
+Available hero images: /images/sat-jubail.jpg, /images/sat-yanbu.jpg, /images/sat-raskhair.jpg, /images/sat-shuaibah.jpg, /images/sat-wajh-coast.jpg, /images/sat-sirhan-farms.jpg, /images/sat-sudair-solar.jpg, /images/sat-ahsa-oasis.jpg, /images/sat-wadi-hanifah.jpg, /images/sat-riyadh.jpg, /images/sat-jeddah.jpg, /images/sat-jeddah-port.jpg, /images/power-station-stacks.jpg, /images/mill-stacks.jpg, /images/refinery-columns.jpg, /images/solar-rows.jpg, /images/solar-panels.jpg, /images/solar-farm.jpg, /images/rooftop-solar.jpg, /images/quarry.jpg, /images/ev-charging.jpg, /images/demolition.jpg, /images/waste-pile.jpg, /images/fuel-pumps.jpg, /images/recycling-bin.jpg, /images/ac-condenser.jpg, /images/weather-station.jpg, /images/air-monitoring-trailer.jpg, /images/water-samples.jpg, /images/soil-samples.jpg
 
-Images: use photographs only, each with a recorded licence that allows commercial use. No AI-generated pictures. Never show people, offices, vehicles or equipment as Selorin's own unless the photo really shows them.
+Images: use photographs only, each with a recorded licence that allows commercial use. No AI-generated pictures. Never show people, offices, vehicles or equipment as Selorin's own unless the photo really shows them. Every photograph is listed with its credit in `src/data/photos.json`, which feeds the captions, the social images and the page at `/photo-credits/`. Add a photo there before using it. Files named `sat-…` are Sentinel-2 satellite views of Saudi places; the others are CC BY 2.0.
+
+Logo: use only the company's own artwork (`src/data/logo.json`, `public/icons/`), taken from the company profile. Never redraw the symbol or set the name in a font.
 
 ### Legal page — `src/content/legal/{en|ar}/{privacy|terms|cookies}.md`
 Front matter: `title`, `description`, `updated: 2026-10-05`, `translationKey`. Body in Markdown. Use `[CONTENT REQUIRED: …]` for legal entity name, CR number, registered address, governing details, and DPO contact. Reference the Saudi Personal Data Protection Law (PDPL) generically. Must be marked as a draft pending legal review at the top.

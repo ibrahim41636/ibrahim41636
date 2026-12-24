@@ -5,8 +5,8 @@ description: "CBAM for Saudi exporters: the installation emissions data EU impor
 category: regulatory-updates
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/refinery.jpg
-heroAlt: "Process columns, pipework and lit access platforms of an industrial plant against a cloudy dusk sky"
+heroImage: /images/sat-raskhair.jpg
+heroAlt: "Satellite view of the industrial port at Ras Al-Khair"
 translationKey: eu-cbam-saudi-exporters
 relatedServices: [ghg-carbon-accounting, life-cycle-assessment, net-zero-advisory, esg-advisory]
 relatedIndustries: [industrial-manufacturing, mining-quarrying, energy]

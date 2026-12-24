@@ -5,8 +5,8 @@ description: "دليل عملي للمنشآت عن لائحة المواد ال
 category: regulatory-updates
 date: 2026-12-06
 author: selorin-editorial
-heroImage: /images/power-plant.jpg
-heroAlt: "مداخن منشأة صناعية وسلالمها تحت سماء صافية"
+heroImage: /images/ac-condenser.jpg
+heroAlt: "وحدة تكييف خارجية بجوار منزل"
 translationKey: ozone-depleting-substances-refrigerants-saudi-arabia
 relatedServices: [environmental-compliance, environmental-audits, ghg-carbon-accounting, environmental-records, environmental-permitting]
 relatedIndustries: [hospitality, commercial-facilities, healthcare, food-beverage, logistics-warehousing]

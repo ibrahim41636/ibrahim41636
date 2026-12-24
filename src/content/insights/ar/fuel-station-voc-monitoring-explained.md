@@ -4,8 +4,8 @@ description: "لماذا يكتسب رصد المركبات العضوية ال�
 category: technical-articles
 date: 2026-09-15
 author: selorin-editorial
-heroImage: /images/refinery.jpg
-heroAlt: "أبراج معالجة وأنابيب في منشأة صناعية وقت الغروب"
+heroImage: /images/fuel-pumps.jpg
+heroAlt: "مضخات وقود في محطة خدمة"
 translationKey: fuel-station-voc-monitoring-explained
 relatedServices: [fuel-station-voc-monitoring, air-quality-monitoring]
 relatedIndustries: [oil-gas, energy, commercial-facilities, logistics-warehousing]

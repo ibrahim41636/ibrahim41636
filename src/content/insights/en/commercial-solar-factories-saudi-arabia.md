@@ -5,8 +5,8 @@ description: "How to assess solar for factories in Saudi Arabia, warehouses and 
 category: industry-guides
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/sky.jpg
-heroAlt: "The sun in a clear blue sky"
+heroImage: /images/solar-rows.jpg
+heroAlt: "Long rows of solar panels under a cloudy sky"
 translationKey: commercial-solar-factories-saudi-arabia
 relatedServices: [solar-energy-systems, renewable-energy-feasibility, battery-energy-storage, renewable-operations-maintenance]
 relatedIndustries: [industrial-manufacturing, logistics-warehousing, commercial-facilities]

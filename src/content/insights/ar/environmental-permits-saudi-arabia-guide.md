@@ -4,8 +4,8 @@ description: "ما التصريح البيئي، وما الأنشطة التي 
 category: industry-guides
 date: 2026-10-05
 author: selorin-editorial
-heroImage: /images/hero-fields.jpg
-heroAlt: "منظر جوي لحقول زراعية"
+heroImage: /images/sat-jubail.jpg
+heroAlt: "صورة فضائية لمدينة الجبيل الصناعية على الخليج العربي"
 translationKey: environmental-permits-saudi-arabia-guide
 relatedServices: [environmental-permitting, environmental-compliance, environmental-impact-assessment]
 relatedIndustries: [industrial-manufacturing, construction, energy, oil-gas, waste-recycling]

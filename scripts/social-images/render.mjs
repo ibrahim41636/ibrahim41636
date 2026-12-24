@@ -33,6 +33,16 @@ const localPhoto = (url) => {
   return existsSync(path) ? pathToFileURL(path).href : pathToFileURL(resolve("public/images/og-default.jpg")).href;
 };
 
+/** Credit line for a licensed photo, as recorded in src/data/photos.json. */
+const PHOTOS = Object.values(JSON.parse(readFileSync(resolve("src/data/photos.json"), "utf8")));
+const creditFor = (url, lang) => {
+  const src = new URL(url, "https://selorin.co").pathname;
+  const c = PHOTOS.find((p) => p.src === src)?.credit;
+  if (!c) return "";
+  if (c.kind === "sentinel") return lang === "ar" ? `يحتوي على بيانات Copernicus Sentinel المعدّلة ${c.year}` : `Contains modified Copernicus Sentinel data ${c.year}`;
+  return lang === "ar" ? `الصورة: ${c.author}، ${c.licence}` : `Photo: ${c.author}, ${c.licence}`;
+};
+
 const jobs = [];
 const add = (out, template, lang, data, size) => {
   if (!force && existsSync(out)) return;
@@ -47,11 +57,12 @@ for (const a of articles) {
   const dir = `public/social/${a.lang}/${a.slug}`;
   const category = CATEGORY[a.category]?.[a.lang] ?? a.category;
   const photo = localPhoto(a.image);
-  add(`${dir}/launch.jpg`, "cover", a.lang, { title: a.title, category, photo });
+  const credit = creditFor(a.image, a.lang);
+  add(`${dir}/launch.jpg`, "cover", a.lang, { title: a.title, category, photo, credit });
   if (a.takeaways[0]) add(`${dir}/takeaway.jpg`, "takeaway", a.lang, { text: a.takeaways[0], title: a.title });
   if (a.faqs[0]) add(`${dir}/faq.jpg`, "faq", a.lang, { q: a.faqs[0].q, a: a.faqs[0].a });
   if (a.takeaways.length >= 3) add(`${dir}/checklist.jpg`, "checklist", a.lang, { title: a.title, items: a.takeaways, kicker: a.lang === "ar" ? "أهم النقاط" : "Key points" });
-  add(`public/social/og/${a.lang}/${a.slug}.jpg`, "og", a.lang, { title: a.title, category, photo }, { width: 1200, height: 630 });
+  add(`public/social/og/${a.lang}/${a.slug}.jpg`, "og", a.lang, { title: a.title, category, photo, credit }, { width: 1200, height: 630 });
 }
 
 const campaignDir = "src/content/social";

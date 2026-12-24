@@ -5,8 +5,8 @@ description: "A practical guide to Saudi Arabia's regulation on ozone-depleting 
 category: regulatory-updates
 date: 2026-12-06
 author: selorin-editorial
-heroImage: /images/power-plant.jpg
-heroAlt: "Exhaust stacks and access stairways at an industrial plant"
+heroImage: /images/ac-condenser.jpg
+heroAlt: "Outdoor air conditioning unit beside a house"
 translationKey: ozone-depleting-substances-refrigerants-saudi-arabia
 relatedServices: [environmental-compliance, environmental-audits, ghg-carbon-accounting, environmental-records, environmental-permitting]
 relatedIndustries: [hospitality, commercial-facilities, healthcare, food-beverage, logistics-warehousing]

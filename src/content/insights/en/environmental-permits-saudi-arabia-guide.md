@@ -5,8 +5,8 @@ description: "What environmental permits are, which activities need them, how co
 category: industry-guides
 date: 2026-10-05
 author: selorin-editorial
-heroImage: /images/hero-fields.jpg
-heroAlt: "Aerial view of farm fields"
+heroImage: /images/sat-jubail.jpg
+heroAlt: "Satellite view of Jubail Industrial City on the Arabian Gulf"
 translationKey: environmental-permits-saudi-arabia-guide
 relatedServices: [environmental-permitting, environmental-compliance, environmental-impact-assessment]
 relatedIndustries: [industrial-manufacturing, construction, energy, oil-gas, waste-recycling]

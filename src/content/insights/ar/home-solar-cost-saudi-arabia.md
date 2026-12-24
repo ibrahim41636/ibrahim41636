@@ -5,8 +5,8 @@ description: "العوامل التي تحدد تكلفة تركيب الطاق�
 category: industry-guides
 date: 2026-10-11
 author: selorin-editorial
-heroImage: /images/sky.jpg
-heroAlt: "الشمس في سماء زرقاء صافية"
+heroImage: /images/rooftop-solar.jpg
+heroAlt: "ألواح شمسية على سطح منزل"
 translationKey: home-solar-cost-saudi-arabia
 relatedServices: [solar-energy-systems, battery-energy-storage, renewable-energy-feasibility, renewable-operations-maintenance]
 relatedIndustries: [real-estate, energy]

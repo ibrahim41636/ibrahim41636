@@ -5,8 +5,8 @@ description: "آلية تعديل حدود الكربون الأوروبية CBA
 category: regulatory-updates
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/refinery.jpg
-heroAlt: "أبراج معالجة وشبكة أنابيب ومنصات مضاءة في منشأة صناعية تحت سماء غائمة عند الغروب"
+heroImage: /images/sat-raskhair.jpg
+heroAlt: "صورة فضائية للميناء الصناعي في رأس الخير"
 translationKey: eu-cbam-saudi-exporters
 relatedServices: [ghg-carbon-accounting, life-cycle-assessment, net-zero-advisory, esg-advisory]
 relatedIndustries: [industrial-manufacturing, mining-quarrying, energy]

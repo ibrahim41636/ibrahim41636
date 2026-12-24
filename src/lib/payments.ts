@@ -135,7 +135,7 @@ export function mailHtml(lang: Lang, paragraphs: string[], cta: { label: string;
   const body = paragraphs.map((p) => `<p style="margin:0 0 14px;font:15px/1.7 Arial,sans-serif;color:#121614">${esc(p).replace(/\n/g, "<br>")}</p>`).join("");
   return `<!doctype html><html lang="${lang}" dir="${dir}"><body style="margin:0;background:#f7f6f2;padding:24px">
   <table role="presentation" width="100%" style="max-width:560px;margin:0 auto;background:#fff;border:1px solid #e3e0d8;border-radius:12px" dir="${dir}"><tr><td style="padding:28px">
-  <p style="margin:0 0 18px;font:600 20px Arial,sans-serif;color:#0b3b2a">Selorin</p>${body}
+  <p style="margin:0 0 18px"><img src="https://selorin.co/icons/email-logo.png" width="166" height="40" alt="Selorin" style="display:block;border:0;font:600 20px Arial,sans-serif;color:#0b3b2a"></p>${body}
   <p style="margin:22px 0"><a href="${esc(cta.url)}" style="display:inline-block;background:#0b3b2a;color:#fff;text-decoration:none;font:600 15px Arial,sans-serif;padding:13px 22px;border-radius:8px">${esc(cta.label)}</a></p>
   <p style="margin:0;font:12px/1.6 Arial,sans-serif;color:#5d625f">${esc(lang === "ar" ? SIGN_AR : SIGN_EN).replace(/\n/g, "<br>")}</p>
   </td></tr></table></body></html>`;

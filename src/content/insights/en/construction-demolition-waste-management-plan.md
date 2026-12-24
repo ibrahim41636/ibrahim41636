@@ -5,8 +5,8 @@ description: "How to prepare a construction and demolition waste management plan
 category: environmental-compliance
 date: 2026-10-20
 author: selorin-editorial
-heroImage: /images/open-pit-mine.jpg
-heroAlt: "Excavators and haul trucks working on an open excavation site"
+heroImage: /images/waste-pile.jpg
+heroAlt: "Pile of discarded timber and building materials at a landfill"
 translationKey: construction-demolition-waste-management-plan
 relatedServices: [waste-management, circular-economy, environmental-management-plans, environmental-compliance]
 relatedIndustries: [construction, real-estate, infrastructure]

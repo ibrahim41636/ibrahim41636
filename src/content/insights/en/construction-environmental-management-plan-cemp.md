@@ -5,8 +5,8 @@ description: "A practical guide to the construction environmental management pla
 category: environmental-compliance
 date: 2026-11-15
 author: selorin-editorial
-heroImage: /images/river.jpg
-heroAlt: "A river winding through farmland"
+heroImage: /images/sat-wadi-hanifah.jpg
+heroAlt: "Satellite view of Wadi Hanifah in western Riyadh"
 translationKey: construction-environmental-management-plan-cemp
 relatedServices: [environmental-management-plans, dust-monitoring, noise-monitoring, environmental-audits]
 relatedIndustries: [construction, real-estate, infrastructure]

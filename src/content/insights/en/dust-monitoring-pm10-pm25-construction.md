@@ -5,8 +5,8 @@ description: "How to design dust monitoring for construction: PM1, PM2.5, PM10 a
 category: technical-articles
 date: 2026-09-29
 author: selorin-editorial
-heroImage: /images/open-pit-mine.jpg
-heroAlt: "Excavators and haul trucks working on an open excavation site"
+heroImage: /images/quarry.jpg
+heroAlt: "Excavator loading rock into trucks at a quarry"
 translationKey: dust-monitoring-pm10-pm25-construction
 relatedServices: [dust-monitoring, air-quality-monitoring, environmental-management-plans]
 relatedIndustries: [construction, infrastructure, real-estate, mining-quarrying]

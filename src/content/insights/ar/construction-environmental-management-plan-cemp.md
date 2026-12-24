@@ -5,8 +5,8 @@ description: "دليل خطة الإدارة البيئية للإنشاء (CEMP
 category: environmental-compliance
 date: 2026-11-15
 author: selorin-editorial
-heroImage: /images/river.jpg
-heroAlt: "نهر يتعرج بين الأراضي الزراعية"
+heroImage: /images/sat-wadi-hanifah.jpg
+heroAlt: "صورة فضائية لوادي حنيفة غرب الرياض"
 translationKey: construction-environmental-management-plan-cemp
 relatedServices: [environmental-management-plans, dust-monitoring, noise-monitoring, environmental-audits]
 relatedIndustries: [construction, real-estate, infrastructure]

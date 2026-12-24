@@ -5,8 +5,8 @@ description: "NCEC regulations explained: the executive regulations of Saudi Ara
 category: regulatory-updates
 date: 2026-10-28
 author: selorin-editorial
-heroImage: /images/hero-fields.jpg
-heroAlt: "Aerial view of farm fields"
+heroImage: /images/sat-jeddah.jpg
+heroAlt: "Satellite view of Jeddah and its lagoons on the Red Sea"
 translationKey: ncec-environmental-regulations-guide
 relatedServices: [environmental-permitting, environmental-compliance, environmental-audits, air-quality-monitoring, noise-monitoring, water-quality-monitoring]
 relatedIndustries: [industrial-manufacturing, construction, oil-gas, energy]

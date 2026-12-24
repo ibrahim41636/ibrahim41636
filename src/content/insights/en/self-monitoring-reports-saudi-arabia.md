@@ -5,8 +5,8 @@ description: "Self-monitoring report requirements for Saudi facilities: what to 
 category: environmental-compliance
 date: 2026-10-25
 author: selorin-editorial
-heroImage: /images/power-plant.jpg
-heroAlt: "Exhaust stacks and access stairways at an industrial plant"
+heroImage: /images/weather-station.jpg
+heroAlt: "Automated weather station with solar panel and wind sensors"
 translationKey: self-monitoring-reports-saudi-arabia
 relatedServices: [environmental-monitoring, air-quality-monitoring, water-quality-monitoring, environmental-compliance]
 relatedIndustries: [industrial-manufacturing, oil-gas, waste-recycling]

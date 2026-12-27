@@ -92,7 +92,7 @@ One point is often missed: the regulation treats **installing or operating ambie
 
 The [Executive Regulation for Environmental Service Providers](https://istitlaa.ncc.gov.sa/ar/civil/mewa/executiveregulationsforenvironmentalserviceprovide/Pages/default.aspx) requires every service provider to hold a licence before offering a service. The services covered include monitoring environmental media and pollution sources, and managing, installing, maintaining and operating environmental monitoring networks.
 
-**What to do:** ask every party that tests your stacks or monitors your air for its licence for that specific activity, and make sure the reports you submit to NCEC come from a licensed provider.
+**What to do:** ask every party that tests your stacks or monitors your air for its licence for that specific activity, and make sure the reports you submit to NCEC come from a licensed provider. How to read and check a provider's certificate is explained in our [guide to the environmental service providers regulation](/insights/environmental-service-providers-regulation-saudi-arabia/).
 
 ## What are the common air quality compliance gaps?
 

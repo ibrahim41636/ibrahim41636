@@ -75,6 +75,7 @@ Search volumes are Google Keyword Planner averages for Saudi Arabia (via Ryze AI
 | المركز الوطني للرقابة على الالتزام البيئي (12,100/month) / لوائح المركز / اللوائح التنفيذية لنظام البيئة | NCEC regulations (30/month) | `/ar/insights/ncec-environmental-regulations-guide/` | largest query in the market; much of it is navigational or job-seeking, so the guide answers «ماذا تتطلب كل لائحة»; Ads exclude وظائف/توظيف |
 | اللائحة التنفيذية لجودة الهواء / اختبار المداخن السنوي | Saudi air quality regulation, stationary source emissions | `/ar/insights/air-quality-regulation-stationary-sources-saudi-arabia/` | first regulation deep-dive; links back to the NCEC guide and on to stack emission testing, which keeps «قياس انبعاثات المداخن» |
 | المواد المستنفدة لطبقة الأوزون / غازات التبريد / الفريون R-22 | ozone-depleting substances regulation Saudi Arabia, refrigerant rules | `/ar/insights/ozone-depleting-substances-refrigerants-saudi-arabia/` | regulation deep-dive; supports environmental compliance and audits, and ties refrigerant leaks to Scope 1 in GHG accounting |
+| لائحة مقدمي الخدمات البيئية / مقدم خدمات بيئية مرخص / ترخيص مقدمي الخدمات البيئية | Saudi environmental service providers regulation, licensed environmental consultant | `/ar/insights/environmental-service-providers-regulation-saudi-arabia/` | regulation deep-dive written for the buyer: how a facility checks a provider's licence and certificate; supports environmental compliance and audits, and links providers to `/ar/suppliers/` |
 
 ## Waste & sustainability
 
@@ -109,7 +110,7 @@ Search volumes are Google Keyword Planner averages for Saudi Arabia (via Ryze AI
 10. ~~خطة الإدارة البيئية للإنشاء (CEMP): ماذا تتضمن ومتى تُطلب~~ ✅ 2026-11-15
 11. ~~قياس الضوضاء في مواقع الإنشاء والمنشآت: الطرق والتقارير~~ ✅ 2026-11-22
 
-12. Regulation deep-dives, one per executive regulation, each linking back to the NCEC guide (`ncec-environmental-regulations-guide`): ~~air quality (stationary sources and monitoring licences)~~ ✅ 2026-11-29, noise (waiting for a readable official text), ~~aquatic media~~ ✅ 2026-12-13, ~~soil~~ ✅ 2026-12-20, ~~ozone-depleting substances~~ ✅ 2026-12-06, environmental service providers.
+12. Regulation deep-dives, one per executive regulation, each linking back to the NCEC guide (`ncec-environmental-regulations-guide`): ~~air quality (stationary sources and monitoring licences)~~ ✅ 2026-11-29, noise (waiting for a readable official text), ~~aquatic media~~ ✅ 2026-12-13, ~~soil~~ ✅ 2026-12-20, ~~ozone-depleting substances~~ ✅ 2026-12-06, ~~environmental service providers~~ ✅ 2026-12-27.
 
 The order follows the latest monthly brief (`docs/marketing/monthly-brief.md`); when a new brief changes the
 month's focus, re-order this list to match it.
@@ -243,6 +244,25 @@ month's focus, re-order this list to match it.
   assessment request form. Linked from the NCEC guide's soil section and the CEMP guide's soil bullet (AR and EN).
   Audit: AR title 56 chars (seoTitle 48), EN title 61 (seoTitle 50); descriptions 149/165 chars with the primary keyword.
   Next: backlog item 12 continues with environmental service providers, or noise once its text can be read.
+- 2026-12-27 (weekly run): published the fifth backlog item 12 deep-dive as
+  `insights/{ar,en}/environmental-service-providers-regulation-saudi-arabia` targeting «لائحة مقدمي الخدمات البيئية» /
+  "Saudi environmental service providers regulation", with «مقدم خدمات بيئية مرخص» and «ترخيص مقدمي الخدمات البيئية» as
+  secondary terms. Written for the facility that hires providers: the licence requirement for classified services
+  (studies and consultancy, monitoring networks, laboratory analysis), the service provider certificate (service types
+  and category), the classification criteria, upgrades and changes, provider duties (scientific methods, conflict of
+  interest disclosure, records, renewal), integrity rules, and why other regulations (air quality, inspection and audit,
+  rehabilitation) make the facility answer for an unlicensed provider. The verification checklist, contract clauses and
+  mistakes are practical guidance, not regulation. Facts come from MEWA's announcement, the Istitlaa draft and press and
+  legal-site copies of the text as quoted in search results (MEWA and UQN cannot be fetched from the run environment).
+  No fees, fine amounts, review periods, renewal lead times or provider counts: the figures in secondary sources are not
+  from a text we could read. The January 2027 brief starts on 3 January and has no December article, so the backlog order
+  stood for this run; the brief had expected this item after January, so it is now done early. Links to compliance,
+  audits, EIA, monitoring, records, air quality, stack emissions, water quality, remediation, the supplier portal and the
+  compliance request form. Linked from the NCEC guide's service providers section and the air quality guide (AR and EN).
+  Audit: AR title 65 chars (seoTitle 48), EN title 69 (seoTitle 54); descriptions 144/164 chars with the primary keyword.
+  Next: January follows the monthly brief (3 Jan voluntary disclosure, once the owner confirms the controls text; then
+  mining studies, ballast water, rehabilitation plans, used oil). Backlog item 12 then has only noise left, once its
+  official text can be read.
 - 2026-11-22: at the owner's request the home coverage section lists only the 12 Saudi cities again; the regional
   group (UAE, Qatar, Oman, Iraq, Cairo) and the Iraq and Egypt entries added to schema `areaServed` on 15 Nov are
   removed. `areaServed` is back to Saudi Arabia and the GCC states, as before.

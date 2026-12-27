@@ -108,7 +108,7 @@ The [Executive Regulation for Environmental Inspection and Audit](https://www.me
 
 The [Executive Regulation for Environmental Service Providers](https://istitlaa.ncc.gov.sa/ar/civil/mewa/executiveregulationsforenvironmentalserviceprovide/Pages/default.aspx) requires every provider to hold a licence before offering an environmental service; the services covered include monitoring environmental media and pollution sources, and managing, installing, maintaining and operating environmental monitoring networks. Using an unlicensed provider can put the facility itself in breach.
 
-**What to do:** ask every provider that runs a study or monitoring for you for its licence for that specific activity, and make sure submitted reports come from a licensed provider.
+**What to do:** ask every provider that runs a study or monitoring for you for its licence for that specific activity, and make sure submitted reports come from a licensed provider. The licence, the service provider certificate, the classification categories and how to check them before signing are covered in our [guide to the environmental service providers regulation](/insights/environmental-service-providers-regulation-saudi-arabia/).
 
 ## Ozone-depleting substances
 

@@ -657,17 +657,19 @@ describe("the request portal", () => {
 describe("submitting a request", () => {
   afterEach(() => { vi.unstubAllGlobals(); vi.restoreAllMocks(); });
 
-  async function submit(db: DatabaseSync) {
+  async function submit(db: DatabaseSync, opts: { cr?: boolean } = {}) {
     const mails: string[] = [];
     vi.spyOn(console, "log").mockImplementation((m: string) => { if (String(m).startsWith("[dry-run email]")) mails.push(String(m)); });
     vi.spyOn(console, "error").mockImplementation(() => {});
     const f = new FormData();
     const fields: Record<string, string> = {
       kind: "request", lang: "ar", service: "environmental-permitting", industry: "industrial-manufacturing", location: "الجبيل", facilityType: "factory",
+      facilityActivity: "تصنيع المنتجات البلاستيكية", facilityArea: "١٢٬٠٠٠",
       projectStatus: "planning", permitType: "operation", permitStatus: "none", description: "تصريح تشغيل لمصنع جديد", company: "Acme", contactName: "سارة",
       email: "sara@acme.sa", phone: "+966551234567", preferredContact: "email", consent: "yes", startedAt: String(Date.now() - 60_000),
     };
     for (const [k, v] of Object.entries(fields)) f.set(k, v);
+    if (opts.cr !== false) f.set("crDocument", new File([new Uint8Array([0x25, 0x50, 0x44, 0x46, 0x2d])], "السجل التجاري.pdf"));
     const pending: Promise<unknown>[] = [];
     const env = { DB: d1(db), EMAIL_DRY_RUN: "true", SEND_CONFIRMATION: "true", SITE_URL: "https://selorin.co" };
     const res = await handleRequestPost(new Request("https://selorin.co/api/request", { method: "POST", body: f, headers: { origin: "https://selorin.co", accept: "application/json" } }), env, (p) => pending.push(p));
@@ -688,6 +690,21 @@ describe("submitting a request", () => {
     expect(sales).toContain(`Upload the proposal: https://selorin.co/ar/admin/quotes/?lead=${res.requestId}&tab=new`);
     expect(sales).toContain(`Open the project: https://selorin.co/ar/admin/quotes/?lead=${res.requestId}\n`);
     expect(sales).toMatch(/Proposal due by: \d{1,2} \w{3}, \d{2}:\d{2} \(Riyadh\)/);
+    // The facility's details and documents reach the sales e-mail.
+    expect(sales).toContain("attachments=CR_السجل_التجاري.pdf");
+    expect(sales).toContain("Facility activity: تصنيع المنتجات البلاستيكية");
+    expect(sales).toContain("Commercial registration (CR): CR_السجل_التجاري.pdf");
+    expect(sales).toContain("Municipal licence: Not provided");
+    expect(sales).toContain("National address: Not provided");
+    expect(sales).toContain("Tax certificate: Not provided");
+  });
+
+  it("refuses a quote request without the commercial registration", async () => {
+    const db = freshDb();
+    const { res, mails } = await submit(db, { cr: false });
+    expect(res).toMatchObject({ ok: false, error: "validation", errors: { crDocument: "required" } });
+    expect(mails).toEqual([]);
+    expect(db.prepare("SELECT COUNT(*) AS n FROM leads").get()).toEqual({ n: 0 });
   });
 
   it("still records the request on a database without the portal migration", async () => {

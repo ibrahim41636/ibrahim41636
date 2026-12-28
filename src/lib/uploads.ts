@@ -1,6 +1,6 @@
 // Upload validation: extension allow-list + content sniffing (magic bytes), so a renamed
 // executable or script cannot pass as a PDF/image. Pure function — unit tested.
-import { UPLOAD } from "./forms";
+import { DOC_UPLOAD, REQUEST_DOCS, UPLOAD } from "./forms";
 
 export type UploadError = "too_many" | "too_large" | "type" | "empty";
 
@@ -43,10 +43,11 @@ export function sniff(ext: string, head: Uint8Array) {
 
 export interface CheckedFile { name: string; type: string; size: number; bytes: Uint8Array }
 
-export async function checkUploads(files: File[]): Promise<{ ok: true; files: CheckedFile[] } | { ok: false; error: UploadError; file?: string }> {
+/** `reservedBytes`: bytes already taken by the request's documents, which share the 10 MB total. */
+export async function checkUploads(files: File[], reservedBytes = 0): Promise<{ ok: true; files: CheckedFile[] } | { ok: false; error: UploadError; file?: string }> {
   const real = files.filter((f) => f && f.size > 0);
   if (real.length > UPLOAD.maxFiles) return { ok: false, error: "too_many" };
-  const total = real.reduce((n, f) => n + f.size, 0);
+  const total = real.reduce((n, f) => n + f.size, reservedBytes);
   if (total > UPLOAD.maxTotalBytes) return { ok: false, error: "too_large" };
   const out: CheckedFile[] = [];
   for (const f of real) {
@@ -57,4 +58,27 @@ export async function checkUploads(files: File[]): Promise<{ ok: true; files: Ch
     out.push({ name: safeName(f.name), type: MIME[ext], size: f.size, bytes });
   }
   return { ok: true, files: out };
+}
+
+/**
+ * The quote request's own documents (REQUEST_DOCS): one file each, PDF or image, a missing required one
+ * reported as "required" and a wrong, disguised or oversized one as "invalid". Files are renamed with the
+ * document's prefix (e.g. "CR_registration.pdf") so they stand out in the e-mail and the Drive folder.
+ */
+export async function checkDocuments(docs: Record<string, File[]>): Promise<{ ok: true; files: CheckedFile[]; bytes: number } | { ok: false; errors: Record<string, "required" | "invalid"> }> {
+  const errors: Record<string, "required" | "invalid"> = {};
+  const out: CheckedFile[] = [];
+  let bytes = 0;
+  for (const doc of REQUEST_DOCS) {
+    const real = (docs[doc.name] ?? []).filter((f) => f && f.size > 0);
+    if (!real.length) { if (doc.required) errors[doc.name] = "required"; continue; }
+    const f = real[0];
+    const ext = extensionOf(f.name);
+    bytes += f.size;
+    if (real.length > 1 || !DOC_UPLOAD.extensions.includes(ext) || bytes > UPLOAD.maxTotalBytes) { errors[doc.name] = "invalid"; continue; }
+    const data = new Uint8Array(await f.arrayBuffer());
+    if (!sniff(ext, data.subarray(0, 8))) { errors[doc.name] = "invalid"; continue; }
+    out.push({ name: `${doc.prefix}_${safeName(f.name)}`, type: MIME[ext], size: f.size, bytes: data });
+  }
+  return Object.keys(errors).length ? { ok: false, errors } : { ok: true, files: out, bytes };
 }

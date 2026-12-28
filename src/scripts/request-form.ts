@@ -1,4 +1,4 @@
-import { COMMON, ERROR_TEXT, UPLOAD, fieldsFor, isVisible, serviceFields, validateField, type Field, type FormKind, type Values } from "@/lib/forms";
+import { COMMON, DOC_UPLOAD, ERROR_TEXT, UPLOAD, fieldsFor, isVisible, serviceFields, validateField, type Field, type FormKind, type Values } from "@/lib/forms";
 import { renderField } from "@/lib/form-render";
 import { track } from "./analytics";
 
@@ -121,6 +121,13 @@ export function initRequestForm(form: HTMLFormElement) {
       setError("consent", ok ? null : "required");
       if (!ok && !firstBad) firstBad = "consent";
     }
+    // The facility's documents (quote requests): one file each, PDF or image.
+    steps[i]?.querySelectorAll<HTMLElement>("[data-doc]").forEach((wrap) => {
+      const name = wrap.dataset.field!;
+      const e = docError(wrap);
+      setError(name, e ? (e === "required" ? "required" : "attachments") : null, e && e !== "required" ? e : undefined);
+      if (e && !firstBad) firstBad = name;
+    });
     if (names.has("attachments")) {
       const fileErr = checkFiles();
       setError("attachments", fileErr ? "attachments" : null, fileErr ?? undefined);
@@ -169,14 +176,47 @@ export function initRequestForm(form: HTMLFormElement) {
   }));
   form.querySelectorAll("[data-back]").forEach((b) => b.addEventListener("click", () => go(current - 1)));
 
+  // Facility documents: one native file input each (sent as is by FormData), showing the chosen file's name.
+  const docInputs = [...form.querySelectorAll<HTMLInputElement>("[data-doc] input[type='file']")];
+  const docBytes = () => docInputs.reduce((n, i) => n + (i.files?.[0]?.size ?? 0), 0);
+  function docError(wrap: HTMLElement): string | null {
+    const file = wrap.querySelector<HTMLInputElement>("input[type='file']")?.files?.[0];
+    if (!file) return wrap.dataset.required === "true" ? "required" : null;
+    if (!DOC_UPLOAD.extensions.includes((file.name.split(".").pop() ?? "").toLowerCase())) return lang === "ar" ? "يُقبل ملف PDF أو صورة (PNG أو JPG) فقط." : "Only a PDF or an image (PNG or JPG) is accepted.";
+    if (docBytes() > UPLOAD.maxTotalBytes) return lang === "ar" ? "الحجم الإجمالي للمرفقات يتجاوز 10 ميجابايت." : "Total size of attachments exceeds 10 MB.";
+    return null;
+  }
+  docInputs.forEach((docInput) => docInput.addEventListener("change", () => {
+    const wrap = docInput.closest<HTMLElement>("[data-doc]")!;
+    const file = docInput.files?.[0];
+    const label = wrap.querySelector<HTMLElement>("[data-doc-name]")!;
+    label.dataset.empty ??= label.textContent ?? "";
+    if (file) label.replaceChildren(fileLabel(file)); else label.textContent = label.dataset.empty;
+    wrap.querySelector("[data-dropzone-doc]")?.classList.toggle("has-file", !!file);
+    const e = docError(wrap);
+    setError(wrap.dataset.field!, e && e !== "required" ? "attachments" : null, e && e !== "required" ? e : undefined);
+  }));
+
   // Attachments (managed list so files can be removed before sending)
-  const input = form.querySelector<HTMLInputElement>("input[type='file']");
+  const input = form.querySelector<HTMLInputElement>("input[type='file'][name='attachments']");
   const list = form.querySelector<HTMLUListElement>("[data-file-list]");
   const zone = form.querySelector<HTMLElement>("[data-dropzone]");
   const fmt = (n: number) => (n > 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.ceil(n / 1024)} KB`);
+  // "name.pdf · 12 KB", with the name and the size isolated so they keep their order inside Arabic text.
+  function fileLabel(f: File) {
+    const span = document.createElement("span");
+    const name = document.createElement("bdi");
+    name.dir = "ltr";
+    name.textContent = f.name;
+    const size = document.createElement("bdi");
+    size.dir = "ltr";
+    size.textContent = fmt(f.size);
+    span.append(name, " · ", size);
+    return span;
+  }
   function checkFiles(): string | null {
     if (files.length > UPLOAD.maxFiles) return lang === "ar" ? `الحد الأقصى ${UPLOAD.maxFiles} ملفات.` : `Up to ${UPLOAD.maxFiles} files.`;
-    if (files.reduce((n, f) => n + f.size, 0) > UPLOAD.maxTotalBytes) return lang === "ar" ? "الحجم الإجمالي يتجاوز 10 ميجابايت." : "Total size exceeds 10 MB.";
+    if (files.reduce((n, f) => n + f.size, docBytes()) > UPLOAD.maxTotalBytes) return lang === "ar" ? "الحجم الإجمالي يتجاوز 10 ميجابايت." : "Total size exceeds 10 MB.";
     const bad = files.find((f) => !UPLOAD.extensions.includes((f.name.split(".").pop() ?? "").toLowerCase()));
     if (bad) return lang === "ar" ? `نوع الملف غير مسموح: ${bad.name}` : `File type not allowed: ${bad.name}`;
     return null;
@@ -186,8 +226,7 @@ export function initRequestForm(form: HTMLFormElement) {
     list.innerHTML = "";
     files.forEach((f, i) => {
       const li = document.createElement("li");
-      const name = document.createElement("span");
-      name.textContent = `${f.name} · ${fmt(f.size)}`;
+      const name = fileLabel(f);
       const rm = document.createElement("button");
       rm.type = "button";
       rm.textContent = lang === "ar" ? "إزالة" : "Remove";
@@ -228,7 +267,9 @@ export function initRequestForm(form: HTMLFormElement) {
         return;
       }
       if (body.errors) {
-        Object.entries(body.errors).forEach(([name, code]) => setError(name, code as keyof typeof ERROR_TEXT, name === "attachments" ? (lang === "ar" ? "تعذّر قبول أحد المرفقات (النوع أو الحجم)." : "One of the attachments was rejected (type or size).") : undefined));
+        const rejected = lang === "ar" ? "تعذّر قبول أحد المرفقات (النوع أو الحجم)." : "One of the attachments was rejected (type or size).";
+        const isDoc = (name: string) => docInputs.some((i) => i.name === name);
+        Object.entries(body.errors).forEach(([name, code]) => setError(name, code as keyof typeof ERROR_TEXT, name === "attachments" || (isDoc(name) && code !== "required") ? rejected : undefined));
         const first = Object.keys(body.errors)[0];
         const stepIdx = steps.findIndex((s) => s.querySelector(`[data-field="${first}"]`));
         if (stepIdx >= 0 && stepIdx !== current) go(stepIdx);

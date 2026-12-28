@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { readdirSync } from "node:fs";
 import { SERVICES, fieldsFor, serviceFields, validate, validateField, isVisible, displayValue } from "../src/lib/forms";
 
-const base = { company: "Acme Industries", contactName: "Sara Ali", email: "sara@acme.sa", phone: "+966 50 123 4567", preferredContact: "email", industry: "industrial-manufacturing", location: "Jubail", description: "New production line", consent: "yes" };
+const base = { company: "Acme Industries", contactName: "Sara Ali", email: "sara@acme.sa", phone: "+966 50 123 4567", preferredContact: "email", industry: "industrial-manufacturing", location: "Jubail", facilityActivity: "Plastic products manufacturing", facilityArea: "12000", description: "New production line", consent: "yes" };
 
 describe("service catalogue", () => {
   it("matches the content files one-to-one", () => {
@@ -48,6 +48,21 @@ describe("server-side validation", () => {
     expect(errors.facilityType).toBe("invalid");
     expect(errors.projectStatus).toBe("required");
     expect(errors.permitType).toBe("required");
+  });
+  it("asks every quote request for the facility's activity and area", () => {
+    const { facilityActivity, facilityArea, ...rest } = base;
+    const { errors } = validate("request", { ...rest, service: "other" });
+    expect(errors.facilityActivity).toBe("required");
+    expect(errors.facilityArea).toBe("required");
+    expect(fieldsFor("contact", undefined).map((f) => f.name)).not.toContain("facilityArea");
+    expect(fieldsFor("supplier", undefined).map((f) => f.name)).not.toContain("facilityActivity");
+  });
+  it("reads the area with thousands separators and Arabic digits", () => {
+    const area = fieldsFor("request", "other").find((f) => f.name === "facilityArea")!;
+    for (const ok of ["5000", "5,000", "5 000", "٥٬٠٠٠", "٥٠٠٠"]) expect(validateField(area, ok)).toBeNull();
+    expect(validateField(area, "0")).toBe("out_of_range");
+    expect(validateField(area, "5000 m2")).toBe("invalid");
+    expect(validateField(area, "2.5")).toBe("invalid");
   });
   it("requires consent", () => {
     const { errors } = validate("contact", { contactName: "A", company: "B", email: "a@b.co", phone: "0501234567", message: "Hi" });

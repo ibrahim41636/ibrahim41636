@@ -1,7 +1,7 @@
 ---
 title: "Privacy policy"
 description: "How Selorin collects, uses, shares and protects personal data submitted through selorin.co, and how to exercise your rights under the Saudi PDPL."
-updated: 2026-10-07
+updated: 2026-12-28
 translationKey: privacy
 ---
 
@@ -30,6 +30,7 @@ When you submit a service request or contact form, we collect:
 - Email address and phone number
 - Location or city
 - The service you are interested in and the project details you describe
+- For a quote request: the facility's activity and area, a copy of its commercial registration, and, if you choose to attach them, its municipal licence, national address document and tax certificate
 - Any attachments you choose to upload (PDF, Microsoft Office files, images, or ZIP/KMZ files, up to 10 MB in total)
 - Your preferred contact method
 - Your consent confirmation

@@ -2,9 +2,9 @@
 // POST /api/request — receives service requests and contact inquiries.
 // Layers: origin check (CSRF) → body size cap → honeypot + time trap → Turnstile →
 // rate limit → server-side validation → upload validation → lead ID → email + optional webhook.
-import { validate, type FormKind, type Values } from "../../src/lib/forms";
+import { REQUEST_DOCS, validate, type FormKind, type Values } from "../../src/lib/forms";
 import { buildLead, confirmationEmail, emailHtml, emailSubject, emailText, formatLeadId, staffLinks, type Lead } from "../../src/lib/lead";
-import { checkUploads, type CheckedFile } from "../../src/lib/uploads";
+import { checkDocuments, checkUploads, type CheckedFile } from "../../src/lib/uploads";
 import { newToken, portalUrl } from "../../src/lib/payments";
 import { dbTime, slaHours } from "../../src/lib/portal";
 import { archive, textFile, type DriveEnv } from "./drive";
@@ -156,8 +156,14 @@ export async function handleRequestPost(request: Request, env: Env, waitUntil: (
 
   const values: Values = {};
   const files: File[] = [];
+  const docFiles: Record<string, File[]> = {};
+  const docNames = new Set(REQUEST_DOCS.map((d) => d.name));
   for (const [k, v] of form.entries()) {
-    if (typeof v !== "string") { if (k === "attachments") files.push(v as unknown as File); continue; }
+    if (typeof v !== "string") {
+      if (k === "attachments") files.push(v as unknown as File);
+      else if (docNames.has(k)) (docFiles[k] ??= []).push(v as unknown as File);
+      continue;
+    }
     const prev = values[k];
     values[k] = prev === undefined ? v : Array.isArray(prev) ? [...prev, v] : [prev, v];
   }
@@ -175,15 +181,19 @@ export async function handleRequestPost(request: Request, env: Env, waitUntil: (
   const ipHash = await sha256(`${ip}:selorin`);
   if (await rateLimited(env, ipHash)) return respond(request, 429, { ok: false, error: "rate_limited", lang });
 
+  // Quote requests also carry the facility's documents: the CR (required) and the municipal licence (optional).
   const { errors, fields } = validate(kind, values);
+  const docs = kind === "request" ? await checkDocuments(docFiles) : { ok: true as const, files: [] as CheckedFile[], bytes: 0 };
+  if (!docs.ok) Object.assign(errors, docs.errors);
   if (Object.keys(errors).length) return respond(request, 422, { ok: false, error: "validation", errors, lang });
 
-  const uploads = await checkUploads(files);
+  const uploads = await checkUploads(files, docs.ok ? docs.bytes : 0);
   if (!uploads.ok) return respond(request, 422, { ok: false, error: "attachments", errors: { attachments: uploads.error }, lang });
+  const allFiles = [...(docs.ok ? docs.files : []), ...uploads.files];
 
   const now = new Date();
   const leadId = await nextLeadId(env, now);
-  const lead = buildLead({ leadId, kind, values, fields, now, attachments: uploads.files.map(({ name, size, type }) => ({ name, size, type })) });
+  const lead = buildLead({ leadId, kind, values, fields, now, attachments: allFiles.map(({ name, size, type }) => ({ name, size, type })) });
 
   // Service requests: the sales e-mail opens the proposal form in the staff project centre.
   const site = env.SITE_URL || new URL(request.url).origin;
@@ -192,7 +202,7 @@ export async function handleRequestPost(request: Request, env: Env, waitUntil: (
   let delivered = false;
   let reason = "";
   try {
-    await sendEmail(env, { to: env.SALES_EMAIL ?? "sales@selorin.co", subject: emailSubject(lead), text: emailText(lead, staff), html: emailHtml(lead, staff), replyTo: lead.email, files: uploads.files });
+    await sendEmail(env, { to: env.SALES_EMAIL ?? "sales@selorin.co", subject: emailSubject(lead), text: emailText(lead, staff), html: emailHtml(lead, staff), replyTo: lead.email, files: allFiles });
     delivered = true;
   } catch (err) {
     console.error("lead email failed", leadId, err);
@@ -209,7 +219,7 @@ export async function handleRequestPost(request: Request, env: Env, waitUntil: (
     if (lead.kind === "request") {
       await archive(env, { lead_id: lead.leadId, company: lead.company, service: lead.service.name }, [
         textFile(`${lead.leadId} | ${lead.lang === "ar" ? "ملخص الطلب" : "Request summary"}.txt`, emailText(lead)),
-        ...uploads.files.map((f) => ({ name: f.name, type: f.type, bytes: f.bytes })),
+        ...allFiles.map((f) => ({ name: f.name, type: f.type, bytes: f.bytes })),
       ]);
     }
     if (env.LEAD_WEBHOOK_URL) {

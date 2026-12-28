@@ -430,7 +430,8 @@ export const COMMON = {
 };
 
 /**
- * Documents a quote request carries, each in its own upload beside the optional general attachments.
+ * Documents a quote request carries (the CR required; municipal licence, national address and tax certificate
+ * optional), each in its own upload beside the optional general attachments.
  * Checked in the browser and again by the server (src/lib/uploads.ts, checkDocuments).
  */
 export interface DocUpload { name: string; required: boolean; label: L; hint: L; /** Prefix for the file name in the e-mail and Drive, so staff can tell the documents apart. */ prefix: string }
@@ -442,6 +443,14 @@ export const REQUEST_DOCS: DocUpload[] = [
   {
     name: "municipalLicense", required: false, prefix: "Municipal_licence", label: { en: "Municipal licence", ar: "رخصة البلدية" },
     hint: { en: "A PDF or photo of the licence, if the facility has one.", ar: "ملف PDF أو صورة من الرخصة إن وُجدت." },
+  },
+  {
+    name: "nationalAddress", required: false, prefix: "National_address", label: { en: "National address", ar: "العنوان الوطني" },
+    hint: { en: "A PDF or photo of the facility's national address document, if available.", ar: "ملف PDF أو صورة من وثيقة العنوان الوطني للمنشأة إن وُجدت." },
+  },
+  {
+    name: "taxCertificate", required: false, prefix: "Tax_certificate", label: { en: "Tax certificate", ar: "شهادة الضريبة" },
+    hint: { en: "A PDF or photo of the VAT registration certificate, if the facility has one.", ar: "ملف PDF أو صورة من شهادة التسجيل في ضريبة القيمة المضافة إن وُجدت." },
   },
 ];
 export const DOC_UPLOAD = { extensions: ["pdf", "png", "jpg", "jpeg"], accept: ".pdf,.png,.jpg,.jpeg" };

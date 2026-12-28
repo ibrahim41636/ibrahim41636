@@ -695,6 +695,8 @@ describe("submitting a request", () => {
     expect(sales).toContain("Facility activity: تصنيع المنتجات البلاستيكية");
     expect(sales).toContain("Commercial registration (CR): CR_السجل_التجاري.pdf");
     expect(sales).toContain("Municipal licence: Not provided");
+    expect(sales).toContain("National address: Not provided");
+    expect(sales).toContain("Tax certificate: Not provided");
   });
 
   it("refuses a quote request without the commercial registration", async () => {

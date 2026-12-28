@@ -1,6 +1,6 @@
 ---
 import Icon from "./Icon.astro";
-import { COMMON, SERVICES, SUPPLIER_STEPS, UPLOAD, serviceFields, fieldsFor, type FormKind } from "@/lib/forms";
+import { COMMON, DOC_UPLOAD, REQUEST_DOCS, SERVICES, SUPPLIER_STEPS, UPLOAD, serviceFields, fieldsFor, type FormKind } from "@/lib/forms";
 import { renderField } from "@/lib/form-render";
 import { href, t, type Lang } from "@/i18n/ui";
 
@@ -20,7 +20,7 @@ const supplierStep = (i: number) => SUPPLIER_STEPS[i].map((n) => r(byName.get(n)
 const steps = kind === "request"
   ? [
       { title: lang === "ar" ? "ما الذي تحتاجه؟" : "What do you need?", lead: lang === "ar" ? "يساعدنا ذلك على توجيه طلبك إلى المختص المناسب." : "This helps us route your request to the right specialist." },
-      { title: lang === "ar" ? "تفاصيل المشروع" : "Project details", lead: lang === "ar" ? "شارك ما تعرفه الآن؛ يمكننا استكمال التفاصيل لاحقاً." : "Share what you know now, and we can fill in the gaps together." },
+      { title: lang === "ar" ? "المنشأة والمشروع" : "Facility and project", lead: lang === "ar" ? "نبدأ ببيانات المنشأة وسجلها التجاري، ثم تفاصيل المشروع كما تعرفها الآن." : "Start with the facility and its commercial registration, then the project details as far as you know them." },
       { title: lang === "ar" ? "بيانات التواصل" : "Your contact details", lead: lang === "ar" ? "سيتواصل معك مختص بيئي لمراجعة متطلباتك." : "An environmental specialist will contact you to review your requirements." },
     ]
   : supplier
@@ -125,6 +125,19 @@ const turnstileKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY as string | undef
         <h2 id="step1-title" tabindex="-1">{steps[1].title}</h2>
         <p class="muted">{steps[1].lead}</p>
         <div class="form-grid">
+          <Fragment set:html={[COMMON.facilityActivity, COMMON.facilityArea].map((f) => r(f)).join("")} />
+          {REQUEST_DOCS.map((d) => (
+            <div class="field" data-field={d.name} data-doc data-required={d.required ? "true" : undefined}>
+              <span id={`${d.name}-label`} style="font-size:var(--fs-14);font-weight:600">{d.label[lang]}{!d.required && <> <span class="opt">({t(lang, "form.optional")})</span></>}</span>
+              <div class="dropzone dropzone--doc" data-dropzone-doc>
+                <Icon name="upload" class="mt-0" />
+                <span data-doc-name>{lang === "ar" ? "اضغط لاختيار الملف" : "Click to choose the file"}</span>
+                <input type="file" name={d.name} accept={DOC_UPLOAD.accept} required={d.required} aria-required={d.required ? "true" : undefined} aria-labelledby={`${d.name}-label`} aria-describedby={`${d.name}-hint f-${d.name}-error`} />
+              </div>
+              <span class="hint" id={`${d.name}-hint`}>{d.hint[lang]}</span>
+              <span class="error" id={`f-${d.name}-error`} aria-live="polite"></span>
+            </div>
+          ))}
           <div class="full" style="display:contents" data-service-fields>
             <Fragment set:html={preset ? serviceFields(preset).map((f) => r(f)).join("") : ""} />
           </div>

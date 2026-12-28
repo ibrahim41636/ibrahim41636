@@ -1,6 +1,6 @@
 // Lead record + sales email formatting. Pure functions (no I/O) so they are unit-testable
 // and reusable by any delivery adapter (email, CRM webhook, WhatsApp automation).
-import { SERVICES, displayValue, latinDigits, type Field, type FormKind, type Values } from "./forms";
+import { REQUEST_DOCS, SERVICES, displayValue, latinDigits, type Field, type FormKind, type Values } from "./forms";
 
 export interface Lead {
   leadId: string;
@@ -115,6 +115,8 @@ function sections(lead: Lead): [string, [string, string][]][] {
     ["Project", [["Industry", lead.industry], ["Location", lead.location || "—"], ...lead.details.map((d) => [d.label, d.value] as [string, string])]],
     ["Project Details", [["Description", lead.message || "—"]]],
     ["Additional Information", [
+      // Quote requests carry the facility's documents, named with their prefix by checkDocuments (src/lib/uploads.ts).
+      ...(lead.kind === "request" ? REQUEST_DOCS.map((d) => [d.label.en, lead.attachments.find((a) => a.name.startsWith(`${d.prefix}_`))?.name ?? "Not provided"] as [string, string]) : []),
       ["Attachments", lead.attachments.length ? lead.attachments.map((a) => `${a.name} (${Math.ceil(a.size / 1024)} KB)`).join(", ") : "None"],
       ["Language", lead.lang === "ar" ? "Arabic" : "English"],
     ]],

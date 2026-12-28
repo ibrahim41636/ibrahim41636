@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { checkUploads, safeName } from "../src/lib/uploads";
+import { checkDocuments, checkUploads, safeName } from "../src/lib/uploads";
 
 // Allocate the buffer directly: building an 11 MB plain array and spreading it took seconds and timed the test out.
 const file = (name: string, bytes: number[], size = bytes.length) => {
@@ -18,8 +18,34 @@ describe("uploads", () => {
   it("rejects disallowed extensions", async () => expect(await checkUploads([file("run.exe", PDF)])).toMatchObject({ ok: false, error: "type" }));
   it("enforces the total size limit", async () => expect(await checkUploads([file("a.pdf", PDF, 11 * 1024 * 1024)])).toMatchObject({ ok: false, error: "too_large" }));
   it("enforces the file count limit", async () => expect(await checkUploads(Array.from({ length: 6 }, (_, i) => file(`${i}.pdf`, PDF)))).toMatchObject({ ok: false, error: "too_many" }));
+  it("counts the facility documents in the 10 MB total", async () => {
+    expect(await checkUploads([file("a.pdf", PDF, 6 * 1024 * 1024)], 5 * 1024 * 1024)).toMatchObject({ ok: false, error: "too_large" });
+  });
   it("sanitises file names", () => {
     expect(safeName("../../etc/passwd.pdf")).toBe("etc_passwd.pdf");
     expect(safeName("تقرير الموقع.pdf")).toBe("تقرير_الموقع.pdf");
+  });
+});
+
+describe("facility documents on a quote request", () => {
+  const JPG = [0xff, 0xd8, 0xff, 0xe0];
+  it("requires the commercial registration and leaves the municipal licence optional", async () => {
+    expect(await checkDocuments({})).toEqual({ ok: false, errors: { crDocument: "required" } });
+    const r = await checkDocuments({ crDocument: [file("سجل تجاري.pdf", PDF)] });
+    expect(r).toMatchObject({ ok: true, bytes: PDF.length });
+    if (r.ok) expect(r.files.map((f) => f.name)).toEqual(["CR_سجل_تجاري.pdf"]);
+  });
+  it("names both documents so staff can tell them apart", async () => {
+    const r = await checkDocuments({ crDocument: [file("cr.pdf", PDF)], municipalLicense: [file("licence.jpg", JPG)] });
+    expect(r.ok && r.files.map((f) => f.name)).toEqual(["CR_cr.pdf", "Municipal_licence_licence.jpg"]);
+  });
+  it("rejects a disguised, wrong or doubled file", async () => {
+    expect(await checkDocuments({ crDocument: [file("cr.pdf", [0x4d, 0x5a, 0x90, 0x00])] })).toEqual({ ok: false, errors: { crDocument: "invalid" } });
+    expect(await checkDocuments({ crDocument: [file("cr.docx", [0x50, 0x4b, 0x03, 0x04])] })).toEqual({ ok: false, errors: { crDocument: "invalid" } });
+    expect(await checkDocuments({ crDocument: [file("a.pdf", PDF), file("b.pdf", PDF)] })).toEqual({ ok: false, errors: { crDocument: "invalid" } });
+    expect(await checkDocuments({ crDocument: [file("cr.pdf", PDF)], municipalLicense: [file("l.exe", PDF)] })).toEqual({ ok: false, errors: { municipalLicense: "invalid" } });
+  });
+  it("ignores an empty file input as if nothing was chosen", async () => {
+    expect(await checkDocuments({ crDocument: [new File([], "")] })).toEqual({ ok: false, errors: { crDocument: "required" } });
   });
 });

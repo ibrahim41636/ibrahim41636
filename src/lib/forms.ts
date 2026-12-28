@@ -419,7 +419,32 @@ export const COMMON = {
     options: [o("email", "Email", "البريد الإلكتروني"), o("phone", "Phone call", "اتصال هاتفي"), o("whatsapp", "WhatsApp", "واتساب")],
   } as Field,
   message: { name: "message", type: "textarea", required: true, maxLength: 4000, label: { en: "Message", ar: "رسالتك" } } as Field,
+  facilityActivity: {
+    name: "facilityActivity", type: "text", required: true, maxLength: 200, label: { en: "Facility activity", ar: "نشاط المنشأة" },
+    hint: { en: "As stated in the commercial registration, e.g. plastic products manufacturing.", ar: "كما ورد في السجل التجاري، مثل: تصنيع المنتجات البلاستيكية." },
+  } as Field,
+  facilityArea: {
+    name: "facilityArea", type: "number", required: true, min: 1, max: 10_000_000_000, label: { en: "Facility area (m²)", ar: "مساحة المنشأة (م²)" },
+    hint: { en: "Approximate area in square metres.", ar: "المساحة التقريبية بالمتر المربع." },
+  } as Field,
 };
+
+/**
+ * Documents a quote request carries, each in its own upload beside the optional general attachments.
+ * Checked in the browser and again by the server (src/lib/uploads.ts, checkDocuments).
+ */
+export interface DocUpload { name: string; required: boolean; label: L; hint: L; /** Prefix for the file name in the e-mail and Drive, so staff can tell the documents apart. */ prefix: string }
+export const REQUEST_DOCS: DocUpload[] = [
+  {
+    name: "crDocument", required: true, prefix: "CR", label: { en: "Commercial registration (CR)", ar: "السجل التجاري" },
+    hint: { en: "A PDF or photo of the facility's commercial registration.", ar: "ملف PDF أو صورة من السجل التجاري للمنشأة." },
+  },
+  {
+    name: "municipalLicense", required: false, prefix: "Municipal_licence", label: { en: "Municipal licence", ar: "رخصة البلدية" },
+    hint: { en: "A PDF or photo of the licence, if the facility has one.", ar: "ملف PDF أو صورة من الرخصة إن وُجدت." },
+  },
+];
+export const DOC_UPLOAD = { extensions: ["pdf", "png", "jpg", "jpeg"], accept: ".pdf,.png,.jpg,.jpeg" };
 
 /** Service-specific fields for step 2 of the request form. */
 export function serviceFields(serviceSlug: string): Field[] {
@@ -471,8 +496,9 @@ export function validateField(field: Field, raw: string | string[] | undefined):
     case "tel": return PHONE_RE.test(v) ? null : "invalid";
     case "date": return DATE_RE.test(v) && !Number.isNaN(Date.parse(v)) ? null : "invalid";
     case "number": {
-      if (!/^\d+$/.test(v)) return "invalid";
-      const n = Number(v);
+      const digits = v.replace(/[,\u066C\s]/g, ""); // thousands separators: "5,000", "5 000", "٥٬٠٠٠"
+      if (!/^\d+$/.test(digits)) return "invalid";
+      const n = Number(digits);
       return (field.min !== undefined && n < field.min) || (field.max !== undefined && n > field.max) ? "out_of_range" : null;
     }
     case "select": return field.options ? (field.options.some((op) => op.value === v) ? null : "invalid") : null;
@@ -662,7 +688,7 @@ export function fieldsFor(kind: FormKind, serviceSlug: string | undefined): Fiel
     return [COMMON.contactName, COMMON.company, COMMON.email, COMMON.phone, { ...serviceField, required: false }, COMMON.message];
   }
   const specific = serviceSlug && SERVICES[serviceSlug] ? serviceFields(serviceSlug) : [];
-  return [serviceField, COMMON.industry, COMMON.location, ...specific, COMMON.description, COMMON.company, COMMON.contactName, COMMON.jobTitle, COMMON.email, COMMON.phone, COMMON.preferredContact];
+  return [serviceField, COMMON.industry, COMMON.location, COMMON.facilityActivity, COMMON.facilityArea, ...specific, COMMON.description, COMMON.company, COMMON.contactName, COMMON.jobTitle, COMMON.email, COMMON.phone, COMMON.preferredContact];
 }
 
 /** Authoritative validation (also run in the browser for instant feedback). */

@@ -465,6 +465,9 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
 .dropzone { position: relative; border: 1.5px dashed var(--c-line-strong); border-radius: var(--radius); padding: var(--space-5); text-align: center; color: var(--c-muted); font-size: var(--fs-14); transition: .15s; }
 .dropzone.is-over { border-color: var(--c-forest); background: var(--c-paper); }
 .dropzone input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.dropzone--doc { padding: var(--space-4); overflow-wrap: anywhere; }
+.dropzone.has-file { border-style: solid; border-color: var(--c-forest); color: var(--c-ink); }
+.dropzone:has(input:focus-visible) { outline: 2px solid var(--c-forest); outline-offset: 2px; }
 .file-list { list-style: none; padding: 0; margin: var(--space-3) 0 0; display: grid; gap: 6px; font-size: var(--fs-14); }
 .file-list li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 12px; background: var(--c-paper); border-radius: var(--radius-sm); }
 .file-list button { border: 0; background: none; color: var(--c-alert); cursor: pointer; font: inherit; }

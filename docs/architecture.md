@@ -62,6 +62,8 @@ Contact page ──────────────────────�
 
 Each lead carries: Lead ID, date & time (Riyadh), service, industry, company, contact name, job title, email, phone, location, preferred contact method, service-specific details, message, attachments list, source page, referrer, UTM source / medium / campaign / term / content, urgency flag, language.
 
+Quote requests (`kind: request`) also require the facility's activity and area (m²) and a copy of its commercial registration (`crDocument`); the municipal licence (`municipalLicense`) is optional. The two documents are their own uploads (PDF, PNG or JPG, one file each, sharing the 10 MB total with the attachments), checked by `checkDocuments` in `src/lib/uploads.ts` and renamed `CR_…` and `Municipal_licence_…` in the e-mail and the Drive folder. Contact, careers and supplier forms are unchanged.
+
 Form families (step 2 fields): permitting · studies · monitoring · waste · sustainability · buildings, with per-service overrides (e.g. fuel stations ask for number of stations and station status; audits ask for audit type). Add or change fields in `src/lib/forms.ts` only — browser rendering, validation, emails and CRM payload all follow.
 
 ### Configuration (Cloudflare Pages → Settings)

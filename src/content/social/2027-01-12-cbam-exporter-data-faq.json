@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-12",
+  "slot": 0,
+  "pillar": "احتساب الكربون",
+  "stage": "consideration",
+  "sources": [
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-sectors_en",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en",
+    "https://selorin.co/ar/insights/eu-cbam-saudi-exporters/"
+  ],
+  "ar": {
+    "title": "هل يقدّم المصدّر السعودي إقرار آلية تعديل حدود الكربون الأوروبية؟ لا، لكن بياناته هي الأساس",
+    "text": "هل يقدّم المصدّر السعودي إقرار آلية تعديل حدود الكربون الأوروبية (CBAM)؟ لا، فالمستورد الأوروبي هو من يقدّمه. لكن ما يُقرّ به المستورد يعتمد على بيانات انبعاثات لا ينتجها إلا مصنعك.\n\nما الذي سيطلبه المشترون؟\n• المنتجات ورموزها الجمركية (CN) ومسار الإنتاج لكل منها.\n• الانبعاثات المباشرة وغير المباشرة الناتجة عن الطاقة المشتراة، وبيانات المواد الأولية، على مستوى المنشأة.\n• الانبعاثات المتضمنة لكل طن، مع المنهجية والأدلة وراء كل رقم.\n• تحقق من البيانات الفعلية بواسطة جهة تحقق معتمدة لـ CBAM.\n\nوبلا بيانات فعلية موثقة يستخدم المستورد القيم الافتراضية التي تحددها المفوضية الأوروبية، وهي لا تعكس أداء مصنعك الحقيقي. وتشمل الآلية سلعًا منها الألومنيوم والحديد والصلب والأسمدة والإسمنت والهيدروجين، وهي الآن في مرحلتها النهائية. والمفوضية هي من تحدد المواعيد، فراجع صفحاتها قبل أن تخطط حول تاريخ بعينه.\n\nتبني سيلورين قوائم جرد الغازات الدفيئة وحسابات الانبعاثات على مستوى المنشأة، وتجهز البيانات والوثائق للتحقق، ولا تعمل جهة تحقق. التفاصيل في الرابط.\n\n#CBAM #الانبعاثات_الكربونية #الغازات_الدفيئة #الصادرات #السعودية",
+    "x": "هل يقدّم المصدّر السعودي إقرار CBAM؟ لا، المستورد الأوروبي يقدّمه، لكنه يعتمد على بيانات انبعاثات منشأتك. وبلا بيانات فعلية موثقة تُستخدم القيم الافتراضية التي لا تعكس أداءك. #CBAM",
+    "link": "/ar/insights/eu-cbam-saudi-exporters/",
+    "image": {
+      "template": "faq",
+      "q": "هل يقدّم المصدّر السعودي إقرار CBAM؟",
+      "a": "لا، يقدّمه المستورد الأوروبي، لكنه يعتمد على بيانات انبعاثات منشأتك: الانبعاثات المتضمنة لكل منتج مع المنهجية والأدلة. وبلا بيانات فعلية موثقة يستخدم المستورد قيمًا افتراضية من المفوضية الأوروبية لا تعكس أداء مصنعك."
+    }
+  },
+  "en": {
+    "title": "Does a Saudi exporter file the EU's CBAM declaration? No, but its data is the basis",
+    "text": "Does a Saudi exporter file the EU's Carbon Border Adjustment Mechanism (CBAM) declaration? No, the EU importer does. But what the importer declares depends on emissions data that only your installation can produce.\n\nWhat will buyers ask for?\n• Products and their CN codes, and the production route of each.\n• Direct emissions, indirect emissions from purchased energy and precursor data, at installation level.\n• Embedded emissions per tonne, with the method and the evidence behind each figure.\n• Verification of actual data by a verifier accredited for CBAM.\n\nWithout verified actual data, the importer uses the European Commission's default values, which do not reflect your plant's real performance. CBAM covers goods including aluminium, iron and steel, fertilisers, cement and hydrogen, and it is now in its definitive period. The Commission sets the deadlines, so check its CBAM pages before you plan around a date.\n\nSelorin builds greenhouse gas inventories and installation-level emissions calculations, and prepares the data and documents for verification; it does not act as the verifier. Details at the link.\n\n#CBAM #CarbonAccounting #GHG #Exports #SaudiArabia",
+    "x": "Does a Saudi exporter file the EU's CBAM declaration? No, the EU importer does, but it relies on your installation's emissions data. Without verified actual data, default values apply and they do not reflect your plant. #CBAM",
+    "link": "/insights/eu-cbam-saudi-exporters/",
+    "image": {
+      "template": "faq",
+      "q": "Does a Saudi exporter file the EU's CBAM declaration?",
+      "a": "No, the EU importer files it, but it relies on your installation's data: embedded emissions per product, with the method and evidence. Without verified actual data, the importer uses European Commission default values that do not reflect your plant's real performance."
+    }
+  }
+}

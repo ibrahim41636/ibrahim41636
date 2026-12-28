@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-11",
+  "slot": 0,
+  "pillar": "الامتثال البيئي",
+  "stage": "consideration",
+  "sources": [
+    "https://www.uqn.gov.sa/details?p=17812",
+    "https://istitlaa.ncc.gov.sa/ar/civil/mewa/executiveregulationsforenvironmentalserviceprovide/Pages/default.aspx",
+    "https://www.mewa.gov.sa/ar/MediaCenter/News/Pages/News2812020.aspx",
+    "https://selorin.co/ar/insights/environmental-service-providers-regulation-saudi-arabia/"
+  ],
+  "ar": {
+    "title": "هل تخالف المنشأة إذا كان مقاول الرصد غير مرخص؟ نعم، قد تخالف",
+    "text": "هل تخالف المنشأة إذا كان مقاول الرصد الذي تعاقدت معه غير مرخص؟ قد تخالف.\n\nتعد اللائحة التنفيذية لجودة الهواء تركيب شبكات رصد الهواء المحيط أو تشغيلها دون رخصة، أو الاستعانة بمقدم خدمة غير مرخص، مخالفة. فالتحقق مسؤولية المنشأة، قبل أن توقّع.\n\nماذا تتحقق منه؟\n• اطلب الرخصة وشهادة مقدم الخدمة البيئية معًا، لا عرض السعر وملف الشركة وحدهما.\n• طابق الخدمة: الدراسات والاستشارات، وإدارة شبكات الرصد وتشغيلها، والتحليل المخبري أنواع خدمات مصنفة في اللائحة.\n• تحقق من سريان الرخصة طوال مدة العقد، وراجعها لدى الجهة المختصة مباشرة.\n• اسأل من سينفذ العمل، فعدد الفنيين ومؤهلاتهم من معايير التصنيف.\n• تتبّع التعاقد من الباطن: المختبر الذي يستعين به مقدم الخدمة يحتاج رخصة لنشاطه.\n\nوتمنع اللائحة التنفيذية لمقدمي الخدمات البيئية ممارسة أي خدمة مصنفة دون رخصة بيئية من الجهة المختصة، والنص المنشور في جريدة أم القرى هو المرجع. دليلنا يشرح فحص الرخصة والشهادة وما تفرضه اللائحة على مقدمي الخدمة. التفاصيل في الرابط.\n\n#الامتثال_البيئي #الرصد_البيئي #التراخيص #السعودية",
+    "x": "هل تخالف المنشأة إذا كان مقاول الرصد غير مرخص؟ قد تخالف: تعد لائحة جودة الهواء الاستعانة بمقدم خدمة غير مرخص مخالفة. اطلب الرخصة والشهادة وطابق الخدمة قبل التوقيع. #الامتثال_البيئي",
+    "link": "/ar/insights/environmental-service-providers-regulation-saudi-arabia/",
+    "image": {
+      "template": "myth",
+      "myth": "إذا كان مقاول الرصد غير مرخص فالمخالفة على المقاول وحده",
+      "fact": "تعد لائحة جودة الهواء الاستعانة بمقدم خدمة غير مرخص مخالفة على المنشأة نفسها. اطلب الرخصة والشهادة، وتأكد أن الخدمة التي تشتريها مدرجة فيهما بنوعها."
+    }
+  },
+  "en": {
+    "title": "Is the facility in breach if its monitoring contractor has no licence? It can be",
+    "text": "Is the facility in breach if the monitoring contractor it hired has no licence? It can be.\n\nThe Executive Regulation for Air Quality treats installing or operating ambient air monitoring networks without a licence, or using an unlicensed service provider, as a violation. So the check belongs to the facility, before it signs.\n\nWhat should you check?\n• Ask for the licence and the environmental service provider certificate together, not just a quotation and a company profile.\n• Match the service: studies and consultancy, managing and operating monitoring networks, and laboratory analysis are classified service types in the regulation.\n• Check the licence runs for the length of the contract, and verify it with the competent authority directly.\n• Ask who will do the work, because staff numbers and qualifications are classification criteria.\n• Follow subcontracting: a laboratory the provider uses needs a licence for its own activity.\n\nThe Executive Regulation for Environmental Service Providers bars practising any classified service without an environmental licence from the competent authority, and the text published in the Umm Al-Qura gazette is the reference. Our guide walks through the licence and certificate checks and what the regulation requires of providers. Details at the link.\n\n#EnvironmentalCompliance #EnvironmentalMonitoring #Licensing #SaudiArabia",
+    "x": "Is a facility in breach if its monitoring contractor has no licence? It can be: the air quality regulation treats using an unlicensed provider as a violation. Check the licence and certificate before signing. #EnvironmentalCompliance",
+    "link": "/insights/environmental-service-providers-regulation-saudi-arabia/",
+    "image": {
+      "template": "myth",
+      "myth": "If the monitoring contractor is unlicensed, only the contractor is in breach",
+      "fact": "The air quality regulation treats using an unlicensed service provider as a violation by the facility itself. Ask for the licence and certificate, and check the service you are buying is listed on them by type."
+    }
+  }
+}

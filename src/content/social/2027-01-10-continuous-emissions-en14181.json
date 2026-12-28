@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-10",
+  "slot": 0,
+  "pillar": "أجهزة رصد الغازات والانبعاثات",
+  "stage": "consideration",
+  "sources": [
+    "https://www.gov.uk/government/publications/m20-quality-assurance-of-continuous-emission-monitoring-systems/monitoring-stack-emissions-quality-assurance-of-continuous-monitoring",
+    "https://www.sepa.org.uk/media/156132/qg3_applying_en_14181_sepa_version_1.pdf",
+    "https://www.epa.ie/publications/compliance--enforcement/air/air-guidance-notes/AG3-Guidance-Document-V4_InHouse_Feb2021_v2.pdf",
+    "https://selorin.co/ar/equipment/continuous-emissions-monitoring/"
+  ],
+  "ar": {
+    "title": "كيف تبقى قراءة الانبعاثات المستمرة قابلة للدفاع عنها؟ أربع خطوات في المعيار الأوروبي EN 14181",
+    "text": "كيف تبقى قراءة الانبعاثات المستمرة قابلة للدفاع عنها؟ بإثباتها مقابل طريقة مرجعية، ثم بفحصها طوال مدة التشغيل.\n\nيحدد المعيار الأوروبي EN 14181 أربع خطوات لأنظمة القياس الآلية المركّبة بصورة دائمة والمستخدمة لأغراض الالتزام:\n• QAL1: إثبات ملاءمة النظام لمهمة القياس، عبر اختبارات النوع بموجب EN 15267 أو EN ISO 14956.\n• QAL2: بعد التركيب، معايرة النظام مقابل طريقة قياس مرجعية في قياسات متوازية يجريها مختبر اختبار معتمد.\n• QAL3: فحوص دورية للانحراف والدقة يجريها المشغّل أثناء تشغيل النظام.\n• AST: اختبار رقابة سنوي يؤكد أن النظام ما زال يعمل وأن دالة المعايرة والتباين ما زالا صالحين.\n\nهذا مرجع أوروبي وليس اشتراطًا سعوديًا؛ والطريقة التي تتبعها منشأتك تحددها شروط تصريحها. لكن قراءة بلا هذه السلسلة رقم لا يستطيع أحد التحقق منه، ولذلك نستخدم الخطوات الأربع في تخطيط الرصد المستمر.\n\nتوفر سيلورين أجهزة الرصد المستمر للانبعاثات وتركّبها وتصونها، وتنسق القياسات المرجعية واختبارات الانبعاثات بعد التشغيل. التفاصيل في الرابط.\n\n#رصد_الانبعاثات #انبعاثات_المداخن #جودة_الهواء #السعودية",
+    "x": "كيف تبقى قراءة الانبعاثات المستمرة قابلة للدفاع عنها؟ يحدد المعيار الأوروبي EN 14181 أربع خطوات: ملاءمة النظام، ومعايرته مقابل طريقة مرجعية، وفحوص التشغيل، واختبار سنوي. مرجع أوروبي وليس اشتراطًا سعوديًا. #رصد_الانبعاثات",
+    "link": "/ar/equipment/continuous-emissions-monitoring/",
+    "image": {
+      "template": "checklist",
+      "kicker": "رصد الانبعاثات المستمر",
+      "title": "أربع خطوات في EN 14181 لبيانات انبعاثات موثوقة",
+      "items": [
+        "QAL1: إثبات ملاءمة النظام عبر اختبارات النوع",
+        "QAL2: معايرة مقابل طريقة مرجعية بعد التركيب",
+        "QAL3: فحوص دورية للانحراف والدقة يجريها المشغّل",
+        "AST: اختبار سنوي يؤكد صلاحية المعايرة والتباين",
+        "مرجع أوروبي، وشروط تصريحك هي المرجع لمنشأتك"
+      ]
+    }
+  },
+  "en": {
+    "title": "How does a continuous emissions reading stay defensible? Four steps in the European standard EN 14181",
+    "text": "How does a continuous emissions reading stay defensible? By proving it against a reference method, and then checking it for as long as it runs.\n\nEuropean standard EN 14181 sets four steps for permanently installed automated measuring systems used for compliance:\n• QAL1: the system is shown to be suitable for its measuring task, through type testing under EN 15267 or EN ISO 14956.\n• QAL2: after installation, the system is calibrated against a standard reference method in parallel measurements by an accredited test laboratory.\n• QAL3: the operator runs routine drift and precision checks while the system operates.\n• AST: an annual surveillance test confirms the system still works and that its calibration function and variability are still valid.\n\nThis is a European reference, not a Saudi requirement; the method your facility follows is set by its permit conditions. But a reading without this chain is a number nobody can check, so we use the four steps to plan continuous monitoring.\n\nSelorin supplies, installs and maintains continuous emissions monitoring equipment, and coordinates reference measurements and emissions testing after commissioning. Details at the link.\n\n#EmissionsMonitoring #StackEmissions #AirQuality #SaudiArabia",
+    "x": "How does a continuous emissions reading stay defensible? EN 14181 sets four steps: suitability, calibration against a reference method, routine checks and an annual test. A European reference, not a Saudi requirement. #EmissionsMonitoring",
+    "link": "/equipment/continuous-emissions-monitoring/",
+    "image": {
+      "template": "checklist",
+      "kicker": "Emissions monitoring",
+      "title": "The four steps of EN 14181 for dependable emissions data",
+      "items": [
+        "QAL1: the system is shown suitable by type testing",
+        "QAL2: calibrated against a reference method after installation",
+        "QAL3: routine drift and precision checks by the operator",
+        "AST: an annual test that calibration and variability still hold",
+        "A European reference; your permit conditions set the rules"
+      ]
+    }
+  }
+}

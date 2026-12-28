@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-13",
+  "slot": 0,
+  "pillar": "رصد انبعاثات المداخن",
+  "stage": "consideration",
+  "sources": [
+    "https://iplo.nl/regelgeving/regels-voor-activiteiten/emissie-eisen-monitoring-milieubelastende/herleiden-meetgegevens-luchtemissies/",
+    "https://www.aqmd.gov/docs/default-source/laboratory-procedures/methods-procedures/higho2protoco.pdf?sfvrsn=2",
+    "https://selorin.co/ar/services/stack-emission-monitoring/"
+  ],
+  "ar": {
+    "title": "هل تُقارَن قراءة المدخنة بوحدة ملغم لكل متر مكعب أيًّا كان مستوى الأكسجين؟ لا",
+    "text": "هل يمكن مقارنة قراءة انبعاثات المدخنة بوحدة ملغم لكل متر مكعب أيًّا كان مستوى الأكسجين في غاز المدخنة؟ لا.\n\nيخفف الهواء الزائد غازات الاحتراق، فيقرأ المعدل نفسه من الانبعاثات أقل كلما زاد الأكسجين. ولذلك تحدد الحدود مستوى أكسجين مرجعيًا، وتُصحَّح القيم المقيسة إليه على أساس الغاز الجاف:\n\nالقيمة المصحّحة = القيمة المقيسة × (21 ناقص الأكسجين المرجعي) ÷ (21 ناقص الأكسجين المقيس)\n\nمثال من دليل حكومي هولندي: 60 ملغم لكل متر مكعب من أكاسيد النيتروجين مقيسة عند 13% أكسجين تساوي 45 ملغم لكل متر مكعب عند مرجع 15%.\n\nوتقرير الانبعاثات الجيد يذكر قراءة الأكسجين، ومستوى الأكسجين المرجعي في الحد، وأساس الرطوبة، ودرجة الحرارة والضغط اللذين تُرجَع إليهما التراكيز.\n\nهذه مبادئ قياس عامة؛ أما الظروف المرجعية التي تسري عليك فيحددها تصريحك واللائحة المطبقة. تعرض خدمة رصد انبعاثات المداخن لدى سيلورين النتائج مع ظروفها المرجعية مقابل الحدود المطبقة. التفاصيل في الرابط.\n\n#رصد_المداخن #الانبعاثات_الصناعية #جودة_الهواء #السعودية",
+    "x": "قراءة المدخنة بالملغم لكل متر مكعب لا تُقارَن بلا مستوى الأكسجين: 60 عند 13% أكسجين تساوي 45 عند مرجع 15%. صحّح القيمة المقيسة إلى المرجع على أساس الغاز الجاف. #رصد_المداخن",
+    "link": "/ar/services/stack-emission-monitoring/",
+    "image": {
+      "template": "tip",
+      "title": "صحّح قراءة المدخنة إلى مستوى الأكسجين المرجعي",
+      "text": "القيمة المصحّحة = المقيسة × (21 ناقص المرجعي) ÷ (21 ناقص المقيس)، على أساس الغاز الجاف. مثال: 60 ملغم لكل متر مكعب عند 13% أكسجين تساوي 45 عند مرجع 15%."
+    }
+  },
+  "en": {
+    "title": "Is a stack reading in mg/m3 comparable whatever the oxygen level? No",
+    "text": "Is a stack emission reading in mg/m3 comparable whatever the oxygen level in the flue gas? No.\n\nExcess air dilutes combustion gases, so the same emission rate reads lower when there is more oxygen. That is why limits name a reference oxygen level, and measured values are corrected to it, on a dry gas basis:\n\ncorrected value = measured value × (21 minus reference O2) ÷ (21 minus measured O2)\n\nAn example from a Dutch government guide: 60 mg/m3 of NOx measured at 13% oxygen equals 45 mg/m3 at a 15% reference.\n\nA good emissions report therefore states the oxygen reading, the reference oxygen level in the limit, the moisture basis, and the temperature and pressure the concentration is referred to.\n\nThese are general measurement principles; the reference conditions that apply to you are set by your permit and the applicable regulation. Selorin's stack emission monitoring service reports results with their reference conditions against the applicable limits. Details at the link.\n\n#StackEmissions #IndustrialEmissions #AirQuality #SaudiArabia",
+    "x": "A stack reading in mg/m3 is not comparable without its oxygen level: 60 at 13% oxygen equals 45 at a 15% reference. Correct the measured value to the reference, on a dry gas basis. #StackEmissions",
+    "link": "/services/stack-emission-monitoring/",
+    "image": {
+      "template": "tip",
+      "title": "Correct stack readings to the reference oxygen level",
+      "text": "Corrected = measured × (21 minus reference O2) ÷ (21 minus measured O2), dry basis. Example: 60 mg/m3 at 13% oxygen equals 45 mg/m3 at a 15% reference."
+    }
+  }
+}

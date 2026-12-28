@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-15",
+  "slot": 0,
+  "pillar": "رصد المركبات العضوية المتطايرة",
+  "stage": "awareness",
+  "sources": [
+    "https://wwwn.cdc.gov/Niosh-oeb/Resource/Calculator",
+    "https://www.cchst.ca/oshanswers/chemicals/convert.pdf",
+    "https://selorin.co/ar/equipment/voc-sampling-analysis/"
+  ],
+  "ar": {
+    "title": "كيف تحوّل ppm إلى ملغم لكل متر مكعب؟ اقسم على 24.45 عند 25 درجة مئوية",
+    "text": "كيف تحوّل تركيز غاز من ppm إلى ملغم لكل متر مكعب؟\n\nعند 25 درجة مئوية وضغط جوي واحد: اضرب التركيز بوحدة ppm في الوزن الجزيئي للغاز، ثم اقسم الناتج على 24.45، فتحصل على ملغم لكل متر مكعب. والرقم 24.45 هو حجم المول من الغاز باللتر في هذه الظروف.\n\nمثال: أول أكسيد الكربون بتركيز 50 ppm ووزنه الجزيئي 28 يساوي نحو 57.3 ملغم لكل متر مكعب.\n\nوعند درجة حرارة أو ضغط آخرين يتغير حجم المول، فيجب إعادة حساب الرقم. ولذلك يذكر أي حد بوحدة ملغم لكل متر مكعب ظروفه المرجعية، وتذكر نتيجة المختبر ظروفها. فنتيجتان بوحدتين مختلفتين أو بظروف مختلفة لا تُقارَنان قبل تحويلهما إلى أساس واحد.\n\nتنسق سيلورين أجهزة أخذ عينات المركبات العضوية المتطايرة وتحليلها وتقدم النتائج بوحدة الحد المطبق وظروفه. التفاصيل في الرابط.\n\n#المركبات_العضوية_المتطايرة #وحدات_القياس #جودة_الهواء #السعودية",
+    "x": "تحويل ppm إلى ملغم لكل متر مكعب عند 25 درجة مئوية وضغط جوي واحد: اضرب في الوزن الجزيئي واقسم على 24.45. وعند ظروف أخرى يتغير الرقم، فاذكر الظروف المرجعية دائمًا. #وحدات_القياس",
+    "link": "/ar/equipment/voc-sampling-analysis/",
+    "image": {
+      "template": "stat",
+      "value": "24.45",
+      "label": "لتر لكل مول: مفتاح تحويل ppm إلى ملغم لكل متر مكعب",
+      "context": "اضرب ppm في الوزن الجزيئي ثم اقسم على 24.45 عند 25 °م وضغط جوي واحد. عند ظروف أخرى يتغير الرقم.",
+      "source": "المعهد الوطني الأمريكي للسلامة والصحة المهنية"
+    }
+  },
+  "en": {
+    "title": "How do you convert ppm to mg/m3? Divide by 24.45 at 25 degrees Celsius",
+    "text": "How do you convert a gas concentration from ppm to mg/m3?\n\nAt 25 degrees Celsius and one atmosphere: mg/m3 = ppm × molecular weight ÷ 24.45. The number 24.45 is the volume in litres of one mole of gas under those conditions.\n\nExample: carbon monoxide at 50 ppm, with a molecular weight of 28, is about 57.3 mg/m3.\n\nAt any other temperature or pressure the volume of a mole changes, so the number has to be recalculated. That is why a limit in mg/m3 names its reference conditions, and a laboratory result states its own. Two results in different units or on different conditions cannot be compared until they are converted to one basis.\n\nSelorin coordinates volatile organic compound sampling equipment and analysis, and reports results in the unit of the applicable limit and on its conditions. Details at the link.\n\n#VOC #UnitsOfMeasure #AirQuality #SaudiArabia",
+    "x": "ppm to mg/m3 at 25 degrees Celsius and one atmosphere: multiply by the molecular weight and divide by 24.45. At other conditions the number changes, so always state the reference conditions. #UnitsOfMeasure",
+    "link": "/equipment/voc-sampling-analysis/",
+    "image": {
+      "template": "stat",
+      "value": "24.45",
+      "label": "litres per mole: the key to converting ppm to mg/m3",
+      "context": "mg/m3 = ppm × molecular weight ÷ 24.45 at 25 °C and one atmosphere. At other conditions the number changes.",
+      "source": "US NIOSH conversion method"
+    }
+  }
+}

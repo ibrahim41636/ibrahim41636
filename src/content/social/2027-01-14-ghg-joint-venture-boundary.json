@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-14",
+  "slot": 0,
+  "pillar": "احتساب الكربون",
+  "stage": "consideration",
+  "sources": [
+    "https://epa.gov/climateleadership/determine-organizational-boundaries",
+    "https://ghgprotocol.org/corporate-standard",
+    "https://selorin.co/ar/services/ghg-carbon-accounting/"
+  ],
+  "ar": {
+    "title": "هل تحتسب حصتك من انبعاثات المشروع المشترك بالطريقة نفسها أيًّا كان نهج التوحيد؟ لا",
+    "text": "هل تحتسب انبعاثات المشروع المشترك بالطريقة نفسها أيًّا كان نهج التوحيد الذي تختاره؟ لا.\n\nيتيح معيار الشركات في بروتوكول الغازات الدفيئة ثلاثة نُهُج لتوحيد الانبعاثات: الحصة في الملكية، والسيطرة المالية، والسيطرة التشغيلية. ويؤثر الاختيار مباشرة في الرقم الذي تُبلغ عنه.\n\nمثال: شركة تملك 40% من مشروع مشترك وتديره. بنهج الحصة في الملكية تحتسب 40% من انبعاثاته، وبنهج السيطرة التشغيلية تحتسب 100% منها. وفي المقابل لا تحتسب بنهج السيطرة التشغيلية انبعاثات مشروع تملك فيه حصة ولا تديره.\n\nالقاعدة العملية: اختر نهجًا واحدًا، وطبّقه على كل العمليات بثبات من سنة إلى أخرى، ووثّق سبب اختياره، فبدونه لا يمكن مقارنة جرد هذا العام بجرد العام الماضي.\n\nهذا وصف للمعيار كما هو قائم اليوم، والمعيار قيد المراجعة، فتأكد من الإصدار المعتمد عند إعداد جردك. تعد سيلورين قوائم جرد الغازات الدفيئة وتحدد حدودها التنظيمية والتشغيلية. التفاصيل في الرابط.\n\n#الغازات_الدفيئة #الحياد_الكربوني #احتساب_الكربون #السعودية",
+    "x": "حصة 40% في مشروع مشترك تديره: بنهج الحصة في الملكية تحتسب 40% من انبعاثاته، وبنهج السيطرة التشغيلية 100%. اختر نهجًا واحدًا في بروتوكول الغازات الدفيئة وطبّقه بثبات. #الغازات_الدفيئة",
+    "link": "/ar/services/ghg-carbon-accounting/",
+    "image": {
+      "template": "myth",
+      "myth": "انبعاثات المشروع المشترك تُحتسب بالطريقة نفسها أيًّا كان نهج التوحيد",
+      "fact": "بحصة 40% في مشروع تديره، يحتسب نهج الحصة في الملكية 40% من انبعاثاته، ونهج السيطرة التشغيلية 100%. اختر نهجًا واحدًا في معيار بروتوكول الغازات الدفيئة، وطبّقه بثبات."
+    }
+  },
+  "en": {
+    "title": "Are a joint venture's emissions counted the same way whichever consolidation approach you choose? No",
+    "text": "Are a joint venture's emissions counted the same way whichever consolidation approach you choose? No.\n\nThe GHG Protocol Corporate Standard offers three approaches for consolidating emissions: equity share, financial control and operational control. The choice directly changes the figure you report.\n\nExample: a company holds 40% of a joint venture and operates it. Under the equity share approach it counts 40% of the venture's emissions; under the operational control approach it counts 100%. Conversely, under operational control it does not count the emissions of a venture it holds a stake in but does not operate.\n\nThe practical rule: choose one approach, apply it consistently to all operations from year to year, and document why you chose it, because without that this year's inventory cannot be compared with last year's.\n\nThis describes the standard as it currently stands, and the Corporate Standard is under revision, so confirm the version in force when you prepare your inventory. Selorin prepares greenhouse gas inventories and sets their organisational and operational boundaries. Details at the link.\n\n#GHG #NetZero #CarbonAccounting #SaudiArabia",
+    "x": "A 40% stake in a joint venture you operate: the equity share approach counts 40% of its emissions, operational control counts 100%. Choose one GHG Protocol approach and apply it consistently. #GHG",
+    "link": "/services/ghg-carbon-accounting/",
+    "image": {
+      "template": "myth",
+      "myth": "A joint venture's emissions count the same whichever consolidation approach you choose",
+      "fact": "With a 40% stake in a venture you operate, the equity share approach counts 40% of its emissions and operational control counts 100%. Choose one approach in the GHG Protocol standard and apply it consistently."
+    }
+  }
+}

@@ -259,8 +259,10 @@ export function initRequestForm(form: HTMLFormElement) {
       const body = (await res.json().catch(() => ({}))) as { ok?: boolean; requestId?: string; errors?: Record<string, string>; error?: string; reason?: string };
       if (res.ok && body.ok && body.requestId) {
         const values = readValues(form);
-        // Supplier sign-ups are not client leads: their own event keeps them out of ad conversions.
+        // Supplier sign-ups and job applications are not client leads. The ad conversion tag fires on
+        // generate_lead, so their own events keep them out of it.
         if (kind === "supplier") track("supplier_registration", { form_kind: kind, request_id: body.requestId, supplier_types: ([] as string[]).concat(values.supplierTypes ?? []).join(","), region: (values.region as string) || undefined });
+        else if (kind === "careers") track("job_application", { form_kind: kind, request_id: body.requestId });
         else track("generate_lead", { form_kind: kind, request_id: body.requestId, service_slug: currentService() || "unspecified", industry: (values.industry as string) || undefined, urgent: values.urgent === "yes" });
         try { sessionStorage.setItem("selorin_last_request", body.requestId); } catch {}
         location.href = `${form.dataset.received}?id=${encodeURIComponent(body.requestId)}`;

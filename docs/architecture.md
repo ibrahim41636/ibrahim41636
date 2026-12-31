@@ -111,7 +111,8 @@ Consent Mode v2 defaults to denied; GTM loads only after the visitor accepts ana
 | `language_switch` | EN↔AR | — |
 | `lifecycle_select` | homepage navigator tab | stage |
 | `form_start` · `form_step` · `form_error` | form interactions | form_kind, step, field, service_slug |
-| `generate_lead` | successful submission | request_id, service_slug, industry, urgent, form_kind |
+| `generate_lead` | successful request or contact submission (the ad conversion) | request_id, service_slug, industry, urgent, form_kind |
+| `job_application` · `supplier_registration` | careers and supplier forms, not counted as ad conversions | request_id, form_kind |
 
 Answering the business questions in GA4 explorations: *which service gets most requests* → `generate_lead` by service_slug; *which page converts* → `generate_lead` by page_path / landing page; *which industry generates leads* → `generate_lead` by industry; *which CTA performs* → `cta_click` by cta_id ÷ page views. Mark `generate_lead` as a key event; register service_slug, industry, cta_id, form_kind as custom dimensions. The D1 lead table gives the same answers server-side, independent of consent.
 

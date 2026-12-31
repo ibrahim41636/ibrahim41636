@@ -45,7 +45,7 @@ Activities are generally classified according to their potential environmental i
 - Waste treatment, storage, recycling and disposal facilities
 - Mining and quarrying operations
 - Activities with air emissions, wastewater discharges or significant noise
-- Fuel stations, workshops and other commercial activities handling hazardous materials
+- Fuel stations, workshops and other commercial activities handling hazardous materials (see [environmental permits for car workshops and car washes](/insights/environmental-permit-workshops-car-washes/))
 
 Classification depends on the nature, scale and location of the activity. The authorities set and update the criteria, so confirm the classification of your activity with the competent authority. A general list may be out of date.
 
